@@ -7,7 +7,7 @@ const ROOT = new URL('../', import.meta.url).pathname;
 const files = ['index.html'];
 (function walk(d){ for (const e of fs.readdirSync(ROOT + 'www/' + d, { withFileTypes: true })){ if (e.isDirectory()) walk(d + e.name + '/'); else if (e.name === 'index.html' && d) files.push('www/' + d + 'index.html'); } })('');
 // TR sayfa → EN karşılığı (karşılıklı olmalı; EN tarafı tools/rehber.mjs ile üretilir)
-const PAIRS = { '/insaat/': '/en/' };
+const PAIRS = { '/insaat/': '/en/', '/kadikoy-kentsel-donusum/': '/en/guides/urban-renewal-in-kadikoy-and-erenkoy/' };
 let changed = 0;
 for (const f of files){
   const path = f === 'index.html' ? '/' : '/' + f.slice(4).replace(/index\.html$/, '');
