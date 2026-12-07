@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEMSİZ — Çamaşır makinesi kurutucu | Ön kayıt</title>
+<meta name="description" content="NEMSİZ, yıkama sonrası çamaşır makinesinin kazanına, kapak lastiğine ve deterjan çekmecesine kuru hava gönderen kurutucu. Geliştirme aşamasında; ön kayıt açık.">
+<link rel="canonical" href="https://nexeralive.com/nemsiz/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="NEMSİZ — Çamaşır makinenizdeki küf kokusunu kaynağında bitirin">
+<meta property="og:description" content="Yıkama sonrası makinenin içini kurutan küçük bir cihaz. Geliştirme aşamasında, ön kayıt açık.">
+<meta property="og:url" content="https://nexeralive.com/nemsiz/">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F5F7F6;color:#15201F;font:400 17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+a{color:#0E5A57}a:hover{color:#083C3A}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0}
+h1{font-size:clamp(34px,5.4vw,52px);letter-spacing:-.01em}
+h2{font-size:clamp(26px,3.4vw,34px)}
+h3{font-size:18px}
+p{margin:0}
+.muted{color:#3B4948}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:#0E5A57;color:#fff;text-decoration:none;font-weight:600;font-size:17px;border:0;cursor:pointer}
+.btn:hover{background:#0B4A47;color:#fff}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:20px}
+.logo{font-weight:800;font-size:22px;letter-spacing:.06em}
+.hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:36px 20px 64px}
+.hero .t{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.hero .v{flex:1 1 300px;display:flex;justify-content:center}
+.badge{align-self:flex-start;padding:6px 12px;border-radius:999px;background:#DDEBE9;color:#0B4A47;font-size:13px;font-weight:600}
+.art{width:340px;max-width:100%;aspect-ratio:1/1;border-radius:32px;background:#fff;border:1px solid #D5E1DF;display:flex;align-items:center;justify-content:center}
+.band{background:#fff;border-top:1px solid #E1E8E6;border-bottom:1px solid #E1E8E6}
+.sec{padding:60px 20px;display:flex;flex-direction:column;gap:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{padding:24px;border-radius:20px;background:#F5F7F6;display:flex;flex-direction:column;gap:10px}
+.big{font-size:40px;font-weight:800;color:#0E5A57;line-height:1}
+.num{width:44px;height:44px;border-radius:999px;background:#0E5A57;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.note{padding:16px 20px;border-radius:14px;background:#FFF4E5;color:#5C3B00;font-size:15px}
+#kayit{background:#0E5A57;color:#fff}
+#kayit .in{display:flex;flex-wrap:wrap;gap:36px;padding:60px 20px}
+#kayit .l{flex:1 1 300px;display:flex;flex-direction:column;gap:14px}
+#kayit .l p{color:#D9ECEA}
+form,.ok{flex:999 1 460px;min-width:0;padding:28px;border-radius:24px;background:#fff;color:#15201F;display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+input[type=text],select{min-height:46px;padding:0 12px;border:1px solid #A9B8B5;border-radius:10px;font:inherit;font-size:16px;font-weight:400;background:#fff}
+fieldset{margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:8px}
+legend{font-size:14px;font-weight:600;margin-bottom:6px}
+.r{flex-direction:row;align-items:center;gap:10px;font-weight:400;font-size:15px;min-height:34px}
+.r input{width:18px;height:18px}
+.chk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;font-size:14px;line-height:1.5}
+.chk input{width:18px;height:18px;margin-top:2px;flex:none}
+.err{color:#B3261E;font-size:14px;min-height:1px}
+.hp{position:absolute;left:-9999px}
+.faq{display:flex;flex-direction:column;gap:20px;max-width:760px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:24px;padding-bottom:32px;font-size:14px;color:#56635F}
+details{max-width:760px;font-size:14px;color:#3B4948}
+summary{cursor:pointer;font-weight:600;color:#15201F}
+</style>
+<script src="/nx.js" defer></script>
+</head>
+<body>
+<header><div class="w"><div class="logo">NEMSİZ</div><a class="btn" href="#kayit" style="min-height:44px;padding:0 20px;font-size:15px">Ön kayıt ol</a></div></header>
+
+<main>
+<section class="w hero">
+<div class="t">
+<span class="badge">Geliştirme aşamasında · Ön kayıt açık</span>
+<h1>Çamaşır makinenizdeki küf kokusunu kaynağında bitirin.</h1>
+<p class="muted" style="font-size:19px;max-width:560px">NEMSİZ, yıkama bittiğinde makinenin kazanına, kapak lastiğine ve deterjan çekmecesine kuru hava gönderen küçük bir kurutucu. Nem sensörüyle kendiliğinden durur. Önden yüklemeli makinelere alet kullanmadan takılır.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center"><a class="btn" href="#kayit">Ön kayıt ol — ödeme yok</a><span style="font-size:15px;color:#4A5857">Planlanan fiyat: 1.490 TL</span></div>
+</div>
+<div class="v"><div class="art" role="img" aria-label="Çamaşır makinesi kapağına takılı NEMSİZ kurutucunun şematik çizimi">
+<svg width="250" height="250" viewBox="0 0 260 260" fill="none" stroke="#0E5A57" stroke-width="3" aria-hidden="true"><rect x="30" y="20" width="200" height="220" rx="18"/><line x1="30" y1="62" x2="230" y2="62"/><rect x="44" y="32" width="52" height="18" rx="4"/><circle cx="130" cy="152" r="66"/><circle cx="130" cy="152" r="48" stroke-dasharray="6 8"/><rect x="186" y="118" width="34" height="68" rx="10" fill="#DDEBE9"/><path d="M186 140 C166 140 160 152 146 152" stroke-dasharray="4 6"/><path d="M186 164 C170 170 160 176 148 172" stroke-dasharray="4 6"/><path d="M203 118 C203 90 120 90 96 50" stroke-dasharray="4 6"/></svg>
+</div></div>
+</section>
+
+<section class="band"><div class="w sec">
+<h2>Sorun: yıkamadan sonra içeride nem kalıyor</h2>
+<div class="grid">
+<div class="card"><div class="big">%16</div><p class="muted">ABD'de yapılan bir tüketici anketinde önden yüklemeli makine sahiplerinin yüzde 16'sı küf, rutubet veya koku sorunu bildirdi.</p><p style="font-size:13px;color:#56635F">Kaynak: <a href="https://www.consumerreports.org/washing-machines/how-to-minimize-mold-in-your-washing-machine/" rel="noopener" target="_blank">Consumer Reports</a></p></div>
+<div class="card"><h3>Kapağı aralık bırakmak yetmiyor</h3><p class="muted">Kapak lastiğinin kıvrımında ve deterjan çekmecesinde su kalır. Hava hareket etmediği için bu bölgeler uzun süre ıslak kalabilir.</p></div>
+<div class="card"><h3>Temizlik geçici çözüm</h3><p class="muted">Sirke, çamaşır suyu ve kazan temizleme tabletleri küfü siler, ama nem kaldıkça küf geri gelir.</p></div>
+</div></div></section>
+
+<section class="w sec">
+<h2>Nasıl çalışır?</h2>
+<div class="grid">
+<div style="display:flex;flex-direction:column;gap:10px"><div class="num">1</div><h3>Takın</h3><p class="muted">Mıknatıslı gövde kapak aralığına oturur, ince hortum deterjan çekmecesine uzanır. Vida ya da delik gerekmez.</p></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div class="num">2</div><h3>Yıkama bitince tek tuş</h3><p class="muted">Çamaşırları aldıktan sonra düğmeye basın. Fan kazana ve çekmeceye kuru oda havası gönderir.</p></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div class="num">3</div><h3>Kuruyunca kendisi durur</h3><p class="muted">Nem sensörü içerideki havayı ölçer; nem düştüğünde fan kapanır.</p></div>
+</div>
+<p class="note">NEMSİZ henüz prototip aşamasında. Yukarıdakiler ürünün tasarım hedefleridir; performans testleri tamamlandığında sonuçları burada paylaşacağız.</p>
+</section>
+
+<section id="kayit"><div class="w in">
+<div class="l">
+<h2>Ön kayıt</h2>
+<p>Ödeme alınmaz. Ürün satışa çıktığında ilk size haber veririz. Ön kayıt yapanlara lansmanda indirim tanımlanacak.</p>
+<p style="font-size:14px;color:#C2DEDB">Bilgileriniz yalnızca NEMSİZ hakkında size haber vermek için kullanılır, üçüncü kişilerle paylaşılmaz. Dilediğiniz zaman info@nexeralive.com adresine yazarak silinmesini isteyebilirsiniz.</p>
+</div>
+<form id="f" novalidate>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
+<label>Adınız<input type="text" name="ad" autocomplete="name" required maxlength="120"></label>
+<label>E-posta veya telefon<input type="text" name="iletisim" autocomplete="email" required maxlength="120"></label>
+</div>
+<label>Çamaşır makinenizin markası<select name="marka"><option value="">Seçin</option><option>Arçelik</option><option>Beko</option><option>Bosch</option><option>Siemens</option><option>Samsung</option><option>LG</option><option>Vestel</option><option>Profilo</option><option>Diğer</option></select></label>
+<fieldset><legend>1.490 TL'ye alır mısınız?</legend>
+<label class="r"><input type="radio" name="fiyat" value="Evet, bu fiyata alırım"> Evet, bu fiyata alırım</label>
+<label class="r"><input type="radio" name="fiyat" value="Daha ucuz olursa alırım"> Daha ucuz olursa alırım</label>
+<label class="r"><input type="radio" name="fiyat" value="Almam, meraktan bakıyorum"> Almam, sadece meraktan bakıyorum</label>
+</fieldset>
+<label class="chk"><input type="checkbox" name="izin"> <span>NEMSİZ satışa çıktığında bana e-posta, SMS veya telefonla haber verilmesine izin veriyorum. <a href="#aydinlatma">Aydınlatma metni</a></span></label>
+<input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit" id="b">Ön kayıt ol</button>
+</form>
+<div class="ok" id="ok" hidden><h3 style="font-size:22px">Teşekkürler, kaydınız alındı.</h3><p class="muted">NEMSİZ satışa çıktığında size ulaşacağız.</p></div>
+</div></section>
+
+<section class="w sec">
+<h2>Sık sorulanlar</h2>
+<div class="faq">
+<div><h3 style="margin-bottom:6px">Hangi makinelere uyar?</h3><p class="muted">Önden yüklemeli (kapağı önde) ev tipi çamaşır makineleri için tasarlanıyor. Üstten yüklemeli makinelerle uyumlu değil.</p></div>
+<div><h3 style="margin-bottom:6px">Ne kadar elektrik harcar?</h3><p class="muted">Isıtıcı yok; yalnızca küçük bir fan çalışır. Ölçülmüş tüketim değerini testlerden sonra paylaşacağız.</p></div>
+<div><h3 style="margin-bottom:6px">Ne zaman satışa çıkacak?</h3><p class="muted">Prototip aşamasındayız. Tarihi ön kayıt sayısına göre belirleyeceğiz ve ön kayıt yapanlara ilk biz haber vereceğiz.</p></div>
+</div>
+<details id="aydinlatma"><summary>Kişisel verilerin işlenmesine ilişkin aydınlatma metni</summary>
+<p style="margin-top:10px">Veri sorumlusu: Nexera İnşaat Limited Şirketi (Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal/İstanbul). Bu formda paylaştığınız ad, e-posta veya telefon, makine markası ve fiyat tercihiniz; NEMSİZ ürününe olan talebi ölçmek ve izin vermeniz hâlinde ürün satışa çıktığında sizi bilgilendirmek amacıyla, açık rızanıza dayanarak işlenir ve yurt içindeki sunucumuzda saklanır. Verileriniz üçüncü kişilere satılmaz veya paylaşılmaz. 6698 sayılı KVKK'nın 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme, itiraz) info@nexeralive.com adresine yazarak kullanabilirsiniz. Ayrıntılar: <a href="/gizlilik/">Aydınlatma metni</a>.</p>
+</details>
+</section>
+</main>
+
+<footer><div class="w"><span>NEMSİZ bir NEXERA Technologies ürünüdür.</span><span>Sorular: <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></span></div></footer>
+
+<script>
+(function(){
+  var f=document.getElementById('f'),err=document.getElementById('err'),b=document.getElementById('b');
+  var q=new URLSearchParams(location.search);
+  var utm=['utm_source','utm_medium','utm_campaign','utm_content'].map(function(k){return q.get(k)}).filter(Boolean).join('|');
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); err.textContent='';
+    var d=new FormData(f), ad=(d.get('ad')||'').trim(), il=(d.get('iletisim')||'').trim();
+    var isMail=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(il), digits=il.replace(/\D/g,'');
+    if(!ad){err.textContent='Lütfen adınızı yazın.';return}
+    if(!isMail && digits.length<10){err.textContent='Lütfen geçerli bir e-posta adresi veya telefon numarası yazın.';return}
+    if(!d.get('fiyat')){err.textContent='Lütfen fiyat sorusunu yanıtlayın.';return}
+    if(!d.get('izin')){err.textContent='Size haber verebilmemiz için izin kutusunu işaretleyin.';return}
+    b.disabled=true; b.textContent='Gönderiliyor…';
+    var body={ad:ad,kaynak:'nemsiz',konu:'NEMSİZ ön kayıt',sayfa:'/nemsiz/',
+      not:'Marka: '+(d.get('marka')||'-')+'\nFiyat yanıtı: '+d.get('fiyat'),
+      pazarlama:true,aydinlatma:true,web:d.get('web')||''};
+    if(isMail) body.eposta=il; else body.telefon=il;
+    if(utm) body.utm=utm;
+    fetch('/api/talep',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); f.hidden=true; document.getElementById('ok').hidden=false; })
+      .catch(function(){ err.textContent='Kayıt şu an gönderilemedi. Lütfen biraz sonra tekrar deneyin veya info@nexeralive.com adresine yazın.'; b.disabled=false; b.textContent='Ön kayıt ol'; });
+  });
+})();
+</script>
+</body>
+</html>
