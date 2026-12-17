@@ -5,6 +5,8 @@ import { ORG, SITE } from './kimlik.mjs';
 const GUN = '2026-12-18';
 const LISTE = '22.11.2026';
 const URL_TR = SITE + '/nexera-port/', URL_EN = SITE + '/en/nexera-port/';
+export const HRE_EXTRA = [['ar', SITE + '/ar/nexera-port/'], ['ru', SITE + '/ru/nexera-port/']];
+export { ldPort };
 
 const ldPort = (lang) => {
   const en = lang === 'en';
@@ -36,7 +38,7 @@ const TABLO_EN = `<div class="tw"><table><tr><th>Block</th><th>Type</th><th>Gros
 </table></div>`;
 
 export const PORT_TR = {
-  slug: 'nexera-port', path: '/nexera-port/', alt: '/en/nexera-port/', type: 'page', updated: GUN, amac: 'oturum', proje: 'port',
+  slug: 'nexera-port', path: '/nexera-port/', alt: '/en/nexera-port/', type: 'page', updated: GUN, amac: 'oturum', proje: 'port', hreExtra: HRE_EXTRA,
   crumbs: [['Projeler', 'https://nexeralive.com/projeler/']], related: ['yabancilar-konut-satin-alma', 'konut-alim-maliyetleri', 'projeden-mi-hazir-mi'],
   kicker: 'NEXERA PORT · PENDİK / ESENYALI', title: 'NEXERA PORT: Pendik Esenyalı’da Satılık 1+1 ve 2+1 Daireler', h1: 'NEXERA PORT: <span>Pendik Esenyalı’da satılık daireler.</span>',
   desc: `NEXERA PORT, NEXERA İnşaat’ın Pendik Esenyalı’daki konut projesi: A Blok 8 kat, B Blok 5 kat; 1+1 (44–52 m² brüt) ve 2+1 (63–84 m² brüt) daireler. ${LISTE} fiyat listesi KDV dahil 3,84–7,48 milyon TL; %50 peşinat ve 36, 24 veya 12 ay faizsiz taksit.`,
@@ -73,7 +75,7 @@ ${TABLO_TR}
 };
 
 export const PORT_EN = {
-  slug: 'nexera-port', path: '/en/nexera-port/', alt: '/nexera-port/', type: 'page', updated: GUN, amac: 'oturum', proje: 'port',
+  slug: 'nexera-port', path: '/en/nexera-port/', alt: '/nexera-port/', type: 'page', updated: GUN, amac: 'oturum', proje: 'port', hreExtra: HRE_EXTRA,
   crumbs: [], related: ['buying-property-in-turkey-as-a-foreigner', 'total-cost-of-buying-property-in-turkey', 'title-deed-checklist'],
   kicker: 'NEXERA PORT · PENDIK / ESENYALI · ISTANBUL', title: 'NEXERA PORT: Apartments for Sale in Pendik, Istanbul', h1: 'NEXERA PORT: <span>apartments for sale in Pendik, Istanbul.</span>',
   desc: `NEXERA PORT is NEXERA İnşaat’s residential project in Esenyalı, Pendik (Istanbul, Asian side): Block A (8 floors) and Block B (5 floors), 1+1 and 2+1 apartments of 44–84 m² gross. ${LISTE} list prices TRY 3.84–7.48 million incl. VAT; 50% down payment and 36, 24 or 12 months interest-free.`,

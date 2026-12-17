@@ -95,7 +95,7 @@ function form(lang, ctx = {}){
 // ---------- sayfa
 function page(p, lang, all){
   const U = UI[lang], url = SITE + p.path, alt = p.alt ? SITE + p.alt : null;
-  const hre = alt ? (lang === 'tr' ? [['tr', url], ['en', alt]] : [['en', url], ['tr', alt]]) : [[lang, url]];
+  const hre = (alt ? (lang === 'tr' ? [['tr', url], ['en', alt]] : [['en', url], ['tr', alt]]) : [[lang, url]]).concat(p.hreExtra || []);
   const xdef = alt ? (lang === 'en' ? url : alt) : null;
   const ld = [{ '@type': ORG['@type'], '@id': ORG['@id'] }];
   const isArt = p.type === 'article';
