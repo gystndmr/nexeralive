@@ -4,14 +4,16 @@ import { GUNCEL } from './icerik-ortak.mjs';
 const P = JSON.parse(fs.readFileSync(new URL('./projeler.json', import.meta.url), 'utf8')).projeler.filter(p => p.yayin);
 
 export function projeKartlari(lang){
-  return P.map(p => `<a class="card" href="/projeler/"${lang === 'en' ? ' hreflang="tr"' : ''}><small>${p.konum.yayinlanabilir_konum.toUpperCase()}</small><b>${p.ad[lang]}</b><span>${p.nexera_rolu === 'ortak' ? (lang === 'en' ? 'NEXERA is a partner in this project. ' : 'NEXERA bu projede ortaktır. ') : ''}${p.durum['aciklama_' + lang]} ${lang === 'en' ? 'Unit types, prices and delivery dates have not been announced; no units are on sale yet. Visuals are illustrative.' : 'Daire tipleri, fiyat ve teslim tarihi henüz açıklanmadı; şu an satışta daire yok. Görseller temsilîdir.'}</span></a>`).join('');
+  return P.map(p => p.durum.satis === 'satista'
+    ? `<a class="card" href="${lang === 'en' ? '/en' : ''}${p.sayfa}"><small>${p.konum.yayinlanabilir_konum.toUpperCase()}</small><b>${p.ad[lang]}</b><span>${p.durum['aciklama_' + lang]} ${p.daire_tipleri.map(t => t.tip).join(lang === 'en' ? ' and ' : ' ve ')} · ${lang === 'en' ? 'Visuals are illustrative.' : 'Görseller temsilîdir.'}</span></a>`
+    : `<a class="card" href="/projeler/"${lang === 'en' ? ' hreflang="tr"' : ''}><small>${p.konum.yayinlanabilir_konum.toUpperCase()}</small><b>${p.ad[lang]}</b><span>${p.nexera_rolu === 'ortak' ? (lang === 'en' ? 'NEXERA is a partner in this project. ' : 'NEXERA bu projede ortaktır. ') : ''}${p.durum['aciklama_' + lang]} ${lang === 'en' ? 'Unit types, prices and delivery dates have not been announced; no units are on sale yet. Visuals are illustrative.' : 'Daire tipleri, fiyat ve teslim tarihi henüz açıklanmadı; şu an satışta daire yok. Görseller temsilîdir.'}</span></a>`).join('');
 }
 
 export const EN_HOME = (guides) => ({
   slug: 'en', path: '/en/', alt: '/insaat/', type: 'page', updated: GUNCEL, titleSuffix: false,
   kicker: 'NEXERA İNŞAAT · ISTANBUL', title: 'NEXERA — Residential developer in Istanbul', h1: 'New homes and urban renewal <span>in Istanbul.</span>',
   desc: 'NEXERA İnşaat is an Istanbul construction company (est. 2015) developing residential and urban-renewal projects on the city’s Asian side. Buyer guides for Türkiye and contact in English.',
-  lead: 'NEXERA İnşaat (Nexera İnşaat Ltd. Şti.) is an Istanbul-based construction company founded in 2015. We develop residential buildings and urban-renewal (kentsel dönüşüm) projects on Istanbul’s Asian side, mainly in Kadıköy.',
+  lead: 'NEXERA İnşaat (Nexera İnşaat Ltd. Şti.) is an Istanbul-based construction company founded in 2015. We develop residential buildings and urban-renewal (kentsel dönüşüm) projects on Istanbul’s Asian side, in Kadıköy and Pendik.',
   ldExtra: [],
   body: `
 <h2>What we do</h2>

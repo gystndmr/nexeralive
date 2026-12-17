@@ -6,6 +6,8 @@ export const ORG = {
   slogan: 'The next era lives here.', image: SITE + '/og.jpg', logo: SITE + '/og.jpg',
   address: { '@type': 'PostalAddress', streetAddress: 'Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B', addressLocality: 'Kartal', addressRegion: 'İstanbul', addressCountry: 'TR' },
   areaServed: { '@type': 'City', name: 'İstanbul' },
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', telephone: '+90 551 272 06 06', email: 'info@nexeralive.com', availableLanguage: ['tr', 'en'] }, { '@type': 'ContactPoint', contactType: 'sales', telephone: '+90 532 272 59 21' }],
+  makesOffer: { '@id': SITE + '/port/#fiyat-listesi' },
   sameAs: ['https://www.instagram.com/nexera.34/'],
   knowsLanguage: ['tr', 'en']
 };

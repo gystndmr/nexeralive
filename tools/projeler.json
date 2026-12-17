@@ -21,7 +21,7 @@
       "parsel": {
         "ada": "3450",
         "parsel": "186",
-        "alan_m2": 998.99
+        "alan_m2": 999.03
       },
       "durum": {
         "insaat": "hazirlik",
@@ -31,7 +31,7 @@
       },
       "teslim": {
         "dogrulanmis_tarih": null,
-        "son_kontrol": "2026-11-06"
+        "son_kontrol": "2026-12-18"
       },
       "daire_tipleri": [],
       "fiyat": {
@@ -68,40 +68,65 @@
         "tarih": null,
         "dayanak": null
       },
-      "son_kontrol": "2026-11-06"
+      "son_kontrol": "2026-12-18",
+      "bagimsiz_bolum_sayisi": 28,
+      "kat_bilgisi": {
+        "tr": "2 bodrum + zemin + 8 kat",
+        "en": "2 basements + ground + 8 floors"
+      }
     },
     {
       "id": "esenyali-liva-port",
-      "slug": "liva-port",
-      "yayin": false,
+      "slug": "nexera-port",
+      "yayin": true,
       "ad": {
-        "tr": "LIVA PORT",
-        "en": "LIVA PORT"
+        "tr": "NEXERA PORT",
+        "en": "NEXERA PORT"
       },
       "proje_turu": "kat-karsiligi-konut",
-      "nexera_rolu": null,
+      "nexera_rolu": "gelistirici-yuklenici",
       "konum": {
         "ulke": "TR",
         "sehir": "İstanbul",
         "ilce": "Pendik",
         "mahalle": "Esenyalı",
-        "yayinlanabilir_konum": null
+        "yayinlanabilir_konum": "Esenyalı, Pendik"
       },
       "durum": {
         "insaat": "hazirlik",
-        "satis": "satista-degil"
+        "satis": "satista",
+        "aciklama_tr": "Satışta: daire seçimi, fiyat ve ödeme planı nexeralive.com/port sayfasında (TR, EN, AR, RU).",
+        "aciklama_en": "On sale: choose a unit and see its price and payment plan at nexeralive.com/port (EN, AR, RU, TR)."
       },
       "teslim": {
         "dogrulanmis_tarih": null,
-        "son_kontrol": null
+        "son_kontrol": "2026-12-18"
       },
-      "daire_tipleri": [],
+      "daire_tipleri": [
+        {
+          "tip": "1+1",
+          "brut_m2": [
+            44,
+            52
+          ]
+        },
+        {
+          "tip": "2+1",
+          "brut_m2": [
+            63,
+            84
+          ]
+        }
+      ],
       "fiyat": {
-        "baslangic": null,
-        "para_birimi": null,
-        "fiyat_tarihi": null,
-        "hangi_secenek": null,
-        "kur_kaynagi": null
+        "baslangic": 3841200,
+        "en_yuksek": 7481300,
+        "para_birimi": "TRY",
+        "fiyat_tarihi": "2026-11-22",
+        "kdv": "dahil",
+        "hangi_secenek": "liste fiyatı (vadeli); peşinde %20 indirim",
+        "kur_kaynagi": null,
+        "liste_daire_sayisi": 101
       },
       "tapu_ruhsat": {
         "tapu_tipi": null,
@@ -114,8 +139,25 @@
         "tarih": null,
         "dayanak": null
       },
-      "son_kontrol": null,
-      "_not": "Şirket onayı olmadan yayınlanmaz."
+      "son_kontrol": "2026-12-18",
+      "_not": "Veriler www/port/index.html (22.11.2026 fiyat listesi) ve NEXERA Ofis proje kartından. Teslim tarihi ve vatandaşlık uygunluğu yazılmaz.",
+      "eski_ad": "LIVA PORT",
+      "sayfa": "/nexera-port/",
+      "satis_sayfasi": "/port/",
+      "bloklar": [
+        {
+          "ad": "A",
+          "kat": 8
+        },
+        {
+          "ad": "B",
+          "kat": 5
+        }
+      ],
+      "odeme_kosullari": {
+        "tr": "%50 peşinat, kalanı 36/24/12 ay faizsiz (TL taksitler 6 ayda bir artar); peşin %20 indirim; kapora %5 peşinattan düşülür",
+        "en": "50% down, balance over 36/24/12 months interest-free (lira instalments rise every 6 months); 20% off for cash; 5% deposit deducted from the down payment"
+      }
     }
   ]
 }

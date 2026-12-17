@@ -58,7 +58,7 @@ function form(lang, ctx = {}){
     dil: 'Language', diller: [['en', 'English'], ['tr', 'Türkçe'], ['ar', 'العربية (Arabic)'], ['ru', 'Русский (Russian)'], ['diger', 'Other']],
     para: 'Currency', butce: 'Budget range', bolge: 'Preferred area', bolgePh: 'e.g. Kadıköy, Istanbul Asian side', amac: 'Purpose', amaclar: [['oturum', 'A home to live in'], ['yatirim', 'Investment'], ['kira', 'Rental income'], ['tatil', 'Holiday home'], ['vatandaslik', 'Researching citizenship by investment'], ['donusum', 'I own a building (urban renewal)'], ['diger', 'Other']],
     zaman: 'Timing', zamanlar: [['0-3', 'Within 3 months'], ['3-6', '3–6 months'], ['6-12', '6–12 months'], ['12+', 'Later than 12 months'], ['arastirma', 'Just researching']],
-    proje: 'Project of interest', projeler: [['karar-yok', 'Not decided yet'], ['erenkoy', 'Erenköy, Kadıköy (pre-construction)']],
+    proje: 'Project of interest', projeler: [['karar-yok', 'Not decided yet'], ['port', 'NEXERA PORT, Pendik (on sale)'], ['erenkoy', 'Erenköy, Kadıköy (pre-construction)']],
     mesaj: 'Message', opt: '(optional)', ayd: 'I have read the <a href="/en/privacy/" target="_blank">privacy notice</a> on how my data is processed to answer this request.', paz: 'I would also like to receive news about NEXERA projects (optional; you can withdraw at any time).', send: 'SEND REQUEST' }
   : {
     h: 'Ne aradığınızı anlatın', p: 'Bilgilerinizi bırakın, ekibimiz size dönüş yapsın. Bu aşamada pasaport, banka veya vatandaşlık belgesi istemiyoruz.',
@@ -66,7 +66,7 @@ function form(lang, ctx = {}){
     dil: 'Dil', diller: [['tr', 'Türkçe'], ['en', 'English'], ['ar', 'العربية (Arapça)'], ['ru', 'Русский (Rusça)'], ['diger', 'Diğer']],
     para: 'Para birimi', butce: 'Bütçe aralığı', bolge: 'Tercih ettiğiniz bölge', bolgePh: 'ör. Kadıköy, Anadolu yakası', amac: 'Amaç', amaclar: [['oturum', 'Oturmak için konut'], ['yatirim', 'Yatırım'], ['kira', 'Kira geliri'], ['tatil', 'Tatil konutu'], ['vatandaslik', 'Yatırımla vatandaşlığı araştırıyorum'], ['donusum', 'Binam var (kentsel dönüşüm)'], ['diger', 'Diğer']],
     zaman: 'Zamanlama', zamanlar: [['0-3', '3 ay içinde'], ['3-6', '3–6 ay'], ['6-12', '6–12 ay'], ['12+', '12 aydan sonra'], ['arastirma', 'Sadece araştırıyorum']],
-    proje: 'İlgilendiğiniz proje', projeler: [['karar-yok', 'Henüz karar vermedim'], ['erenkoy', 'Erenköy, Kadıköy (hazırlık aşamasında)']],
+    proje: 'İlgilendiğiniz proje', projeler: [['karar-yok', 'Henüz karar vermedim'], ['port', 'NEXERA PORT, Pendik (satışta)'], ['erenkoy', 'Erenköy, Kadıköy (hazırlık aşamasında)']],
     mesaj: 'Mesajınız', opt: '(isteğe bağlı)', ayd: 'Talebime yanıt verilmesi için kişisel verilerimin işlenmesine ilişkin <a href="/gizlilik/" target="_blank">aydınlatma metnini</a> okudum.', paz: 'NEXERA projeleriyle ilgili haber ve duyuruların da bana gönderilmesini istiyorum (isteğe bağlı; dilediğiniz an geri alabilirsiniz).', send: 'TALEBİ GÖNDER' };
   const sel = (n, list, first = '—') => `<select id="f-${n}" name="${n}"><option value="">${first}</option>${list.map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select>`;
   const amacSel = ctx.amac ? L.amaclar.map(([v, t]) => `<option value="${v}"${v === ctx.amac ? ' selected' : ''}>${t}</option>`).join('') : null;
