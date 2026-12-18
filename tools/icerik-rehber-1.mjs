@@ -3,7 +3,7 @@ import { GUNCEL } from './icerik-ortak.mjs';
 const MEV = n => `https://www.mevzuat.gov.tr/MevzuatMetin/1.5.${n}.pdf`;
 
 export const TAPU_TR = {
-  slug: 'tapu-kontrol-listesi', path: '/rehber/tapu-kontrol-listesi/', alt: '/en/guides/title-deed-checklist/', type: 'article', updated: GUNCEL, amac: 'oturum',
+  slug: 'tapu-kontrol-listesi', path: '/rehber/tapu-kontrol-listesi/', alt: '/en/guides/title-deed-checklist/', type: 'article', updated: '2026-12-18', amac: 'oturum',
   crumbs: [['Rehberler', 'https://nexeralive.com/rehber/']], related: ['konut-alim-maliyetleri', 'projeden-mi-hazir-mi', 'yabancilar-konut-satin-alma'],
   kicker: 'REHBER · TAPU', title: 'Ev Almadan Önce Tapu ve Taşınmaz Kontrol Listesi', h1: 'Ev almadan önce <span>tapu kontrol listesi.</span>',
   desc: 'Konut almadan önce tapuda neye bakılır? Malik, hisse, ipotek, haciz, şerh ve beyanlar; kat irtifakı ile kat mülkiyeti farkı; ruhsat, iskân ve aidat borcu kontrolü.',
@@ -36,8 +36,19 @@ export const TAPU_TR = {
 <h2>6. Binanın günlük borçları</h2>
 <p>Aidat, ortak gider ve yakıt borcu olup olmadığını bina yönetiminden yazılı olarak öğrenin. Elektrik, su ve doğalgaz aboneliklerinin borçsuz devredileceğini teyit edin. Zorunlu deprem sigortasının (DASK) geçerli olup olmadığını kontrol edin.</p>
 <h2>7. Ödemeyi tapuya bağlayın</h2>
-<p>Satış, tapu müdürlüğünde resmî senetle yapılır. Kapora verirseniz koşullarını yazılı yapın; ödemenin büyük kısmını tapu devri anında, izlenebilir banka transferiyle yapın. Projeden alımlarda satış vaadi sözleşmesinin noterde düzenleme şeklinde yapılması ve tapuya şerh verilmesi, alıcıyı üçüncü kişilere karşı korur.</p>`,
+<p>Satış, tapu müdürlüğünde resmî senetle yapılır. Kapora verirseniz koşullarını yazılı yapın; ödemenin büyük kısmını tapu devri anında, izlenebilir banka transferiyle yapın. Projeden alımlarda satış vaadi sözleşmesinin noterde düzenleme şeklinde yapılması ve tapuya şerh verilmesi, alıcıyı üçüncü kişilere karşı korur.</p>
+<h2>8. Güvenli Ödeme Sistemi (1 Aralık 2026’dan beri)</h2>
+<p>Ticaret Bakanlığı’nın duyurduğu Taşınmaz Ticareti Güvenli Ödeme Sistemi, satış bedelinin tapu devri gerçekleşene kadar havuz hesabında bloke kalmasını sağlar. <b>İlk aşamada kullanımı isteğe bağlıdır.</b></p>
+<ul>
+<li>Satıcı, Web Tapu’da satış başvurusunu yaparken sistemi ve havuz hesabının bankasını seçer; taraflara SMS ile bir referans numarası gelir.</li>
+<li>Alıcı, kendi bankasının mobil uygulamasında bu numarayla ödemeyi yapar. Tapu müdürlüğü, para bloke edilmeden satışı tamamlamaz.</li>
+<li>Devir gerçekleşince para satıcıya geçer; satış gerçekleşmezse alıcıya iade edilir.</li>
+<li>Bakanlık, telefonla arayıp para göndermenizi isteyenlere karşı uyarıyor; işlem yalnız bu adımlarla yürür.</li>
+</ul>
+<p>Sistemi kullanmak istiyorsanız bunu satıcıyla başvurudan önce konuşun.</p>`,
   sources: [
+    ['Ticaret Bakanlığı — Güvenli Ödeme Sistemi duyurusu (1 Aralık 2026)', 'https://ticaret.gov.tr/haberler/guvenli-odeme-sistemiyle-islemlerde-yeni-donem'],
+    ['Ticaret Bakanlığı — Sistemin ilk aşaması ve katılan bankalar', 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor'],
     ['Türkiye Cumhuriyeti Tapu ve Kadastro Genel Müdürlüğü (TKGM)', 'https://www.tkgm.gov.tr/'],
     ['e-Devlet — Tapu Bilgileri Sorgulama', 'https://www.turkiye.gov.tr/tkgm-tapu-bilgileri-sorgulama'],
     ['634 sayılı Kat Mülkiyeti Kanunu', MEV(634)],
@@ -48,7 +59,7 @@ export const TAPU_TR = {
 };
 
 export const TAPU_EN = {
-  slug: 'title-deed-checklist', path: '/en/guides/title-deed-checklist/', alt: '/rehber/tapu-kontrol-listesi/', type: 'article', updated: GUNCEL, amac: 'oturum',
+  slug: 'title-deed-checklist', path: '/en/guides/title-deed-checklist/', alt: '/rehber/tapu-kontrol-listesi/', type: 'article', updated: '2026-12-18', amac: 'oturum',
   crumbs: [['Guides', 'https://nexeralive.com/en/guides/']], related: ['total-cost-of-buying-property-in-turkey', 'off-plan-vs-completed-property', 'buying-property-in-turkey-as-a-foreigner'],
   kicker: 'GUIDE · TITLE DEED', title: 'Turkish Title Deed (Tapu) Checklist Before You Buy', h1: 'Title deed (tapu) <span>checklist before you buy.</span>',
   desc: 'What to check on a Turkish title deed before buying: owner and share, mortgage, attachment, annotations, condominium vs. construction servitude, permits, occupancy and unpaid dues.',
@@ -81,8 +92,19 @@ export const TAPU_EN = {
 <h2>6. Day-to-day debts of the flat</h2>
 <p>Get written confirmation from the building management that there are no unpaid service charges. Confirm that electricity, water and gas accounts will be transferred without debt, and that compulsory earthquake insurance (DASK) is in force.</p>
 <h2>7. Tie payment to the transfer</h2>
-<p>The sale is completed at the land registry office with an official deed. Put any deposit terms in writing, and pay most of the price at the moment of transfer by traceable bank transfer. For off-plan purchases, a notarised sales-promise contract annotated on the title deed protects the buyer against third parties.</p>`,
+<p>The sale is completed at the land registry office with an official deed. Put any deposit terms in writing, and pay most of the price at the moment of transfer by traceable bank transfer. For off-plan purchases, a notarised sales-promise contract annotated on the title deed protects the buyer against third parties.</p>
+<h2>8. Secure Payment System (since 1 December 2026)</h2>
+<p>Under the Secure Payment System for real-estate sales announced by the Ministry of Trade, the sale price is held in a pooled account until the title is transferred. <b>In the first phase its use is optional.</b></p>
+<ul>
+<li>The seller selects the system and the pool-account bank while making the sale application in Web Tapu; both parties receive a reference number by text message.</li>
+<li>The buyer pays with that number in the mobile app of their own bank, which must be one of the participating banks. The land registry office does not complete the sale until the money is blocked.</li>
+<li>After the transfer the money goes to the seller; if the sale does not happen it is returned to the buyer.</li>
+<li>The Ministry warns against anyone who phones and asks you to send money: the process runs only through these steps.</li>
+</ul>
+<p>If you want to use it, agree on this with the seller before the application. The announcements do not explain how it works together with the foreign-exchange certificate (DAB) required from foreign buyers, so ask the land registry office or your bank.</p>`,
   sources: [
+    ['Ministry of Trade — Secure Payment System announcement, 1 Dec 2026 (Turkish)', 'https://ticaret.gov.tr/haberler/guvenli-odeme-sistemiyle-islemlerde-yeni-donem'],
+    ['Ministry of Trade — first phase and participating banks (Turkish)', 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor'],
     ['General Directorate of Land Registry and Cadastre (TKGM)', 'https://www.tkgm.gov.tr/'],
     ['e-Devlet — Title deed information inquiry (Turkish)', 'https://www.turkiye.gov.tr/tkgm-tapu-bilgileri-sorgulama'],
     ['Condominium Law No. 634 (Turkish)', MEV(634)],
@@ -121,7 +143,8 @@ export const PROJE_TR = {
 <h2>Hazır alırken neye bakılır?</h2>
 <p>Tapu kayıtları, iskân, yapım yılı, aidat borcu ve binanın deprem durumu öne çıkar. Adım adım kontroller için <a href="/rehber/tapu-kontrol-listesi/">tapu kontrol listemize</a> bakın. Eski binalarda, binanın kentsel dönüşüm kapsamına girip girmeyeceğini de sorun.</p>
 <h2>NEXERA’da durum</h2>
-<p>NEXERA’nın ortağı olduğu Erenköy projesi (3450 ada 186 parsel, 999,03 m²; 28 bağımsız bölüm, 2 bodrum + zemin + 8 kat) hazırlık aşamasındadır; daire tipleri, fiyatlar ve teslim tarihi henüz açıklanmadı ve şu an satışta daire yoktur. Satışa açıldığında ruhsat, şartname ve ödeme planı bilgilerini yazılı olarak paylaşacağız.</p>`,
+<p>NEXERA’nın satıştaki projesi Pendik Esenyalı’daki <a href="/nexera-port/">NEXERA PORT</a>’tur: 1+1 ve 2+1 daireler; %50 peşinat, kalanı 36, 24 veya 12 ay faizsiz. Projeden alımdır ve <b>yapı ruhsatı henüz alınmamıştır</b>; yukarıdaki kontrol listesini bu proje için de uygulayın.</p>
+<p>NEXERA’nın ortağı olduğu Erenköy projesi (3450 ada 186 parsel, 998,99 m²; 28 bağımsız bölüm, 2 bodrum + zemin + 8 kat) hazırlık aşamasındadır; daire tipleri, fiyatlar ve teslim tarihi henüz açıklanmadı ve bu projede satışta daire yoktur. Satışa açıldığında ruhsat, şartname ve ödeme planı bilgilerini yazılı olarak paylaşacağız.</p>`,
   sources: [
     ['634 sayılı Kat Mülkiyeti Kanunu', MEV(634)],
     ['3194 sayılı İmar Kanunu', MEV(3194)],
@@ -159,7 +182,8 @@ export const PROJE_EN = {
 <h2>Completed: what to check</h2>
 <p>Title-deed records, the occupancy permit, construction year, unpaid dues and the building’s earthquake resistance matter most. Use our <a href="/en/guides/title-deed-checklist/">title deed checklist</a>. In older buildings, also ask whether the building may enter an urban-renewal process.</p>
 <h2>NEXERA today</h2>
-<p>The Erenköy project in which NEXERA is a partner (block 3450, parcel 186, 999.03 m²; 28 independent units, 2 basements + ground + 8 floors) is in pre-construction; unit types, prices and the delivery date have not been announced and no units are on sale yet. When sales open we will provide the permit, specifications and payment plan in writing.</p>`,
+<p>NEXERA’s project on sale is <a href="/en/nexera-port/">NEXERA PORT</a> in Esenyalı, Pendik: one- and two-bedroom apartments, 50% down and the balance over 36, 24 or 12 months interest-free. It is an off-plan purchase and <b>the building permit has not been issued yet</b>, so apply the checklist above to it as well.</p>
+<p>The Erenköy project in which NEXERA is a partner (block 3450, parcel 186, 998.99 m²; 28 independent units, 2 basements + ground + 8 floors) is in pre-construction; unit types, prices and the delivery date have not been announced and no units in that project are on sale yet. When sales open we will provide the permit, specifications and payment plan in writing.</p>`,
   sources: [
     ['Condominium Law No. 634 (Turkish)', MEV(634)],
     ['Zoning Law No. 3194 (Turkish)', MEV(3194)],

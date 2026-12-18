@@ -6,5 +6,6 @@ import { MUT_EN, AKILLI_EN } from './icerik-rehber-3.mjs';
 import { ALIVE_EN } from './icerik-alive.mjs';
 import { DONUSUM_EN } from './icerik-rehber-4.mjs';
 import { PORT_EN } from './icerik-port.mjs';
-export const EN_GUIDE_LIST = [YAB_EN, MAL_EN, TAPU_EN, PROJE_EN, KIRA_EN, AKILLI_EN, MUT_EN, DONUSUM_EN];
+import { NEREDE_EN } from './icerik-rehber-5.mjs';
+export const EN_GUIDE_LIST = [NEREDE_EN, YAB_EN, MAL_EN, TAPU_EN, PROJE_EN, KIRA_EN, AKILLI_EN, MUT_EN, DONUSUM_EN];
 export const EN = [EN_HOME(EN_GUIDE_LIST), EN_GUIDES(EN_GUIDE_LIST), ALIVE_EN, PORT_EN, GIZLILIK_EN, ...EN_GUIDE_LIST];

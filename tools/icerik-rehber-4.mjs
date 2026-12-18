@@ -39,7 +39,7 @@ export const DONUSUM_EN = {
 <h2>Costs and VAT</h2>
 <p>For new homes delivered in urban-renewal projects within the scope of Law No. 6306, a reduced VAT rate applies to the first 150 m² net; details and the other purchase costs are in our <a href="/en/guides/total-cost-of-buying-property-in-turkey/">total-cost guide</a>.</p>
 <h2>NEXERA in Erenköy</h2>
-<p>NEXERA İnşaat develops residential and urban-renewal projects on Istanbul’s Asian side. Its urban-renewal project is in Erenköy, Kadıköy, where NEXERA is a <b>partner</b>. The parcel area is <b>999.03 m²</b>; the planned building has <b>28 independent units</b> on 2 basements + ground + 8 floors. The project is at the <b>pre-construction</b> stage and the risky-building process under Law No. 6306 is ongoing. <b>No units are on sale</b>; prices, unit types and a delivery date have not been announced.</p>
+<p>NEXERA İnşaat develops residential and urban-renewal projects on Istanbul’s Asian side. Its urban-renewal project is in Erenköy, Kadıköy, where NEXERA is a <b>partner</b>. The parcel area is <b>998.99 m²</b>; the planned building has <b>28 independent units</b> on 2 basements + ground + 8 floors. The project is at the <b>pre-construction</b> stage and the risky-building process under Law No. 6306 is ongoing. <b>No units are on sale</b>; prices, unit types and a delivery date have not been announced.</p>
 <p>If you own a building in Kadıköy or Erenköy, you can ask for a free preliminary review of its zoning status, floor-area ratio and renewal options using the form below.</p>`,
   sources: [
     ['Law No. 6306 on the Transformation of Areas under Disaster Risk (Turkish)', MEV(6306)],

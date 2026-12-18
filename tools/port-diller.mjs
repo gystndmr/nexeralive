@@ -1,4 +1,4 @@
-// NEXERA PORT tanıtım sayfaları — Arapça (/ar/nexera-port/) ve Rusça (/ru/nexera-port/).
+// NEXERA PORT tanıtım sayfaları — Arapça (/ar/), Rusça (/ru/) ve Farsça (/fa/nexera-port/).
 // Kullanım: node tools/port-diller.mjs  (rehber.mjs'den sonra). Rakamlar icerik-port.mjs ile aynı kaynaktan: www/port 22.11.2026 fiyat listesi.
 // Teslim tarihi ve vatandaşlık uygunluğu yazılmaz; getiri vaadi yok.
 import fs from 'node:fs';
@@ -7,26 +7,26 @@ import { ldPort } from './icerik-port.mjs';
 
 const OUT = new URL('../www/', import.meta.url).pathname;
 const GUN = '2026-12-18';
-const ALT = [['tr', SITE + '/nexera-port/'], ['en', SITE + '/en/nexera-port/'], ['ar', SITE + '/ar/nexera-port/'], ['ru', SITE + '/ru/nexera-port/']];
-const LOGO = `<svg viewBox="-4 -4 211 155" aria-hidden="true"><path fill="#3d8bff" d="M0 5L42 5L128 72L100 90L40 47L40 135L0 150Z"/><path fill="#3d8bff" d="M96 0L203 73L96 147L96 110L148 73L96 38Z"/></svg>`;
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const ALT = [['tr', SITE + '/nexera-port/'], ['en', SITE + '/en/nexera-port/'], ['ar', SITE + '/ar/nexera-port/'], ['ru', SITE + '/ru/nexera-port/'], ['fa', SITE + '/fa/nexera-port/']];
+export const LOGO = `<svg viewBox="-4 -4 211 155" aria-hidden="true"><path fill="#3d8bff" d="M0 5L42 5L128 72L100 90L40 47L40 135L0 150Z"/><path fill="#3d8bff" d="M96 0L203 73L96 147L96 110L148 73L96 38Z"/></svg>`;
+export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
-const css = `:root{--ink:#040914;--gold:#d9b878;--gold2:#f6dca6;--text:#e8edf6;--muted:#8c9bb8;--line:rgba(217,184,120,.22);--line2:rgba(120,160,230,.18)}
+export const css = `:root{--ink:#040914;--gold:#d9b878;--gold2:#f6dca6;--text:#e8edf6;--muted:#8c9bb8;--line:rgba(217,184,120,.22);--line2:rgba(120,160,230,.18)}
 *{box-sizing:border-box;margin:0;padding:0}html{background:var(--ink)}body{background:radial-gradient(120% 60% at 80% 0%,#0b1d3d 0,var(--ink) 60%) fixed;color:var(--text);font:400 17px/1.8 Manrope,system-ui,sans-serif}
-html[lang=ar] body{font-family:Cairo,Manrope,system-ui,sans-serif}a{color:var(--gold2)}
+html[lang=ar] body{font-family:Cairo,Manrope,system-ui,sans-serif}html[lang=fa] body{font-family:Vazirmatn,Manrope,system-ui,sans-serif}html[lang=ar] :is(h1,h2,.k,nav a,.btns a){font-family:Cairo,Manrope,sans-serif;letter-spacing:0}html[lang=fa] :is(h1,h2,.k,nav a,.btns a){font-family:Vazirmatn,Manrope,sans-serif;letter-spacing:0}a{color:var(--gold2)}
 header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px clamp(16px,5vw,64px);flex-wrap:wrap}header a.logo{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--text);font:600 14px Manrope;letter-spacing:.5em}header svg{width:38px}
 header nav{display:flex;flex-wrap:wrap;gap:8px}header nav a{font:400 12px Manrope;color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:5px 10px}header nav a[aria-current]{color:var(--gold2);border-color:var(--gold)}
 main{max-width:860px;margin:0 auto;padding:30px clamp(16px,5vw,40px) 60px}.k{font:400 12px Manrope;letter-spacing:.2em;color:var(--gold)}
 h1{font:500 clamp(30px,5vw,50px)/1.2 Manrope,serif;margin:16px 0 20px;color:#fff}h1 span{color:var(--gold2)}.lead{font-size:19px;color:#d5ddee;margin-bottom:22px}
 .answer{border:1px solid var(--line);background:rgba(217,184,120,.06);padding:18px 20px;margin:0 0 30px}.answer b{display:block;font-size:12px;letter-spacing:.15em;color:var(--gold);margin-bottom:6px}
-h2{font:600 clamp(22px,3vw,28px)/1.3 Manrope;color:#fff;margin:36px 0 12px}p{margin:0 0 16px;color:#c9d2e4}ul{margin:0 0 16px;padding-inline-start:22px;color:#c9d2e4}li{margin:6px 0}b{color:#fff;font-weight:600}
+h2{font:600 clamp(22px,3vw,28px)/1.3 Manrope;color:#fff;margin:36px 0 12px}p{margin:0 0 16px;color:#c9d2e4}ul,ol{margin:0 0 16px;padding-inline-start:22px;color:#c9d2e4}li{margin:6px 0}b{color:#fff;font-weight:600}
 .tw{overflow-x:auto;margin:6px 0 22px}table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}th,td{border-bottom:1px solid var(--line2);padding:10px 12px;text-align:start;color:#c9d2e4}th{font-size:12px;color:var(--gold);font-weight:400}
 .note{font-size:14px;color:var(--muted);border-inline-start:1px solid var(--line);padding-inline-start:14px;margin:26px 0}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.btns a{font:600 13px Manrope;padding:12px 18px;border:1px solid var(--gold);color:var(--gold2);text-decoration:none}.btns a.ana{background:var(--gold);color:var(--ink)}
 .num{direction:ltr;unicode-bidi:isolate;display:inline-block}
 footer{border-top:1px solid var(--line2);padding:26px clamp(16px,5vw,64px);font:400 12px/1.9 Manrope;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}footer a{color:var(--muted)}`;
 
-const N = s => `<span class="num">${s}</span>`;
+export const N = s => `<span class="num">${s}</span>`;
 
 const T = {
   ar: {
@@ -37,13 +37,14 @@ const T = {
     h1: 'NEXERA PORT: <span>شقق للبيع في بنديك، إسطنبول.</span>',
     lead: 'NEXERA PORT مشروع سكني من بلوكين تطوّره شركة نكسيرا للإنشاءات (NEXERA İnşaat) في حي إسنيالي بمنطقة بنديك على الجانب الآسيوي من إسطنبول. الشقق معروضة للبيع: اختر الشقة على مخطط المبنى واطّلع على سعرها وخطة الدفع في صفحة <a href="/port/#ar">nexeralive.com/port</a> باللغة العربية.',
     shortH: 'الإجابة المختصرة',
-    answer: `NEXERA PORT مشروع سكني معروض للبيع لشركة نكسيرا للإنشاءات في إسنيالي، بنديك، إسطنبول. تضم قائمة الأسعار بتاريخ ${N('22.11.2026')} عدد ${N('101')} شقة في بلوكين: شقق بغرفة نوم واحدة (1+1) بمساحة إجمالية ${N('44–52')} م²، وشقق بغرفتي نوم (2+1) بمساحة إجمالية ${N('63–84')} م²، وأسعار القائمة من ${N('3.84')} إلى ${N('7.48')} مليون ليرة تركية شاملة ضريبة القيمة المضافة. الدفع: دفعة أولى ${N('50%')} والباقي على ${N('36')} أو ${N('24')} أو ${N('12')} شهرًا بدون فوائد، أو خصم ${N('20%')} عند الدفع نقدًا.`,
+    answer: `NEXERA PORT مشروع سكني معروض للبيع لشركة نكسيرا للإنشاءات في إسنيالي، بنديك، إسطنبول. تضم قائمة الأسعار بتاريخ ${N('22.11.2026')} عدد ${N('101')} شقة في بلوكين: شقق بغرفة نوم واحدة (1+1) بمساحة إجمالية ${N('44–52')} م²، وشقق بغرفتي نوم (2+1) بمساحة إجمالية ${N('63–84')} م²، وأسعار القائمة من ${N('3.84')} إلى ${N('7.48')} مليون ليرة تركية شاملة ضريبة القيمة المضافة. الدفع: دفعة أولى ${N('50%')} والباقي على ${N('36')} أو ${N('24')} أو ${N('12')} شهرًا بدون فوائد، أو خصم ${N('20%')} عند الدفع نقدًا. لم تصدر رخصة البناء بعد.`,
     h2a: 'لمحة عن المشروع',
     list: [
       '<b>الموقع:</b> حي إسنيالي، بنديك، إسطنبول (الجانب الآسيوي).',
       '<b>البلوكات:</b> بلوك A من 8 طوابق، وبلوك B من 5 طوابق. موقف سيارات وملجأ في الطابق السفلي؛ موقف لسيارة واحدة لكل شقة.',
       '<b>أنواع الشقق:</b> 1+1 (غرفة نوم وصالة) و2+1 (غرفتا نوم وصالة). شقق مطلة على الحديقة أو الطريق أو جهة المطار، وشقق زاوية.',
-      '<b>المطوّر والمنفّذ:</b> نكسيرا للإنشاءات (Nexera İnşaat Limited Şirketi)، إسطنبول، منذ 2015.'
+      '<b>المطوّر والمنفّذ:</b> نكسيرا للإنشاءات (Nexera İnşaat Limited Şirketi)، إسطنبول، منذ 2015.',
+      '<b>رخصة البناء:</b> لم تصدر رخصة البناء للمشروع بعد. راجعوا العقد وشروط الدفع مع محامٍ مستقل قبل التوقيع، واسألونا عن الوضع الحالي.'
     ],
     h2b: 'نطاقات الأسعار (قائمة 22.11.2026)',
     th: ['البلوك', 'النوع', 'المساحة الإجمالية', 'سعر القائمة (شامل الضريبة)'],
@@ -52,7 +53,7 @@ const T = {
     h2c: 'خيارات الدفع',
     pay: ['<b>نقدًا:</b> خصم 20% من سعر القائمة.', '<b>بالتقسيط:</b> دفعة أولى 50%، والباقي على 36 أو 24 أو 12 شهرًا <b>بدون فوائد</b>. تزداد الأقساط بالليرة كل 6 أشهر.', '<b>العربون:</b> 5% من السعر، يُخصم من الدفعة الأولى.', 'رسوم الطابو والكاتب العدل وتكاليف الاشتراكات (الكهرباء والماء وغيرها) على المشتري.'],
     h2d: 'المشترون الأجانب والجنسية',
-    cit: 'يمكن للمواطنين الأجانب الشراء في NEXERA PORT، وقوائم الأسعار وخطط الدفع متوفرة بالعربية. أما ما إذا كان شراء معيّن يمكن أن يدعم طلب الجنسية التركية عن طريق الاستثمار العقاري فيعتمد على شروط رسمية — مثل القيمة التقديرية للعقار وطريقة الدفع والشرح المسجّل في سند الملكية — ويُدرس لكل حالة على حدة. <b>اسألونا عن الأهلية.</b> نكسيرا شركة تطوير وبناء، وليست مكتب محاماة ولا مستشارًا للجنسية؛ للاطلاع على القواعد الرسمية راجعوا <a href="https://www.tkgm.gov.tr/" rel="noopener" target="_blank">المديرية العامة للطابو والمساحة</a> و<a href="https://www.nvi.gov.tr/" rel="noopener" target="_blank">المديرية العامة للنفوس والجنسية</a>، واستعينوا بمحامٍ مستقل لحالتكم.',
+    cit: 'يمكن للمواطنين الأجانب الشراء في NEXERA PORT، وقوائم الأسعار وخطط الدفع متوفرة بالعربية. خطوات الشراء في <a href="/ar/buying-property-in-istanbul/">دليل الشراء للأجانب</a>. أما ما إذا كان شراء معيّن يمكن أن يدعم طلب الجنسية التركية عن طريق الاستثمار العقاري فيعتمد على شروط رسمية — مثل القيمة التقديرية للعقار وطريقة الدفع والشرح المسجّل في سند الملكية — ويُدرس لكل حالة على حدة. <b>اسألونا عن الأهلية.</b> نكسيرا شركة تطوير وبناء، وليست مكتب محاماة ولا مستشارًا للجنسية؛ للاطلاع على القواعد الرسمية راجعوا <a href="https://www.tkgm.gov.tr/" rel="noopener" target="_blank">المديرية العامة للطابو والمساحة</a> و<a href="https://www.nvi.gov.tr/" rel="noopener" target="_blank">المديرية العامة للنفوس والجنسية</a>، واستعينوا بمحامٍ مستقل لحالتكم.',
     h2e: 'المستندات',
     docs: '<a href="/port/pdf/NEXERA_PORT_Price_List_AR.pdf">قائمة الأسعار (PDF)</a> · <a href="/port/pdf/NEXERA_PORT_Price_Plan_AR.pdf">خطط الدفع (PDF)</a>',
     note: 'الأسعار من قائمة 22.11.2026 وتشمل ضريبة القيمة المضافة. الصور والمخطط توضيحية وتُعتمد نهائيًا مع المشروع المعماري. تحتفظ نكسيرا بحق تغيير الأسعار والشروط. لا تذكر هذه الصفحة موعد التسليم؛ اسألونا عن الجدول الحالي. لا تتضمن هذه الصفحة أي وعد بعائد أو بارتفاع القيمة.',
@@ -68,13 +69,14 @@ const T = {
     h1: 'NEXERA PORT: <span>квартиры на продажу в Пендике, Стамбул.</span>',
     lead: 'NEXERA PORT — жилой комплекс из двух блоков, который строит компания NEXERA İnşaat в районе Эсеньялы (Пендик) на азиатской стороне Стамбула. Квартиры в продаже: выберите квартиру на схеме здания и посмотрите цену и план оплаты на странице <a href="/port/#ru">nexeralive.com/port</a> на русском языке.',
     shortH: 'КОРОТКО',
-    answer: 'NEXERA PORT — жилой проект NEXERA İnşaat в продаже в Эсеньялы, Пендик, Стамбул. В прайс-листе от 22.11.2026 — 101 квартира в двух блоках: однокомнатные (1+1) общей площадью 44–52 м² и двухкомнатные (2+1) общей площадью 63–84 м²; цены по прайс-листу 3,84–7,48 млн турецких лир с НДС. Оплата: первый взнос 50% и остаток на 36, 24 или 12 месяцев без процентов, либо скидка 20% при полной оплате.',
+    answer: 'NEXERA PORT — жилой проект NEXERA İnşaat в продаже в Эсеньялы, Пендик, Стамбул. В прайс-листе от 22.11.2026 — 101 квартира в двух блоках: однокомнатные (1+1) общей площадью 44–52 м² и двухкомнатные (2+1) общей площадью 63–84 м²; цены по прайс-листу 3,84–7,48 млн турецких лир с НДС. Оплата: первый взнос 50% и остаток на 36, 24 или 12 месяцев без процентов, либо скидка 20% при полной оплате. Разрешение на строительство ещё не получено.',
     h2a: 'О проекте',
     list: [
       '<b>Расположение:</b> район Эсеньялы, Пендик, Стамбул (азиатская сторона).',
       '<b>Блоки:</b> блок A — 8 этажей, блок B — 5 этажей. На подземном этаже — парковка и убежище; одно машино-место на каждую квартиру.',
       '<b>Типы квартир:</b> 1+1 (спальня и гостиная) и 2+1 (две спальни и гостиная). Квартиры с видом на сад, дорогу или в сторону аэропорта, угловые квартиры.',
-      '<b>Девелопер и застройщик:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Стамбул, с 2015 года.'
+      '<b>Девелопер и застройщик:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Стамбул, с 2015 года.',
+      '<b>Разрешение на строительство:</b> ещё не получено. До подписания проверьте договор и условия оплаты с независимым юристом и уточните у нас текущий статус.'
     ],
     h2b: 'Цены (прайс-лист от 22.11.2026)',
     th: ['Блок', 'Тип', 'Общая площадь', 'Цена по прайсу (с НДС)'],
@@ -83,13 +85,45 @@ const T = {
     h2c: 'Варианты оплаты',
     pay: ['<b>Полная оплата:</b> скидка 20% от цены по прайс-листу.', '<b>Рассрочка:</b> первый взнос 50%, остаток на 36, 24 или 12 месяцев <b>без процентов</b>. Платежи в лирах увеличиваются каждые 6 месяцев.', '<b>Задаток:</b> 5% от цены, засчитывается в первый взнос.', 'Пошлину за тапу (свидетельство о праве собственности), нотариальные расходы и подключение коммунальных услуг оплачивает покупатель.'],
     h2d: 'Иностранные покупатели и гражданство',
-    cit: 'Иностранные граждане могут покупать квартиры в NEXERA PORT; прайс-листы и планы оплаты есть на русском языке. Может ли конкретная покупка стать основанием для заявления на турецкое гражданство за инвестиции в недвижимость, зависит от официальных условий — оценочной стоимости, способа оплаты и отметки в тапу — и проверяется в каждом случае отдельно. <b>Спросите нас о соответствии.</b> NEXERA — девелопер и застройщик, а не юридическая фирма и не консультант по гражданству; официальные правила смотрите на сайтах <a href="https://www.tkgm.gov.tr/" rel="noopener" target="_blank">Главного управления земельного кадастра (TKGM)</a> и <a href="https://www.nvi.gov.tr/" rel="noopener" target="_blank">Главного управления по делам населения и гражданства (NVİ)</a>, а по своему случаю обратитесь к независимому юристу.',
+    cit: 'Иностранные граждане могут покупать квартиры в NEXERA PORT; прайс-листы и планы оплаты есть на русском языке. Порядок покупки описан в <a href="/ru/buying-property-in-istanbul/">руководстве для иностранцев</a>. Может ли конкретная покупка стать основанием для заявления на турецкое гражданство за инвестиции в недвижимость, зависит от официальных условий — оценочной стоимости, способа оплаты и отметки в тапу — и проверяется в каждом случае отдельно. <b>Спросите нас о соответствии.</b> NEXERA — девелопер и застройщик, а не юридическая фирма и не консультант по гражданству; официальные правила смотрите на сайтах <a href="https://www.tkgm.gov.tr/" rel="noopener" target="_blank">Главного управления земельного кадастра (TKGM)</a> и <a href="https://www.nvi.gov.tr/" rel="noopener" target="_blank">Главного управления по делам населения и гражданства (NVİ)</a>, а по своему случаю обратитесь к независимому юристу.',
     h2e: 'Документы',
     docs: '<a href="/port/pdf/NEXERA_PORT_Price_List_RU.pdf">Прайс-лист (PDF)</a> · <a href="/port/pdf/NEXERA_PORT_Price_Plan_RU.pdf">Планы оплаты (PDF)</a>',
     note: 'Цены из прайс-листа от 22.11.2026, включая НДС. Изображения и схема носят иллюстративный характер и уточняются архитектурным проектом. NEXERA оставляет за собой право изменять цены и условия. Срок сдачи на этой странице не указан — уточняйте у нас. Страница не содержит обещаний доходности или роста стоимости.',
     contact: 'Информация и просмотры',
     btn: 'Выбрать квартиру', home: 'Главная',
     foot: 'NEXERA İnşaat · Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Картал / Стамбул'
+  },
+  fa: {
+    dir: 'rtl', hash: 'en', loc: 'fa',
+    title: 'NEXERA PORT: آپارتمان‌های فروشی در پندیک، استانبول',
+    desc: 'NEXERA PORT پروژهٔ مسکونی شرکت NEXERA İnşaat در محلهٔ اسن‌یالی، پندیک، در بخش آسیایی استانبول است: بلوک A با ۸ طبقه و بلوک B با ۵ طبقه، آپارتمان‌های ۱+۱ و ۲+۱ با متراژ ناخالص ۴۴ تا ۸۴ متر مربع. قیمت‌های فهرست ۲۲.۱۱.۲۰۲۶ از ۳٫۸۴ تا ۷٫۴۸ میلیون لیر با احتساب مالیات؛ ۵۰٪ پیش‌پرداخت و باقی‌مانده در ۳۶، ۲۴ یا ۱۲ ماه بدون بهره.',
+    kicker: 'NEXERA PORT · پندیک / اسن‌یالی · استانبول',
+    h1: 'NEXERA PORT: <span>آپارتمان‌های فروشی در پندیک، استانبول.</span>',
+    lead: 'NEXERA PORT یک پروژهٔ مسکونی دوبلوکی است که شرکت NEXERA İnşaat در محلهٔ اسن‌یالی منطقهٔ پندیک، در بخش آسیایی استانبول، توسعه می‌دهد. واحدها در حال فروش‌اند: واحد خود را روی نقشهٔ ساختمان انتخاب کنید و قیمت و برنامهٔ پرداخت آن را در <a href="/port/#en">nexeralive.com/port</a> به انگلیسی، عربی، روسی یا ترکی ببینید.',
+    shortH: 'پاسخ کوتاه',
+    answer: `NEXERA PORT پروژهٔ مسکونی در حال فروش شرکت NEXERA İnşaat در اسن‌یالی، پندیک، استانبول است. فهرست قیمت ${N('22.11.2026')} شامل ${N('101')} واحد در دو بلوک است: واحدهای یک‌خوابه (${N('1+1')}) با متراژ ناخالص ${N('44–52')} متر مربع و واحدهای دوخوابه (${N('2+1')}) با متراژ ناخالص ${N('63–84')} متر مربع؛ قیمت فهرست از ${N('3.84')} تا ${N('7.48')} میلیون لیر ترکیه با احتساب مالیات بر ارزش افزوده. پرداخت: ${N('50%')} پیش‌پرداخت و باقی‌مانده در ${N('36')}، ${N('24')} یا ${N('12')} ماه بدون بهره، یا ${N('20%')} تخفیف برای پرداخت نقدی. پروانهٔ ساخت هنوز صادر نشده است.`,
+    h2a: 'پروژه در یک نگاه',
+    list: [
+      '<b>موقعیت:</b> محلهٔ اسن‌یالی، پندیک، استانبول (بخش آسیایی).',
+      '<b>بلوک‌ها:</b> بلوک A با ۸ طبقه و بلوک B با ۵ طبقه. پارکینگ و پناهگاه در زیرزمین؛ یک جای پارک برای هر واحد.',
+      '<b>نوع واحدها:</b> ۱+۱ (یک اتاق خواب و پذیرایی) و ۲+۱ (دو اتاق خواب و پذیرایی). واحدهای رو به باغ، خیابان یا سمت فرودگاه و واحدهای نبش.',
+      '<b>توسعه‌دهنده و سازنده:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi)، استانبول، از سال ۲۰۱۵.',
+      '<b>پروانهٔ ساخت:</b> پروانهٔ ساخت پروژه هنوز صادر نشده است. پیش از امضا، قرارداد و شرایط پرداخت را با یک وکیل مستقل بررسی کنید و وضعیت فعلی را از ما بپرسید.'
+    ],
+    h2b: 'محدودهٔ قیمت‌ها (فهرست ۲۲.۱۱.۲۰۲۶)',
+    th: ['بلوک', 'نوع', 'متراژ ناخالص', 'قیمت فهرست (با مالیات)'],
+    rows: [['بلوک A (۸ طبقه)', '1+1', '46–52 m²', '3.98 – 4.64 M TRY'], ['بلوک A (۸ طبقه)', '2+1', '63–84 m²', '5.46 – 7.48 M TRY'], ['بلوک B (۵ طبقه)', '1+1', '44 m²', '3.84 – 4.08 M TRY'], ['بلوک B (۵ طبقه)', '2+1', '73–76 m²', '6.37 – 6.84 M TRY']],
+    afterT: 'هر چه طبقه بالاتر باشد، قیمت هر متر مربع بیشتر است (M TRY = میلیون لیر ترکیه). قیمت، طبقه و نمای هر واحد و واحدهای رزروشده یا فروخته‌شده در <a href="/port/#en">صفحهٔ انتخاب واحد</a> به‌روز نمایش داده می‌شود. مبالغ دلاری آن صفحه با نرخ روز محاسبه می‌شود و فقط برای اطلاع است.',
+    h2c: 'روش‌های پرداخت',
+    pay: ['<b>نقدی:</b> ۲۰٪ تخفیف از قیمت فهرست.', '<b>اقساطی:</b> ۵۰٪ پیش‌پرداخت و باقی‌مانده در ۳۶، ۲۴ یا ۱۲ ماه <b>بدون بهره</b>. اقساط لیری هر ۶ ماه افزایش می‌یابد.', '<b>بیعانه:</b> ۵٪ قیمت که از پیش‌پرداخت کسر می‌شود.', 'هزینهٔ انتقال سند (تاپو)، دفتر اسناد رسمی و اشتراک آب، برق و گاز بر عهدهٔ خریدار است.'],
+    h2d: 'خریداران خارجی و شهروندی',
+    cit: 'اتباع خارجی می‌توانند در NEXERA PORT واحد بخرند؛ مراحل خرید را در <a href="/fa/buying-property-in-istanbul/">راهنمای خرید برای خارجی‌ها</a> توضیح داده‌ایم. اینکه یک خرید مشخص بتواند پشتوانهٔ درخواست شهروندی ترکیه از راه سرمایه‌گذاری ملکی باشد، به شرایط رسمی مانند ارزش کارشناسی، شیوهٔ پرداخت و قید ثبت‌شده در سند بستگی دارد و برای هر مورد جداگانه بررسی می‌شود. <b>دربارهٔ واجد شرایط بودن از ما بپرسید.</b> NEXERA سازنده است، نه دفتر حقوقی و نه مشاور شهروندی؛ قواعد رسمی را در <a href="https://www.tkgm.gov.tr/" rel="noopener" target="_blank">ادارهٔ کل ثبت اسناد و املاک ترکیه (TKGM)</a> و <a href="https://www.nvi.gov.tr/" rel="noopener" target="_blank">ادارهٔ کل ثبت احوال و شهروندی (NVİ)</a> ببینید و برای پروندهٔ خود با وکیل مستقل کار کنید.',
+    h2e: 'اسناد',
+    docs: '<a href="/port/pdf/NEXERA_PORT_Price_List_EN.pdf">فهرست قیمت (انگلیسی، PDF)</a> · <a href="/port/pdf/NEXERA_PORT_Price_Plan_EN.pdf">برنامه‌های پرداخت (انگلیسی، PDF)</a>',
+    note: 'قیمت‌ها از فهرست ۲۲.۱۱.۲۰۲۶ و با احتساب مالیات بر ارزش افزوده است. تصاویر و نقشه جنبهٔ نمایشی دارند و با پروژهٔ معماری نهایی می‌شوند. NEXERA حق تغییر قیمت‌ها و شرایط را برای خود محفوظ می‌دارد. تاریخ تحویل در این صفحه ذکر نشده است؛ برنامهٔ فعلی را از ما بپرسید. این صفحه هیچ وعده‌ای دربارهٔ بازده یا افزایش ارزش نمی‌دهد.',
+    contact: 'اطلاعات و قرار بازدید',
+    btn: 'انتخاب واحد', home: 'صفحهٔ اصلی',
+    foot: 'NEXERA İnşaat · Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B، کارتال / استانبول'
   }
 };
 
@@ -97,12 +131,12 @@ function page(lang){
   const t = T[lang], url = SITE + `/${lang}/nexera-port/`;
   const ld = [{ '@type': ORG['@type'], '@id': ORG['@id'] }, ...ldPort('en'),
     { '@type': 'WebPage', '@id': url + '#sayfa', url, name: t.title, description: t.desc, inLanguage: lang, dateModified: GUN, about: { '@id': SITE + '/port/#nexera-port' }, publisher: { '@id': ORG['@id'] }, isPartOf: { '@id': SITE + '/#site' } }];
-  const nav = ALT.map(([l, u]) => `<a href="${u.replace(SITE, '')}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${{ tr: 'TR', en: 'EN', ar: 'AR', ru: 'RU' }[l]}</a>`).join('');
+  const nav = ALT.map(([l, u]) => `<a href="${u.replace(SITE, '')}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${{ tr: 'TR', en: 'EN', ar: 'AR', ru: 'RU', fa: 'FA' }[l]}</a>`).join('');
   return `<!doctype html><html lang="${lang}" dir="${t.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(t.title)}</title><meta name="description" content="${esc(t.desc)}"><link rel="canonical" href="${url}">
 ${ALT.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join('')}<link rel="alternate" hreflang="x-default" href="${SITE}/en/nexera-port/">
 <meta name="theme-color" content="#050b18"><meta property="og:type" content="website"><meta property="og:site_name" content="NEXERA"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/og.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Cairo:wght@400;600&family=Vazirmatn:wght@400;600&display=swap" rel="stylesheet">
 <style>${css}</style><script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script><script src="/nx.js" defer></script></head>
 <body data-proje="port"><header><a class="logo" href="/en/" aria-label="NEXERA">${LOGO}NEXERA</a><nav aria-label="Language">${nav}</nav></header>
 <main><div class="k">${t.kicker}</div><h1>${t.h1}</h1><p class="lead">${t.lead}</p>
@@ -118,7 +152,7 @@ ${ALT.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join
 </main><footer><span>© ${new Date().getFullYear()} NEXERA İNŞAAT LTD. ŞTİ.</span><span>${t.foot}</span><span><a href="/en/privacy/">Privacy</a></span></footer></body></html>`;
 }
 
-for (const lang of ['ar', 'ru']){
+for (const lang of ['ar', 'ru', 'fa']){
   const dir = OUT + lang + '/nexera-port/'; fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(dir + 'index.html', page(lang)); console.log('/' + lang + '/nexera-port/');
 }

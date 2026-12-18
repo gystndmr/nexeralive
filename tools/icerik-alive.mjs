@@ -18,7 +18,7 @@ export const ALIVE_TR = {
   kicker: 'NEXERA ALIVE · AKILLI YAŞAM', title: 'NEXERA ALIVE: İstanbul’da Akıllı Daire ve Yapay Zekâ ile Yaşam', h1: 'NEXERA ALIVE: <span>yaşayan akıllı daire.</span>',
   desc: 'NEXERA ALIVE, NEXERA İnşaat konutlarının akıllı yaşam platformu: Base ALIVE, ALIVE+ ve SIGNATURE katmanları; aydınlatma, iklim, güvenlik, enerji ve yapay zekâ entegrasyonu; internet olmadan da çalışan altyapı ve NEXERA CARE satış sonrası hizmet.',
   lead: 'NEXERA ALIVE, NEXERA İnşaat’ın konutlara inşaat aşamasından itibaren yerleştirdiği akıllı yaşam platformudur. Amaç, sakinini tanıyan, öğrenen ve koruyan; teknolojisi görünmeyen ama her gün hissedilen bir daire.',
-  answer: 'NEXERA ALIVE, NEXERA İnşaat konutlarının akıllı yaşam platformudur ve üç katmandan oluşur: daireye dahil Base ALIVE (aydınlatma, iklim, temel güvenlik, mobil erişim), ALIVE+ (gelişmiş senaryolar, çoklu ortam, enerji optimizasyonu) ve SIGNATURE (yapay zekâ entegrasyonu, özel senaryo tasarımı, 7/24 danışmanlık). Altyapı inşaat sırasında kurulur ve internet kesildiğinde de temel işlevlerin çalışması (offline dayanıklılık) ilke olarak benimsenir. Paketlerin projeye göre ayrıntılı şartnamesi ve fiyatları, ilgili proje satışa açıldığında yazılı olarak açıklanır; şu an satışta daire yoktur.',
+  answer: 'NEXERA ALIVE, NEXERA İnşaat konutlarının akıllı yaşam platformudur ve üç katmandan oluşur: daireye dahil Base ALIVE (aydınlatma, iklim, temel güvenlik, mobil erişim), ALIVE+ (gelişmiş senaryolar, çoklu ortam, enerji optimizasyonu) ve SIGNATURE (yapay zekâ entegrasyonu, özel senaryo tasarımı, 7/24 danışmanlık). Altyapı inşaat sırasında kurulur ve internet kesildiğinde de temel işlevlerin çalışması (offline dayanıklılık) ilke olarak benimsenir. Paketlerin projeye göre ayrıntılı şartnamesi ve fiyatları, ilgili proje satışa açıldığında yazılı olarak açıklanır; satıştaki NEXERA PORT için paketlerin kapsamını bize sorun.',
   body: `
 <h2>Dört temel</h2>
 <ul>
@@ -37,7 +37,7 @@ ${KATMAN_TR}
 <h2>Gizlilik</h2>
 <p>Akıllı ev verileri kişisel veridir. NEXERA, ALIVE’ı 6698 sayılı Kişisel Verilerin Korunması Kanunu’na uygun tasarlamayı ilke edinir; hangi verinin nerede tutulduğu ve kimin erişebildiği, projenin şartnamesi ve aydınlatma metniyle birlikte açıklanacaktır.</p>
 <h2>Hangi projelerde?</h2>
-<p>ALIVE, NEXERA konut projelerinin standardıdır. Erenköy’deki projemiz (NEXERA’nın ortak olduğu proje) hazırlık aşamasındadır; daire tipleri, ALIVE katmanlarının bu projedeki ayrıntıları ve fiyatlar henüz açıklanmadı. Haberdar olmak için aşağıdaki formu doldurabilir ya da sağ alttaki danışmanımıza yazabilirsiniz.</p>
+<p>ALIVE, NEXERA konut projelerinin standardıdır. Erenköy’deki projemiz (NEXERA’nın ortak olduğu proje) hazırlık aşamasındadır; daire tipleri, ALIVE katmanlarının bu projedeki ayrıntıları ve fiyatlar henüz açıklanmadı. Pendik’te satışta olan <a href="/nexera-port/">NEXERA PORT</a> için hangi donanımın daireye dahil olduğunu şartname üzerinden bize sorun. Haberdar olmak için aşağıdaki formu doldurabilir ya da sağ alttaki danışmanımıza yazabilirsiniz.</p>
 <p>Akıllı daire alırken genel olarak neye bakılacağını <a href="/rehber/akilli-daire-rehberi/">akıllı daire rehberimizde</a> anlattık.</p>`,
   sources: [['NEXERA — Vizyon ve Akıllı Yaşam', 'https://nexeralive.com/vizyon/'], ['NEXERA — 3B daire', 'https://nexeralive.com/daire/']]
 };
@@ -48,7 +48,7 @@ export const ALIVE_EN = {
   kicker: 'NEXERA ALIVE · SMART LIVING', title: 'NEXERA ALIVE: Smart, AI-Integrated Apartments in Istanbul', h1: 'NEXERA ALIVE: <span>the apartment that lives with you.</span>',
   desc: 'NEXERA ALIVE is the smart-living platform of NEXERA İnşaat homes in Istanbul: Base ALIVE, ALIVE+ and SIGNATURE tiers covering lighting, climate, security, energy and AI integration, offline-resilient infrastructure and NEXERA CARE after-sales service.',
   lead: 'NEXERA ALIVE is the smart-living platform NEXERA İnşaat builds into its homes from the construction stage — an apartment that knows, learns and protects its residents, with technology you do not see but feel every day.',
-  answer: 'NEXERA ALIVE is the smart-living platform of NEXERA İnşaat homes, in three tiers: Base ALIVE, included with the apartment (lighting, climate, basic security, mobile access); ALIVE+ (advanced scenarios, multi-room media, energy optimisation); and SIGNATURE (AI integration, custom scenario design, 24/7 concierge support). The infrastructure is installed during construction, and basic functions are designed to keep working without the internet (offline resilience). Detailed specifications and prices per project are published in writing when that project opens for sale; no units are on sale at the moment.',
+  answer: 'NEXERA ALIVE is the smart-living platform of NEXERA İnşaat homes, in three tiers: Base ALIVE, included with the apartment (lighting, climate, basic security, mobile access); ALIVE+ (advanced scenarios, multi-room media, energy optimisation); and SIGNATURE (AI integration, custom scenario design, 24/7 concierge support). The infrastructure is installed during construction, and basic functions are designed to keep working without the internet (offline resilience). Detailed specifications and prices per project are published in writing when that project opens for sale; for NEXERA PORT, currently on sale, ask us which tiers and equipment apply.',
   body: `
 <h2>Four foundations</h2>
 <ul>
@@ -67,7 +67,7 @@ ${KATMAN_EN}
 <h2>Privacy</h2>
 <p>Smart-home data is personal data. NEXERA designs ALIVE to comply with Türkiye’s data-protection law (KVKK, Law No. 6698); what is stored where, and who can access it, will be set out in each project’s specification and privacy notice.</p>
 <h2>Which projects?</h2>
-<p>ALIVE is the standard for NEXERA residential projects. Our Erenköy project (in which NEXERA is a partner) is in pre-construction; unit types, tier details for that project and prices have not been announced. Leave your details below or chat with our assistant to be notified.</p>
+<p>ALIVE is the standard for NEXERA residential projects. Our Erenköy project (in which NEXERA is a partner) is in pre-construction; unit types, tier details for that project and prices have not been announced. For <a href="/en/nexera-port/">NEXERA PORT</a> in Pendik, which is on sale, ask us which equipment is included in the specification. Leave your details below or chat with our assistant to be notified.</p>
 <p>For general advice, see our <a href="/en/guides/smart-apartment-buyers-guide/">smart apartment buyer’s guide</a>.</p>`,
   sources: [['NEXERA — Vision and smart living (Turkish)', 'https://nexeralive.com/vizyon/'], ['NEXERA — 3D apartment (Turkish)', 'https://nexeralive.com/daire/']]
 };

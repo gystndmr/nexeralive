@@ -21,7 +21,7 @@
       "parsel": {
         "ada": "3450",
         "parsel": "186",
-        "alan_m2": 999.03
+        "alan_m2": 998.99
       },
       "durum": {
         "insaat": "hazirlik",
@@ -95,8 +95,8 @@
       "durum": {
         "insaat": "hazirlik",
         "satis": "satista",
-        "aciklama_tr": "Satışta: daire seçimi, fiyat ve ödeme planı nexeralive.com/port sayfasında (TR, EN, AR, RU).",
-        "aciklama_en": "On sale: choose a unit and see its price and payment plan at nexeralive.com/port (EN, AR, RU, TR)."
+        "aciklama_tr": "Satışta: daire seçimi, fiyat ve ödeme planı nexeralive.com/port sayfasında (TR, EN, AR, RU). Yapı ruhsatı henüz alınmadı.",
+        "aciklama_en": "On sale: choose a unit and see its price and payment plan at nexeralive.com/port (EN, AR, RU, TR). The building permit has not been issued yet."
       },
       "teslim": {
         "dogrulanmis_tarih": null,
@@ -130,9 +130,9 @@
       },
       "tapu_ruhsat": {
         "tapu_tipi": null,
-        "yapi_ruhsati": null,
+        "yapi_ruhsati": "alinmadi",
         "iskan": null,
-        "son_kontrol": null
+        "son_kontrol": "2026-12-18"
       },
       "vatandaslik_incelemesi": {
         "durum": "incelenmedi",
