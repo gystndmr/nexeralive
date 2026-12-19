@@ -66,7 +66,7 @@ const TOOLS = [{
     adres: { type: 'string', description: 'Building address or ada/parcel (urban renewal only)' },
     konu: { type: 'string', description: 'Short subject, e.g. "Erenköy satış listesi", "Kentsel dönüşüm ön değerlendirme"' },
     not: { type: 'string', description: 'Short summary of the conversation and questions, in Turkish, for the team' },
-    dil: { type: 'string', enum: ['tr', 'en', 'ar', 'ru', 'diger'], description: 'Language the visitor used' },
+    dil: { type: 'string', enum: ['tr', 'en', 'ar', 'ru', 'fa', 'de', 'fr', 'zh', 'diger'], description: 'Language the visitor used' },
     amac: { type: 'string', enum: ['oturum', 'yatirim', 'kira', 'tatil', 'vatandaslik', 'donusum', 'diger'] },
     para: { type: 'string', enum: ['TRY', 'USD', 'EUR', 'GBP'] },
     butce: { type: 'string', enum: ['b1', 'b2', 'b3', 'b4', 'b5', 'yok'], description: 'TRY: b1<5M b2 5–10M b3 10–20M b4 20–40M b5 40M+; other currencies: b1<150k b2 150–300k b3 300–500k b4 500k–1M b5 1M+; yok = not stated' },
@@ -87,7 +87,7 @@ const clean = (v, n = 300) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').t
 
 const ENUM = {
   tercih: ['telefon', 'whatsapp', 'eposta'],
-  dil: ['tr', 'en', 'ar', 'ru', 'diger'],
+  dil: ['tr', 'en', 'ar', 'ru', 'fa', 'de', 'fr', 'zh', 'diger'],
   para: ['TRY', 'USD', 'EUR', 'GBP'],
   butce: ['b1', 'b2', 'b3', 'b4', 'b5', 'yok'],
   amac: ['oturum', 'yatirim', 'kira', 'tatil', 'vatandaslik', 'donusum', 'diger'],
