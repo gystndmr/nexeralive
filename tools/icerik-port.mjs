@@ -5,7 +5,7 @@ import { ORG, SITE } from './kimlik.mjs';
 const GUN = '2026-12-18';
 const LISTE = '22.11.2026';
 const URL_TR = SITE + '/nexera-port/', URL_EN = SITE + '/en/nexera-port/';
-export const HRE_EXTRA = [['ar', SITE + '/ar/nexera-port/'], ['ru', SITE + '/ru/nexera-port/'], ['fa', SITE + '/fa/nexera-port/']];
+export const HRE_EXTRA = [['ar', SITE + '/ar/nexera-port/'], ['ru', SITE + '/ru/nexera-port/'], ['fa', SITE + '/fa/nexera-port/'], ['de', SITE + '/de/nexera-port/'], ['fr', SITE + '/fr/nexera-port/'], ['zh', SITE + '/zh/nexera-port/']];
 export { ldPort };
 
 const ldPort = (lang) => {
@@ -42,7 +42,7 @@ export const PORT_TR = {
   crumbs: [['Projeler', 'https://nexeralive.com/projeler/']], related: ['yabancilar-konut-satin-alma', 'konut-alim-maliyetleri', 'projeden-mi-hazir-mi'],
   kicker: 'NEXERA PORT · PENDİK / ESENYALI', title: 'NEXERA PORT: Pendik Esenyalı’da Satılık 1+1 ve 2+1 Daireler', h1: 'NEXERA PORT: <span>Pendik Esenyalı’da satılık daireler.</span>',
   desc: `NEXERA PORT, NEXERA İnşaat’ın Pendik Esenyalı’daki konut projesi: A Blok 8 kat, B Blok 5 kat; 1+1 (44–52 m² brüt) ve 2+1 (63–84 m² brüt) daireler. ${LISTE} fiyat listesi KDV dahil 3,84–7,48 milyon TL; %50 peşinat ve 36, 24 veya 12 ay faizsiz taksit.`,
-  lead: 'NEXERA PORT, İstanbul Anadolu yakasında, Pendik’in Esenyalı Mahallesi’nde NEXERA İnşaat’ın geliştirdiği iki bloklu konut projesidir. Daireler satıştadır; daireyi bina şeması üzerinden seçip fiyatını ve ödeme planını <a href="/port/">nexeralive.com/port</a> sayfasında Türkçe, İngilizce, Arapça ve Rusça görebilirsiniz.',
+  lead: 'NEXERA PORT, İstanbul Anadolu yakasında, Pendik’in Esenyalı Mahallesi’nde NEXERA İnşaat’ın geliştirdiği iki bloklu konut projesidir. Daireler satıştadır; daireyi bina şeması üzerinden seçip fiyatını ve ödeme planını <a href="/port/">nexeralive.com/port</a> sayfasında Türkçe, İngilizce, Arapça, Rusça, Farsça, Almanca, Fransızca ve Çince görebilirsiniz.',
   answer: `NEXERA PORT, Pendik Esenyalı’da NEXERA İnşaat’ın satıştaki konut projesidir. ${LISTE} fiyat listesinde iki blokta 101 daire yer alır: 1+1 daireler 44–52 m² brüt, 2+1 daireler 63–84 m² brüt; liste fiyatları KDV dahil 3,84–7,48 milyon TL. Ödeme: %50 peşinat ve kalanı 36, 24 veya 12 ay faizsiz taksit; peşin ödemede %20 indirim. Yapı ruhsatı henüz alınmamıştır. Güncel durum ve daire seçimi: nexeralive.com/port.`,
   ldExtra: ldPort('tr'),
   body: `
@@ -80,7 +80,7 @@ export const PORT_EN = {
   crumbs: [], related: ['buying-property-in-turkey-as-a-foreigner', 'total-cost-of-buying-property-in-turkey', 'title-deed-checklist'],
   kicker: 'NEXERA PORT · PENDIK / ESENYALI · ISTANBUL', title: 'NEXERA PORT: Apartments for Sale in Pendik, Istanbul', h1: 'NEXERA PORT: <span>apartments for sale in Pendik, Istanbul.</span>',
   desc: `NEXERA PORT is NEXERA İnşaat’s residential project in Esenyalı, Pendik (Istanbul, Asian side): Block A (8 floors) and Block B (5 floors), 1+1 and 2+1 apartments of 44–84 m² gross. ${LISTE} list prices TRY 3.84–7.48 million incl. VAT; 50% down payment and 36, 24 or 12 months interest-free.`,
-  lead: 'NEXERA PORT is a two-block residential project developed by NEXERA İnşaat in the Esenyalı neighbourhood of Pendik, on Istanbul’s Asian side. Apartments are on sale: choose a unit on the building plan and see its price and payment plan at <a href="/port/#en">nexeralive.com/port</a>, available in English, Arabic, Russian and Turkish.',
+  lead: 'NEXERA PORT is a two-block residential project developed by NEXERA İnşaat in the Esenyalı neighbourhood of Pendik, on Istanbul’s Asian side. Apartments are on sale: choose a unit on the building plan and see its price and payment plan at <a href="/port/#en">nexeralive.com/port</a>, available in English, Turkish, Arabic, Russian, Persian, German, French and Chinese.',
   answer: `NEXERA PORT is NEXERA İnşaat’s residential project on sale in Esenyalı, Pendik, Istanbul. The ${LISTE} price list covers 101 apartments in two blocks: one-bedroom (1+1) units of 44–52 m² gross and two-bedroom (2+1) units of 63–84 m² gross, at list prices of TRY 3.84–7.48 million including VAT. Payment: 50% down and the rest over 36, 24 or 12 months interest-free, or 20% off for full cash payment. The building permit has not been issued yet. Live availability: nexeralive.com/port.`,
   ldExtra: ldPort('en'),
   body: `

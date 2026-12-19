@@ -29,7 +29,7 @@ const C_TR = [['Rehberler', 'https://nexeralive.com/rehber/']], C_EN = [['Guides
 
 // ===================== 1. YABANCILAR İÇİN KONUT ALIMI =====================
 export const YAB_TR = {
-  slug: 'yabancilar-konut-satin-alma', path: '/rehber/yabancilar-konut-satin-alma/', alt: '/en/guides/buying-property-in-turkey-as-a-foreigner/', hreExtra: [['ar', 'https://nexeralive.com/ar/buying-property-in-istanbul/'], ['ru', 'https://nexeralive.com/ru/buying-property-in-istanbul/'], ['fa', 'https://nexeralive.com/fa/buying-property-in-istanbul/']], type: 'article', updated: GUNCEL, amac: 'yatirim', crumbs: C_TR,
+  slug: 'yabancilar-konut-satin-alma', path: '/rehber/yabancilar-konut-satin-alma/', alt: '/en/guides/buying-property-in-turkey-as-a-foreigner/', hreExtra: [['ar', 'https://nexeralive.com/ar/buying-property-in-istanbul/'], ['ru', 'https://nexeralive.com/ru/buying-property-in-istanbul/'], ['fa', 'https://nexeralive.com/fa/buying-property-in-istanbul/'], ['de', 'https://nexeralive.com/de/buying-property-in-istanbul/'], ['fr', 'https://nexeralive.com/fr/buying-property-in-istanbul/'], ['zh', 'https://nexeralive.com/zh/buying-property-in-istanbul/']], type: 'article', updated: GUNCEL, amac: 'yatirim', crumbs: C_TR,
   related: ['konut-alim-maliyetleri', 'tapu-kontrol-listesi', 'projeden-mi-hazir-mi', 'kira-geliri-giderler-riskler'],
   kicker: 'REHBER · YABANCI ALICI', title: 'Yabancılar Türkiye’de Konut Nasıl Satın Alır? Adım Adım', h1: 'Yabancılar için Türkiye’de <span>konut alımı.</span>',
   desc: 'Yabancı uyruklu alıcılar için Türkiye’de konut satın alma adımları: kimler alabilir, sınırlamalar, değerleme raporu, döviz alım belgesi (DAB), tercüman ve tapu günü.',
@@ -65,7 +65,7 @@ export const YAB_TR = {
 };
 
 export const YAB_EN = {
-  slug: 'buying-property-in-turkey-as-a-foreigner', path: '/en/guides/buying-property-in-turkey-as-a-foreigner/', alt: '/rehber/yabancilar-konut-satin-alma/', hreExtra: [['ar', 'https://nexeralive.com/ar/buying-property-in-istanbul/'], ['ru', 'https://nexeralive.com/ru/buying-property-in-istanbul/'], ['fa', 'https://nexeralive.com/fa/buying-property-in-istanbul/']], type: 'article', updated: GUNCEL, amac: 'yatirim', crumbs: C_EN,
+  slug: 'buying-property-in-turkey-as-a-foreigner', path: '/en/guides/buying-property-in-turkey-as-a-foreigner/', alt: '/rehber/yabancilar-konut-satin-alma/', hreExtra: [['ar', 'https://nexeralive.com/ar/buying-property-in-istanbul/'], ['ru', 'https://nexeralive.com/ru/buying-property-in-istanbul/'], ['fa', 'https://nexeralive.com/fa/buying-property-in-istanbul/'], ['de', 'https://nexeralive.com/de/buying-property-in-istanbul/'], ['fr', 'https://nexeralive.com/fr/buying-property-in-istanbul/'], ['zh', 'https://nexeralive.com/zh/buying-property-in-istanbul/']], type: 'article', updated: GUNCEL, amac: 'yatirim', crumbs: C_EN,
   related: ['total-cost-of-buying-property-in-turkey', 'title-deed-checklist', 'off-plan-vs-completed-property', 'rental-income-costs-and-risks'],
   kicker: 'GUIDE · FOREIGN BUYERS', title: 'Buying Property in Turkey as a Foreigner: Step by Step', h1: 'Buying property in Türkiye <span>as a foreigner.</span>',
   desc: 'How foreigners buy property in Türkiye: who can buy, legal limits, the valuation report, the foreign-exchange purchase certificate (DAB), sworn translators and the day at the land registry.',

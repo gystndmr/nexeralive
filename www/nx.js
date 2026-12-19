@@ -55,7 +55,7 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var g = function (n) { var el = f.elements[n]; if (!el) return ''; if (el.length && !el.tagName) { for (var i = 0; i < el.length; i++) if (el[i].checked) return el[i].value; return ''; } return el.type === 'checkbox' ? el.checked : String(el.value || '').trim(); };
-      var data = { kaynak: 'alici-formu', ad: g('ad'), telefon: g('telefon'), eposta: g('eposta'), tercih: g('tercih'), dil: g('dil'), para: g('para'), butce: g('butce'), bolge: g('bolge'), amac: g('amac'), zamanlama: g('zamanlama'), proje: g('proje'), mesaj: g('mesaj'), aydinlatma: g('aydinlatma') === true, pazarlama: g('pazarlama') === true, web: g('web'), sayfa: path, ref: REF, utm: sget('nx-utm') || '' };
+      var data = { kaynak: 'alici-formu', ad: g('ad'), telefon: g('telefon'), eposta: g('eposta'), tercih: g('tercih'), dil: g('dil') || (d.documentElement.lang || '').slice(0, 2), para: g('para'), butce: g('butce'), bolge: g('bolge'), amac: g('amac'), zamanlama: g('zamanlama'), proje: g('proje'), mesaj: g('mesaj'), aydinlatma: g('aydinlatma') === true, pazarlama: g('pazarlama') === true, web: g('web'), sayfa: path, ref: REF, utm: sget('nx-utm') || '' };
       if (!data.ad || (!/\d{7,}/.test(data.telefon.replace(/\D/g, '')) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.eposta))) { show(T.need); return; }
       if (!data.aydinlatma) { show(T.priv); return; }
       btn.disabled = true; show(T.send, true);

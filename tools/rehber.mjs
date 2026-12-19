@@ -34,6 +34,7 @@ form.f .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}f
 .f-st{grid-column:1/-1;font-size:15px;min-height:1px}.f-st.ok{color:#9ff0c4}.f-st.bad{color:#ffb3a7}.f-st a{color:inherit}.opt{color:var(--dim)}
 .more{margin-top:46px;display:grid;gap:8px}.more>b{font:400 11px 'JetBrains Mono',monospace;letter-spacing:.3em;color:var(--gold)}.more a{text-decoration:none}
 footer{border-top:1px solid var(--line2);padding:26px clamp(16px,5vw,64px);font:400 11px/1.9 'JetBrains Mono',monospace;letter-spacing:.1em;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}footer a{color:var(--muted)}
+.langs{font-size:14px;color:var(--muted);margin:-8px 0 24px}.langs a{color:var(--gold2);text-decoration:none}
 @media(max-width:640px){form.f{grid-template-columns:1fr}header a.logo{letter-spacing:.35em}body{font-size:16.5px}}`;
 
 const UI = {
@@ -55,7 +56,7 @@ function form(lang, ctx = {}){
   const L = en ? {
     h: 'Tell us what you are looking for', p: 'Leave your details and our team will get back to you. We never ask for passport, bank or citizenship documents at this stage.',
     ad: 'Full name', tel: 'Phone (with country code)', mail: 'E-mail', pref: 'How should we contact you?', prefs: [['telefon', 'Phone call'], ['whatsapp', 'WhatsApp'], ['eposta', 'E-mail']],
-    dil: 'Language', diller: [['en', 'English'], ['tr', 'Türkçe'], ['ar', 'العربية (Arabic)'], ['ru', 'Русский (Russian)'], ['diger', 'Other']],
+    dil: 'Language', diller: [['en', 'English'], ['tr', 'Türkçe'], ['ar', 'العربية (Arabic)'], ['ru', 'Русский (Russian)'], ['fa', 'فارسی (Persian)'], ['de', 'Deutsch (German)'], ['fr', 'Français (French)'], ['zh', '中文 (Chinese)'], ['diger', 'Other']],
     para: 'Currency', butce: 'Budget range', bolge: 'Preferred area', bolgePh: 'e.g. Kadıköy, Istanbul Asian side', amac: 'Purpose', amaclar: [['oturum', 'A home to live in'], ['yatirim', 'Investment'], ['kira', 'Rental income'], ['tatil', 'Holiday home'], ['vatandaslik', 'Researching citizenship by investment'], ['donusum', 'I own a building (urban renewal)'], ['diger', 'Other']],
     zaman: 'Timing', zamanlar: [['0-3', 'Within 3 months'], ['3-6', '3–6 months'], ['6-12', '6–12 months'], ['12+', 'Later than 12 months'], ['arastirma', 'Just researching']],
     proje: 'Project of interest', projeler: [['karar-yok', 'Not decided yet'], ['port', 'NEXERA PORT, Pendik (on sale)'], ['erenkoy', 'Erenköy, Kadıköy (pre-construction)']],
@@ -63,7 +64,7 @@ function form(lang, ctx = {}){
   : {
     h: 'Ne aradığınızı anlatın', p: 'Bilgilerinizi bırakın, ekibimiz size dönüş yapsın. Bu aşamada pasaport, banka veya vatandaşlık belgesi istemiyoruz.',
     ad: 'Ad soyad', tel: 'Telefon', mail: 'E-posta', pref: 'Size nasıl ulaşalım?', prefs: [['telefon', 'Telefonla arayın'], ['whatsapp', 'WhatsApp'], ['eposta', 'E-posta']],
-    dil: 'Dil', diller: [['tr', 'Türkçe'], ['en', 'English'], ['ar', 'العربية (Arapça)'], ['ru', 'Русский (Rusça)'], ['diger', 'Diğer']],
+    dil: 'Dil', diller: [['tr', 'Türkçe'], ['en', 'English'], ['ar', 'العربية (Arapça)'], ['ru', 'Русский (Rusça)'], ['fa', 'فارسی (Farsça)'], ['de', 'Deutsch (Almanca)'], ['fr', 'Français (Fransızca)'], ['zh', '中文 (Çince)'], ['diger', 'Diğer']],
     para: 'Para birimi', butce: 'Bütçe aralığı', bolge: 'Tercih ettiğiniz bölge', bolgePh: 'ör. Kadıköy, Anadolu yakası', amac: 'Amaç', amaclar: [['oturum', 'Oturmak için konut'], ['yatirim', 'Yatırım'], ['kira', 'Kira geliri'], ['tatil', 'Tatil konutu'], ['vatandaslik', 'Yatırımla vatandaşlığı araştırıyorum'], ['donusum', 'Binam var (kentsel dönüşüm)'], ['diger', 'Diğer']],
     zaman: 'Zamanlama', zamanlar: [['0-3', '3 ay içinde'], ['3-6', '3–6 ay'], ['6-12', '6–12 ay'], ['12+', '12 aydan sonra'], ['arastirma', 'Sadece araştırıyorum']],
     proje: 'İlgilendiğiniz proje', projeler: [['karar-yok', 'Henüz karar vermedim'], ['port', 'NEXERA PORT, Pendik (satışta)'], ['erenkoy', 'Erenköy, Kadıköy (hazırlık aşamasında)']],
@@ -93,6 +94,9 @@ function form(lang, ctx = {}){
 }
 
 // ---------- sayfa
+// hreExtra olan sayfalarda (NEXERA PORT, yabancılar rehberi) diğer dil sürümlerine görünür bağlantı
+const NATIVE = { ar: 'العربية', ru: 'Русский', fa: 'فارسی', de: 'Deutsch', fr: 'Français', zh: '中文' };
+const langsLine = (p, lang) => p.hreExtra && !p.draft ? `<p class="langs">${lang === 'tr' ? 'Diğer diller' : 'Other languages'}: ${p.hreExtra.map(([l, u]) => `<a href="${u.replace(SITE, '')}" hreflang="${l}" lang="${l}">${NATIVE[l] || l.toUpperCase()}</a>`).join(' · ')}</p>` : '';
 function page(p, lang, all){
   const U = UI[lang], url = SITE + p.path, alt = p.alt ? SITE + p.alt : null;
   const hre = (alt ? (lang === 'tr' ? [['tr', url], ['en', alt]] : [['en', url], ['tr', alt]]) : [[lang, url]]).concat(p.hreExtra || []);
@@ -117,7 +121,7 @@ ${p.draft ? '' : hre.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href
 <style>${css}</style>${p.draft ? '' : `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>`}<script src="/nx.js" defer></script><script src="/danisman.js" defer></script></head>
 <body${p.proje ? ` data-proje="${p.proje}"` : ''}><header><a class="logo" href="${U.home}" aria-label="${U.homeName}">${LOGO}NEXERA</a><nav aria-label="${lang === 'tr' ? 'Ana menü' : 'Main menu'}">${nav}</nav></header>
 <main>${p.draft ? `<div class="draft">${U.draft}</div>` : ''}${p.path === U.home ? '' : `<nav class="crumb" aria-label="breadcrumb">${crumbs.slice(0, -1).map(([n, u]) => `<a href="${u.replace(SITE, '')}">${n}</a> / `).join('')}<span>${strip(p.title)}</span></nav>`}
-<div class="k">${p.kicker}</div><h1>${p.h1 || p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}${meta}
+<div class="k">${p.kicker}</div><h1>${p.h1 || p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}${meta}${langsLine(p, lang)}
 ${p.answer ? `<div class="answer"><b>${U.short}</b><p>${p.answer}</p></div>` : ''}
 ${p.body}
 ${isArt ? `<p class="note">${U.disclaimer}</p>` : ''}
