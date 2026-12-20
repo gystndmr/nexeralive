@@ -116,7 +116,23 @@ function saveLead(d, ip){
   if (d.pazarlama !== undefined) rec.pazarlama = d.pazarlama === true;
   fs.appendFileSync(LEADS, JSON.stringify(rec) + '\n');
   notify(rec).catch(e => console.error('bildirim', e.message));
+  yonetimeAktar(rec).catch(e => console.error('yönetim aktarımı', e.message));
   return rec;
+}
+
+// NEXERA PORT talepleri NEXERA Yönetim'e aday olarak da düşer (öncelik listesi formu ucu; herkese açık, KVKK onayı şart).
+// Reklam bağlantısındaki kampanya ve kanal etiketleri aynen gider; Yönetim aynı telefonu ikinci kez aday açmaz.
+const YONETIM = (process.env.YONETIM_URL || 'https://api.nexeralive.com').replace(/\/$/, '');
+const YONETIM_DIL = ['tr', 'en', 'ru', 'ar', 'fa', 'de', 'fr', 'zh'];
+async function yonetimeAktar(rec){
+  if (process.env.YONETIM_AKTAR === '0') return;
+  if (rec.aydinlatma !== true || !(rec.kaynak === 'port' || rec.proje === 'port')) return;
+  if (String(rec.telefon || '').replace(/\D/g, '').length < 7) return;
+  const utm = new URLSearchParams(rec.utm || '');
+  const body = { ad: rec.ad, telefon: rec.telefon, eposta: rec.eposta || null, ilgi: [rec.konu, rec.amac && ('amaç: ' + rec.amac)].filter(Boolean).join(' · ').slice(0, 300) || null,
+    kvkk: true, dil: YONETIM_DIL.includes(rec.dil) ? rec.dil : null, kaynak: 'site', utm_source: utm.get('source') || null, utm_medium: utm.get('medium') || null, utm_campaign: utm.get('campaign') || null };
+  const r = await fetch(YONETIM + '/oncelik/NEXERA-PORT', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(10000) });
+  if (!r.ok) throw new Error('yönetim ' + r.status);
 }
 
 const ascii = s => s.replace(/[^\x20-\x7e]/g, c => ({ 'ı':'i','İ':'I','ş':'s','Ş':'S','ğ':'g','Ğ':'G','ü':'u','Ü':'U','ö':'o','Ö':'O','ç':'c','Ç':'C','²':'2' }[c] || ''));

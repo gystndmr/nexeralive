@@ -1076,7 +1076,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     }
     $("sb").disabled = true;
     const konu = "NEXERA PORT" + (sel ? " · " + sel.b + sel.n : "") + " · " + (plan ? plan + " ay" : "peşin") + " " + cur;
-    const body = { ad, telefon: tel, eposta: $("ep").value.trim(), konu, not: (sel ? selText2() + " | " : "") + "Plan: " + T.pTxt(plan, cur) + " | Dil: " + lang, kaynak: "port", sayfa: "/port/", dil: lang, aydinlatma: true, pazarlama: $("mk").checked, web: $("web").value };
+    const body = { ad, telefon: tel, eposta: $("ep").value.trim(), konu, not: (sel ? selText2() + " | " : "") + "Plan: " + T.pTxt(plan, cur) + " | Dil: " + lang, kaynak: "port", sayfa: "/port/", dil: lang, aydinlatma: true, pazarlama: $("mk").checked, web: $("web").value, utm: (() => { try { return sessionStorage.getItem("nx-utm") || ""; } catch (e) { return ""; } })() };
     try {
       const r = await fetch("/api/talep", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
       if (!r.ok) throw 0;
