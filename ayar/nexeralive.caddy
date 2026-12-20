@@ -1,0 +1,67 @@
+# nexera-ayar v2 — guncelle.sh bu dosyayı sunucudaki Caddy ek klasörüne yazar (__PORT__ = sitenin nginx portu).
+# Hız: zstd/gzip sıkıştırma, görsel/3B/kod dosyalarının tarayıcıda saklanması. Güvenlik: HTTPS zorunluluğu ve tarayıcı korumaları.
+nexeralive.com {
+    encode {
+        zstd
+        gzip 6
+        minimum_length 1024
+        match {
+            header Content-Type text/*
+            header Content-Type application/json*
+            header Content-Type application/javascript*
+            header Content-Type application/manifest+json*
+            header Content-Type application/xml*
+            header Content-Type image/svg+xml*
+            header Content-Type application/wasm*
+            header Content-Type model/gltf-binary*
+        }
+    }
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        Permissions-Policy "microphone=(self), camera=(self), xr-spatial-tracking=(self), gyroscope=(self), accelerometer=(self), geolocation=(), payment=(), usb=()"
+        -Server
+    }
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8091
+    }
+    handle /sw.js {
+        reverse_proxy 127.0.0.1:__PORT__ {
+            header_down Cache-Control "no-cache"
+            header_down Service-Worker-Allowed "/"
+        }
+    }
+    @glb path *.glb
+    handle @glb {
+        reverse_proxy 127.0.0.1:__PORT__ {
+            header_down Content-Type "model/gltf-binary"
+            header_down Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+        }
+    }
+    @manifest path *.webmanifest
+    handle @manifest {
+        reverse_proxy 127.0.0.1:__PORT__ {
+            header_down Content-Type "application/manifest+json"
+            header_down Cache-Control "public, max-age=3600"
+        }
+    }
+    @medya path *.webp *.jpg *.jpeg *.png *.avif *.gif *.ico *.mp4 *.webm *.mp3 *.woff2 *.wasm *.usdz *.ktx2 *.hdr
+    handle @medya {
+        reverse_proxy 127.0.0.1:__PORT__ {
+            header_down Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+        }
+    }
+    @kod path *.js *.css
+    handle @kod {
+        reverse_proxy 127.0.0.1:__PORT__ {
+            header_down Cache-Control "public, max-age=3600, stale-while-revalidate=86400"
+        }
+    }
+    handle {
+        reverse_proxy 127.0.0.1:__PORT__
+    }
+}
+www.nexeralive.com {
+    redir https://nexeralive.com{uri} permanent
+}

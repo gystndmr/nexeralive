@@ -35,6 +35,9 @@ for (const f of files){
   if (s.includes('href="/technologies/">NEXERA Technologies ↗</a></div>') && !s.includes('href="/rehber/">Alıcı ve yatırımcı rehberleri')) s = s.replace('<div class="pg"><a href="/technologies/">NEXERA Technologies ↗</a></div>', '<div class="pg"><a href="/rehber/">Alıcı ve yatırımcı rehberleri</a></div><div class="pg"><a href="/en/" hreflang="en" lang="en">English</a></div><div class="pg"><a href="/technologies/">NEXERA Technologies ↗</a></div>');
   // 4a) Deniz (AI danışman) — eski asistanı (app.*.js) taşıyan sayfalar ve tam ekran 3B sayfalar hariç
   if (['/kentsel-donusum-sureci/', '/riskli-yapi-tespiti/', '/kadikoy-kentsel-donusum/', '/erenkoy-kentsel-donusum/', '/sss/'].includes(path) && !s.includes('src="/danisman.js"')) s = s.replace('</head>', '<script src="/danisman.js" defer></script></head>');
+  // 4c) telefon posteri: 3B arka plan ertelenirken görünen hafif zemin görseli (app.*.js 'nx-poster' sınıfını ekler)
+  const POSTER = { '/insaat/': 'insaat', '/projeler/': 'projeler', '/vizyon/': 'vizyon', '/kentsel-donusum/': 'kentsel-donusum', '/kurumsal/': 'kurumsal' };
+  if (POSTER[path] && !s.includes('id="nx-poster"')) s = s.replace('</head>', `<style id="nx-poster">html.nx-poster #world{opacity:0}html.nx-poster body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:#0b1424 url(/gorsel/zemin/${POSTER[path]}-m.webp) center top/cover no-repeat}</style><link rel="preload" as="image" href="/gorsel/zemin/${POSTER[path]}-m.webp" media="(max-width:759px)"></head>`);
   // 4b) proje görüntüleme ölçümü
   if (['/projeler/', '/erenkoy-3d/', '/erenkoy-sokak/'].includes(path) && !/<body[^>]*data-proje=/.test(s)) s = s.replace(/<body(\s|>)/, '<body data-proje="erenkoy"$1');
   // 5) giriş ekranı: görünen sloganı ana başlık yap

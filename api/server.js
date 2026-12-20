@@ -96,7 +96,7 @@ const ENUM = {
 };
 // anonim olay sayacı: kişisel veri, IP, çerez yok; yalnızca gün × olay × sayfa × kaynak türü sayıları
 const EVENTS = DATA + '/olaylar.json';
-const EV_OK = ['sayfa', 'proje_goruntuleme', 'rehberden_projeye', 'iletisim_tel', 'iletisim_whatsapp', 'iletisim_eposta', 'form_acildi', 'form_basarili', 'form_hata', 'danisman_acildi', 'danisman_mesaj', 'danisman_talep'];
+const EV_OK = ['sayfa', 'proje_goruntuleme', 'rehberden_projeye', 'iletisim_tel', 'iletisim_whatsapp', 'iletisim_eposta', 'form_acildi', 'form_basarili', 'form_hata', 'danisman_acildi', 'danisman_mesaj', 'danisman_talep', 'uygulama_kuruldu', 'deniz_ses'];
 const REF_OK = ['ai', 'arama', 'sosyal', 'dogrudan', 'diger', ''];
 let evs = {}; try { evs = JSON.parse(fs.readFileSync(EVENTS, 'utf8')); } catch {}
 let evDirty = false; setInterval(() => { if (evDirty) { evDirty = false; fs.writeFileSync(EVENTS, JSON.stringify(evs)); } }, 15000);

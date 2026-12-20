@@ -25,6 +25,19 @@
     try { fetch('/api/olay', { method: 'POST', body: body, keepalive: true }); } catch (x) {}
   }
   w.nxEv = ev;
+  // uygulama gibi kurulum: manifest + ana ekran simgesi + çevrimdışı çalışma (sw.js)
+  (function () {
+    var h = d.head; if (!h) return;
+    function link(rel, href, ex) { if (d.querySelector('link[rel="' + rel + '"]')) return; var l = d.createElement('link'); l.rel = rel; l.href = href; if (ex) for (var k in ex) l.setAttribute(k, ex[k]); h.appendChild(l); }
+    link('manifest', '/manifest.webmanifest');
+    link('apple-touch-icon', '/ikon/apple-touch-icon.png');
+    if (!d.querySelector('meta[name="apple-mobile-web-app-title"]')) { var m = d.createElement('meta'); m.name = 'apple-mobile-web-app-title'; m.content = 'NEXERA'; h.appendChild(m); }
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+      var kayit = function () { navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {}); };
+      if (d.readyState === 'complete') setTimeout(kayit, 1500); else w.addEventListener('load', function () { setTimeout(kayit, 1500); });
+    }
+    w.addEventListener('appinstalled', function () { ev('uygulama_kuruldu'); });
+  })();
   ev('sayfa');
   if (d.body && d.body.dataset.proje) ev('proje_goruntuleme', path);
   d.addEventListener('click', function (e) {
