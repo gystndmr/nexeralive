@@ -157,11 +157,11 @@ async function asistan(body, ip){
     .filter(m => (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
     .map(m => ({ role: m.role, content: clean(m.content, 2000) }));
   while (msgs.length && msgs[0].role !== 'user') msgs.shift();
-  const dil = ['tr', 'en', 'ar', 'ru'].includes(body.dil) ? body.dil : 'tr';
+  const dil = ['tr', 'en', 'ar', 'ru', 'fa', 'de', 'fr', 'zh'].includes(body.dil) ? body.dil : 'tr';
   const sayfa = clean(body.sayfa, 160);
   if (!msgs.length) return { reply: dil === 'en' ? 'Hello, how can I help you?' : 'Merhaba, size nasıl yardımcı olabilirim?' };
   const now = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Istanbul' });
-  const ctx = `CONTEXT: page language ${dil}; page ${sayfa || 'unknown'}; Istanbul time ${now}.`;
+  const ctx = `CONTEXT: page language ${dil}; page ${sayfa || 'unknown'}; Istanbul time ${now}.` + (body.ses === true ? ' The visitor is SPEAKING by voice and hears your reply read aloud: answer in 1–3 short spoken sentences, no lists, no URLs or paths (say "our privacy page" instead of a link), spell phone numbers digit groups naturally.' : '');
   let saved = false;
   for (let i = 0; i < 3; i++){
     const out = await claude(msgs, ctx);

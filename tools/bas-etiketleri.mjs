@@ -11,7 +11,7 @@ const PAIRS = { '/insaat/': '/en/', '/kadikoy-kentsel-donusum/': '/en/guides/urb
 let changed = 0;
 for (const f of files){
   const path = f === 'index.html' ? '/' : '/' + f.slice(4).replace(/index\.html$/, '');
-  if (path.startsWith('/en/') || path.startsWith('/rehber/') || path === '/gizlilik/' || path.startsWith('/taslak/')) continue; // bunlar rehber.mjs'nin
+  if (path.startsWith('/en/') || path.startsWith('/rehber/') || path === '/gizlilik/' || path.startsWith('/taslak/') || path === '/cevrimdisi/') continue; // bunlar rehber.mjs'nin
   let s = fs.readFileSync(ROOT + f, 'utf8'); const o = s;
   // 1) ölçüm betiği
   if (!s.includes('src="/nx.js"')) s = s.replace('</head>', '<script src="/nx.js" defer></script></head>');
@@ -38,6 +38,8 @@ for (const f of files){
   // 4c) telefon posteri: 3B arka plan ertelenirken görünen hafif zemin görseli (app.*.js 'nx-poster' sınıfını ekler)
   const POSTER = { '/insaat/': 'insaat', '/projeler/': 'projeler', '/vizyon/': 'vizyon', '/kentsel-donusum/': 'kentsel-donusum', '/kurumsal/': 'kurumsal' };
   if (POSTER[path] && !s.includes('id="nx-poster"')) s = s.replace('</head>', `<style id="nx-poster">html.nx-poster #world{opacity:0}html.nx-poster body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:#0b1424 url(/gorsel/zemin/${POSTER[path]}-m.webp) center top/cover no-repeat}</style><link rel="preload" as="image" href="/gorsel/zemin/${POSTER[path]}-m.webp" media="(max-width:759px)"></head>`);
+  // 4d) sesli asistan köprüsü: eski "ASİSTAN" panelini taşıyan sayfalara mikrofon ve sesli okuma
+  if (s.includes('src="/app.d9a1f33ace.js"') && !s.includes('src="/deniz-ses.js"')) s = s.replace('</head>', '<script src="/deniz-ses.js" defer></script></head>');
   // 4b) proje görüntüleme ölçümü
   if (['/projeler/', '/erenkoy-3d/', '/erenkoy-sokak/'].includes(path) && !/<body[^>]*data-proje=/.test(s)) s = s.replace(/<body(\s|>)/, '<body data-proje="erenkoy"$1');
   // 5) giriş ekranı: görünen sloganı ana başlık yap
