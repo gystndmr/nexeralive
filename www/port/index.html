@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEXERA PORT · Daire Seç ve Ödeme Planı | NEXERA İnşaat</title>
-<meta name="description" content="NEXERA PORT, Pendik Esenyalı: bina şemasından dairenizi seçin; fiyatını, peşin indirimini ve 36, 24, 12 ay faizsiz ödeme planlarını TL ve USD olarak görün. Türkçe, English, العربية, Русский, فارسی, Deutsch, Français, 中文.">
+<meta name="description" content="NEXERA PORT, Pendik Esenyalı: bina şemasından dairenizi seçin; fiyatını, peşin indirimini ve 36, 24, 12 ay faizsiz ödeme planlarını TL, USD, EUR, GBP, SAR veya AED olarak görün. Türkçe, English, العربية, Русский, فارسی, Deutsch, Français, 中文.">
 <link rel="canonical" href="https://nexeralive.com/port/">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"GeneralContractor","@id":"https://nexeralive.com/#nexera","name":"NEXERA İnşaat","legalName":"Nexera İnşaat Limited Şirketi","url":"https://nexeralive.com/insaat/","email":"info@nexeralive.com","telephone":"+90 551 272 06 06","foundingDate":"2015","slogan":"The next era lives here.","image":"https://nexeralive.com/og.jpg","logo":"https://nexeralive.com/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B","addressLocality":"Kartal","addressRegion":"İstanbul","addressCountry":"TR"},"areaServed":{"@type":"City","name":"İstanbul"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+90 551 272 06 06","email":"info@nexeralive.com","availableLanguage":["tr","en"]},{"@type":"ContactPoint","contactType":"sales","telephone":"+90 532 272 59 21"}],"makesOffer":{"@id":"https://nexeralive.com/port/#fiyat-listesi"},"sameAs":["https://www.instagram.com/nexera.34/"],"knowsLanguage":["tr","en"]},{"@type":"ApartmentComplex","@id":"https://nexeralive.com/port/#nexera-port","name":"NEXERA PORT","url":"https://nexeralive.com/port/","description":"NEXERA İnşaat’ın Pendik Esenyalı’daki konut projesi: iki blok (A Blok 8 kat, B Blok 5 kat), 1+1 ve 2+1 daireler, her daireye 1 araçlık otopark.","address":{"@type":"PostalAddress","addressLocality":"Pendik","addressRegion":"İstanbul","addressCountry":"TR","streetAddress":"Esenyalı Mahallesi"},"containedInPlace":{"@type":"City","name":"İstanbul"}},{"@type":"AggregateOffer","@id":"https://nexeralive.com/port/#fiyat-listesi","url":"https://nexeralive.com/port/","itemOffered":{"@id":"https://nexeralive.com/port/#nexera-port"},"priceCurrency":"TRY","lowPrice":3841200,"highPrice":7481300,"offerCount":101,"validFrom":"2026-11-22","seller":{"@id":"https://nexeralive.com/#nexera"},"availability":"https://schema.org/PreSale","description":"22.11.2026 fiyat listesindeki liste fiyatları, KDV dahil. Güncel durum: nexeralive.com/port. Yapı ruhsatı henüz alınmamıştır."},{"@type":"WebPage","@id":"https://nexeralive.com/port/#sayfa","url":"https://nexeralive.com/port/","name":"NEXERA PORT · Daire Seç ve Ödeme Planı","inLanguage":["tr-TR","en","ar","ru","fa","de","fr","zh"],"about":{"@id":"https://nexeralive.com/port/#nexera-port"},"publisher":{"@id":"https://nexeralive.com/#nexera"},"isPartOf":{"@id":"https://nexeralive.com/#site"}}]}</script>
 <meta property="og:title" content="NEXERA PORT · Dairenizi seçin, ödeme planınızı görün">
@@ -72,7 +72,7 @@ input:focus,select:focus,button:focus-visible{outline:3px solid var(--gold);outl
 .k{font-size:13px;color:var(--mut);font-weight:700}
 .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
 .v{font-size:20px;font-weight:800;white-space:nowrap}
-.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.seg.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:220px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.seg.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:220px}.seg.cur6{grid-template-columns:repeat(3,minmax(0,1fr));max-width:330px}
 .l{display:block;font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 6px}
 .sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 6px}
 @media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}}
@@ -121,7 +121,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
 <div class="card ut" id="ut"></div>
 <div class="card">
 <span class="l" data-t="pay"></span><div class="seg" id="plan"><button data-v="0" aria-pressed="false" data-t="cash"></button><button data-v="36" aria-pressed="true">36</button><button data-v="24" aria-pressed="false">24</button><button data-v="12" aria-pressed="false">12</button></div>
-<span class="l" data-t="cur"></span><div class="seg two" id="cur"><button data-v="TL" aria-pressed="true">TL</button><button data-v="USD" aria-pressed="false">USD</button></div>
+<span class="l" data-t="cur"></span><div class="seg cur6" id="cur"><button data-v="TL" aria-pressed="true">TL</button><button data-v="USD" aria-pressed="false">USD</button><button data-v="EUR" aria-pressed="false" hidden>EUR</button><button data-v="GBP" aria-pressed="false" hidden>GBP</button><button data-v="SAR" aria-pressed="false">SAR</button><button data-v="AED" aria-pressed="false">AED</button></div>
 <div class="sum"><div><div class="k" id="k1"></div><div class="v" id="v1"></div></div><div><div class="k" id="k2"></div><div class="v" id="v2"></div></div><div><div class="k" id="k3"></div><div class="v big" id="v3"></div><div class="sub" id="s3"></div></div></div>
 <div class="strip" id="strip" aria-hidden="true"></div>
 <details><summary data-t="table"></summary><div class="scroll"><table class="t" id="tbl"></table></div></details>
@@ -149,7 +149,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
   let find2 = function(b, n) {
     for (const [, row] of G[b]) for (const c of row) if (c && c[0] === n && c.length > 2) return c;
   }, calc2 = function(Lp, p = plan, cc = cur) {
-    const list = cc === "TL" ? Lp : r100(Lp / USD), kap = cc === "TL" ? Lp * 0.05 : r100(list * 0.05);
+    const list = cc === "TL" ? Lp : r100(Lp / per(cc)), kap = cc === "TL" ? Lp * 0.05 : r100(list * 0.05);
     if (!p) {
       const v = cc === "TL" ? Lp * 0.8 : r100(list * 0.8);
       return { list, pay: v, down: v, rows: [], kap };
@@ -211,9 +211,9 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     $("det").style.display = sel ? "" : "none";
     $("fSel").textContent = sel ? t().fFor(selText2() + " · " + t().pTxt(plan, cur)) : t().fNone;
     if (!sel) return;
-    const c = find2(sel.b, sel.n), Lp = c[5], f = cur === "TL" ? fT : fU, x = calc2(Lp), s = status(sel.b, sel.n), T = t();
+    const c = find2(sel.b, sel.n), Lp = c[5], f = cur === "TL" ? fT : (v) => fC(v, cur), x = calc2(Lp), s = status(sel.b, sel.n), T = t();
     const badge = s === "Satıldı" ? '<span class="sb">'.concat(T.sold, "</span>") : s === "Opsiyonlu" ? '<span class="ob">'.concat(T.opt, "</span>") : "";
-    $("ut").innerHTML = '<div class="k">'.concat(bn(sel.b), " · ").concat(T.floor(flNum(c[2].replace(" Kat", ""))), "</div><h2>").concat(T.flat, " ").concat(c[0], '</h2><div class="tags">').concat(badge, "<span>").concat(T.T[c[3]], "</span><span>").concat(c[4], " ").concat(T.gross, "</span><span>").concat(T.CN[c[1]] || "", '</span></div><div class="k">').concat(T.list, '</div><div class="price">').concat(fT(Lp), '</div><div class="row2"><div><div class="k">').concat(T.cashP, '</div><div class="v">').concat(fT(Lp * 0.8), '</div></div><div><div class="k">').concat(T.usd, '</div><div class="v">').concat(fU(r100(Lp / USD)), '</div></div></div><p class="note">').concat(s === "Satıldı" ? T.soldMsg : s === "Opsiyonlu" ? T.optMsg : T.parking, "</p>");
+    $("ut").innerHTML = '<div class="k">'.concat(bn(sel.b), " · ").concat(T.floor(flNum(c[2].replace(" Kat", ""))), "</div><h2>").concat(T.flat, " ").concat(c[0], '</h2><div class="tags">').concat(badge, "<span>").concat(T.T[c[3]], "</span><span>").concat(c[4], " ").concat(T.gross, "</span><span>").concat(T.CN[c[1]] || "", '</span></div><div class="k">').concat(T.list, '</div><div class="price">').concat(fT(Lp), '</div><div class="row2"><div><div class="k">').concat(T.cashP, '</div><div class="v">').concat(fT(Lp * 0.8), '</div></div><div><div class="k">').concat(cur === "TL" ? T.usd : T.eqv + " \u00b7 " + cur, '</div><div class="v">').concat(cur === "TL" ? fU(r100(Lp / USD)) : fC(r100(Lp / per(cur)), cur), '</div></div></div><p class="note">').concat(s === "Satıldı" ? T.soldMsg : s === "Opsiyonlu" ? T.optMsg : T.parking, "</p>");
     let h = "<thead><tr><th>".concat(T.date, "</th><th>").concat(T.desc, '</th><th class="n">').concat(T.amt, "</th></tr></thead><tbody>");
     if (!plan) {
       $("k1").textContent = T.list;
@@ -244,7 +244,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     h += '<tr class="tot"><td></td><td>'.concat(T.total, '</td><td class="n">').concat(f(x.pay), "</td></tr></tbody>");
     $("tbl").innerHTML = h;
     $("wa").href = "https://wa.me/905512720606?text=" + encodeURIComponent(T.wa(selText2(), T.pTxt(plan, cur)));
-    $("note").textContent = (cur === "USD" ? T.nUsd() : "") + (plan && cur === "TL" ? T.nTl : "") + T.nGen;
+    $("note").textContent = (cur !== "TL" ? T.nUsd(cur, Math.round(per(cur) * 100) / 100) : "") + (plan && cur === "TL" ? T.nTl : "") + T.nGen;
   }, applyLang2 = function() {
     const T = t();
     document.documentElement.lang = lang;
@@ -259,7 +259,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     for (const b of $("lang").children) b.setAttribute("aria-pressed", b.dataset.l === lang);
     for (const b of $("plan").children) if (b.dataset.v !== "0") b.textContent = b.dataset.v + { tr: " ay", en: " mo", ar: " شهر", ru: " мес", fa: " ماه", de: " Mon.", fr: " mois", zh: " 个月" }[lang];
     $("fMax").placeholder = { tr: "örn. 5,5", en: "e.g. 5.5", ar: "e.g. 5.5", ru: "напр. 5,5", fa: "e.g. 5.5", de: "z. B. 5,5", fr: "ex. 5,5", zh: "例如 5.5" }[lang];
-    $("fMon").placeholder = cur === "TL" ? "40000" : "2000";
+    $("fMon").placeholder = PH[cur] || "2000";
     $("dl").innerHTML = T.docs.map((d) => '<a href="pdf/'.concat(d[0], '" target="_blank" rel="noopener">').concat(d[1], "</a>")).join("");
     try {
       localStorage.setItem("nxl", lang);
@@ -281,7 +281,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       if (!b) return;
       for (const x of $(id).children) x.setAttribute("aria-pressed", x === b);
       cb(b.dataset.v);
-      $("fMon").placeholder = cur === "TL" ? "40000" : "2000";
+      $("fMon").placeholder = PH[cur] || "2000";
       drawBld2();
       render2();
     });
@@ -289,7 +289,11 @@ footer{font-size:13px;color:var(--mut);text-align:center}
   var find = find2, calc = calc2, matches = matches2, tile = tile2, drawBld = drawBld2, selText = selText2, render = render2, applyLang = applyLang2, chips = chips2, seg = seg2;
   const G = { "A": [["7. Kat", [[114, "HY"], [113, "YB", "7. Kat", "2+1", 79, 7481300], [115, "H", "7. Kat", "2+1", 64, 6060800], [112, "B"], 0, [127, "B", "7. Kat", "1+1", 47, 4450900], [126, "B"], [116, "H", "7. Kat", "1+1", 46, 4356200], [117, "H"], [118, "H", "7. Kat", "1+1", 49, 4640300], [125, "B", "7. Kat", "2+1", 63, 5966100], [119, "HY", "7. Kat", "2+1", 73, 6913100], [120, "Y", "7. Kat", "1+1", 47, 4450900], 0, [124, "B", "7. Kat", "2+1", 63, 5966100], [121, "Y"], [122, "YB", "7. Kat", "2+1", 79, 7481300], [123, "B"]]], ["6. Kat", [[98, "HY"], [97, "YB", "6. Kat", "2+1", 79, 7378600], [99, "H", "6. Kat", "2+1", 64, 5977600], [96, "B"], 0, [111, "B", "6. Kat", "1+1", 47, 4389800], [110, "B"], [100, "H", "6. Kat", "1+1", 46, 4296400], [101, "H"], [102, "H", "6. Kat", "1+1", 49, 4576600], [109, "B", "6. Kat", "2+1", 63, 5884200], [103, "HY", "6. Kat", "2+1", 73, 6818200], [104, "Y", "6. Kat", "1+1", 47, 4389800], 0, [108, "B", "6. Kat", "2+1", 63, 5884200], [105, "Y"], [106, "YB", "6. Kat", "2+1", 79, 7378600], [107, "B"]]], ["5. Kat", [[82, "HY"], [81, "YB", "5. Kat", "2+1", 79, 7268e3], [83, "H", "5. Kat", "2+1", 64, 5888e3], [80, "B"], 0, [95, "B", "5. Kat", "1+1", 47, 4324e3], [94, "B"], [84, "H", "5. Kat", "1+1", 46, 4232e3], [85, "H"], [86, "H", "5. Kat", "1+1", 49, 4508e3], [93, "B", "5. Kat", "2+1", 63, 5796e3], [87, "HY"], [88, "Y", "5. Kat", "1+1", 47, 4324e3], 0, [92, "B", "5. Kat", "2+1", 63, 5796e3], [89, "Y", "5. Kat", "2+1", 64, 5888e3], [90, "YB", "5. Kat", "2+1", 79, 7268e3], [91, "B"]]], ["4. Kat", [[66, "HY"], [65, "YB", "4. Kat", "2+1", 79, 7165300], [67, "H", "4. Kat", "2+1", 64, 5804800], [64, "B"], 0, [79, "B", "4. Kat", "1+1", 47, 4262900], [78, "B"], [68, "H", "4. Kat", "1+1", 46, 4172200], [69, "H"], [70, "H", "4. Kat", "1+1", 49, 4444300], [77, "B", "4. Kat", "2+1", 63, 5714100], [71, "HY"], [72, "Y", "4. Kat", "1+1", 47, 4262900], 0, [76, "B", "4. Kat", "2+1", 63, 5714100], [73, "Y"], [74, "YB", "4. Kat", "2+1", 79, 7165300], [75, "B"]]], ["3. Kat", [[50, "HY"], [49, "YB", "3. Kat", "2+1", 79, 7054700], [51, "H", "3. Kat", "2+1", 64, 5715200], [48, "B"], 0, [63, "B", "3. Kat", "1+1", 47, 4197100], [62, "B"], [52, "H", "3. Kat", "1+1", 46, 4107800], [53, "H"], [54, "H", "3. Kat", "1+1", 49, 4375700], [61, "B", "3. Kat", "2+1", 63, 5625900], [55, "HY"], [56, "Y", "3. Kat", "1+1", 47, 4197100], 0, [60, "B", "3. Kat", "2+1", 63, 5625900], [57, "Y", "3. Kat", "2+1", 64, 5715200], [58, "YB", "3. Kat", "2+1", 79, 7054700], [59, "B"]]], ["2. Kat", [[34, "HY"], [33, "YB", "2. Kat", "2+1", 79, 6952e3], [35, "H", "2. Kat", "2+1", 64, 5632e3], [32, "B"], 0, [47, "B", "2. Kat", "1+1", 47, 4136e3], [46, "B"], [36, "H", "2. Kat", "1+1", 46, 4048e3], [37, "H", "2. Kat", "1+1", 49, 4312e3], [38, "H", "2. Kat", "1+1", 49, 4312e3], [45, "B", "2. Kat", "2+1", 63, 5544e3], [39, "HY", "2. Kat", "2+1", 73, 6424e3], [40, "Y", "2. Kat", "1+1", 47, 4136e3], 0, [44, "B", "2. Kat", "2+1", 63, 5544e3], [41, "Y"], [42, "YB", "2. Kat", "2+1", 79, 6952e3], [43, "B"]]], ["1. Kat", [[18, "HY"], [17, "YB", "1. Kat", "2+1", 79, 6841400], [19, "H", "1. Kat", "2+1", 64, 5542400], [16, "B"], 0, [31, "B", "1. Kat", "1+1", 47, 4070200], [30, "B", "1. Kat", "2+1", 63, 5455800], [20, "H", "1. Kat", "1+1", 46, 3983600], [21, "H"], [22, "H", "1. Kat", "1+1", 49, 4243400], [29, "B", "1. Kat", "2+1", 63, 5455800], [23, "HY"], [24, "Y", "1. Kat", "1+1", 47, 4070200], 0, [28, "B", "1. Kat", "2+1", 63, 5455800], [25, "Y", "1. Kat", "2+1", 64, 5542400], [26, "YB", "1. Kat", "2+1", 79, 6841400], [27, "B"]]], ["Zemin", [[3, "HY"], [2, "YB", "Zemin", "2+1", 84, 7165200], [4, "H", "Zemin", "2+1", 68, 5800400], [1, "B"], 0, [null, "B"], [15, "B"], [5, "H", "Zemin", "1+1", 49, 4179700], [6, "H"], [7, "H", "Zemin", "1+1", 52, 4435600], [14, "B", "Zemin", "2+1", 68, 5800400], [8, "HY", "Zemin", "2+1", 78, 6653400], [9, "Y", "Zemin", "1+1", 50, 4265e3], 0, [13, "B", "Zemin", "1+1", 52, 4435600], [10, "Y"], [11, "YB", "Zemin", "2+1", 84, 7165200], [12, "B"]]]], "B": [["4. Kat", [[35, "YS", "4. Kat", "2+1", 73, 6767100], [34, "YB", "4. Kat", "2+1", 73, 6767100], [36, "S", "4. Kat", "1+1", 44, 4078800], [33, "B"], 0, [37, "S"], [38, "HS"], [39, "HB", "4. Kat", "2+1", 73, 6767100], [40, "B", "4. Kat", "2+1", 73, 6767100]]], ["3. Kat", [[27, "YS"], [26, "YB", "3. Kat", "2+1", 73, 6664900], [28, "S"], [25, "B"], 0, [29, "S"], [30, "HS"], [31, "HB", "3. Kat", "2+1", 73, 6664900], [32, "B", "3. Kat", "2+1", 73, 6664900]]], ["2. Kat", [[19, "YS"], [18, "YB", "2. Kat", "2+1", 73, 657e4], [20, "S"], [17, "B"], 0, [21, "S"], [22, "HS", "2. Kat", "2+1", 76, 684e4], [23, "HB", "2. Kat", "2+1", 73, 657e4], [24, "B", "2. Kat", "2+1", 73, 657e4]]], ["1. Kat", [[11, "YS", "1. Kat", "2+1", 73, 6475100], [10, "YB", "1. Kat", "2+1", 73, 6475100], [12, "S"], [9, "B"], 0, [13, "S"], [14, "HS", "1. Kat", "2+1", 76, 6741200], [15, "HB", "1. Kat", "2+1", 73, 6475100], [16, "B", "1. Kat", "2+1", 73, 6475100]]], ["Zemin", [[3, "YS", "Zemin", "2+1", 73, 6372900], [2, "YB", "Zemin", "1+1", 44, 3841200], [4, "S"], [1, "B"], 0, [5, "S"], [6, "HS"], [7, "HB", "Zemin", "2+1", 73, 6372900], [8, "B", "Zemin", "2+1", 73, 6372900]]]] };
   const FALLBACK = {};
-  let USD = 50.45, RD = "18.11.2026";
+  let USD = 50.45, RD = "18.11.2026", EURt = 0, GBPt = 0;
+  const per = (cc) => cc === "USD" ? USD : cc === "SAR" ? USD / 3.75 : cc === "AED" ? USD / 3.6725 : cc === "EUR" ? EURt || USD : cc === "GBP" ? GBPt || USD : 1;
+  const SYM = { USD: "$", EUR: "\u20ac", GBP: "\u00a3", SAR: "SAR ", AED: "AED " };
+  const fC = (x, cc) => (SYM[cc] || "$") + Math.round(x).toLocaleString("en-US");
+  const PH = { TL: "40000", USD: "2000", EUR: "2000", GBP: "1500", SAR: "7500", AED: "7500" };
   const STEPS = { 36: [0.5, 0.7, 0.9, 1.1, 1.3, 1.5], 24: [0.7, 0.9, 1.1, 1.3], 12: [0.9, 1.1] };
   const L = {
     tr: {
@@ -342,6 +346,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "Liste fiyatı",
       cashP: "Peşin fiyat (%20 indirimli)",
       usd: "Dolar karşılığı",
+      eqv: "Döviz karşılığı",
       parking: "Kat yükseldikçe m² fiyatı artar. Her daireye 1 araçlık otopark.",
       down: "Peşinat (%50)",
       term: "Vade",
@@ -365,7 +370,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "Taksit",
       mo: (n) => "".concat(n, ". ay"),
       total: "Toplam",
-      nUsd: () => "Döviz tutarları ".concat(RD, " kuruyla (1 USD = ").concat(USD.toLocaleString("tr-TR"), " TL) bilgi amaçlıdır; ödeme günündeki kur esas alınır. "),
+      nUsd: (c, r) => "Döviz tutarları ".concat(RD, " kuruyla (1 ").concat(c, " = ").concat(r.toLocaleString("tr-TR"), " TL) bilgi amaçlıdır; ödeme günündeki kur esas alınır. "),
       nTl: "TL taksitleri 6 ayda bir artar. ",
       nGen: "Tarihler örnektir; ödeme takvimi sözleşme tarihine göre başlar. Kapora daire fiyatının %5’idir ve peşinattan düşülür. Tapu harcı, noter ve abonelik giderleri alıcıya aittir.",
       soldMsg: "Bu daire satıldı. Benzer daireler için öncelikli listeye katılabilirsiniz.",
@@ -428,6 +433,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "List price",
       cashP: "Cash price (20% off)",
       usd: "In US dollars",
+      eqv: "Equivalent",
       parking: "Price per m² rises with each floor. Every apartment has 1 parking space.",
       down: "Down payment (50%)",
       term: "Term",
@@ -451,7 +457,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "Installment",
       mo: (n) => "Month ".concat(n),
       total: "Total",
-      nUsd: () => "USD amounts use the ".concat(RD, " rate (1 USD = ").concat(USD, " TL) for information; the rate on the payment day applies. "),
+      nUsd: (c, r) => "".concat(c, " amounts use the ").concat(RD, " rate (1 ").concat(c, " = ").concat(r, " TL) for information; the rate on the payment day applies. "),
       nTl: "TL installments rise every 6 months. ",
       nGen: "Dates are examples; the schedule starts from the contract date. The deposit is 5% of the price and is deducted from the down payment. Title deed fee, notary and utility connection costs are paid by the buyer.",
       soldMsg: "This apartment is sold. Join the priority list for similar ones.",
@@ -514,6 +520,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "السعر",
       cashP: "السعر نقدًا (خصم 20%)",
       usd: "بالدولار",
+      eqv: "المعادل",
       parking: "يرتفع سعر المتر مع كل طابق. لكل شقة موقف سيارة واحد.",
       down: "الدفعة الأولى (50%)",
       term: "المدة",
@@ -537,7 +544,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "قسط",
       mo: (n) => "الشهر ".concat(n),
       total: "الإجمالي",
-      nUsd: () => "المبالغ بالدولار محسوبة بسعر ".concat(RD, " (1 دولار = ").concat(USD, " ليرة) للعلم؛ يُعتمد سعر يوم الدفع. "),
+      nUsd: (c, r) => "المبالغ بالعملة الأجنبية محسوبة بسعر ".concat(RD, " (1 ").concat(c, " = ").concat(r, " ليرة) للعلم؛ يُعتمد سعر يوم الدفع. "),
       nTl: "أقساط الليرة ترتفع كل 6 أشهر. ",
       nGen: "التواريخ للتوضيح؛ يبدأ الجدول من تاريخ العقد. العربون 5% من السعر ويُخصم من الدفعة الأولى. رسوم الطابو والكاتب العدل والاشتراكات على المشتري.",
       soldMsg: "هذه الشقة مباعة. انضم إلى قائمة الأولوية لشقق مشابهة.",
@@ -600,6 +607,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "Цена",
       cashP: "Цена при оплате сразу (−20%)",
       usd: "В долларах",
+      eqv: "В валюте",
       parking: "Цена за м² растёт с каждым этажом. У каждой квартиры 1 машиноместо.",
       down: "Первый взнос (50%)",
       term: "Срок",
@@ -623,7 +631,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "Платёж",
       mo: (n) => "".concat(n, "-й мес."),
       total: "Итого",
-      nUsd: () => "Суммы в USD рассчитаны по курсу на ".concat(RD, " (1 USD = ").concat(USD.toLocaleString("ru-RU"), " TL); применяется курс на день оплаты. "),
+      nUsd: (c, r) => "Суммы в ".concat(c, " рассчитаны по курсу на ").concat(RD, " (1 ").concat(c, " = ").concat(r.toLocaleString("ru-RU"), " TL); применяется курс на день оплаты. "),
       nTl: "Платежи в TL растут каждые 6 месяцев. ",
       nGen: "Даты условные; график начинается с даты договора. Задаток — 5% цены, вычитается из первого взноса. Пошлина за тапу, нотариус и подключения оплачивает покупатель.",
       soldMsg: "Квартира продана. Запишитесь в приоритетный список на похожие.",
@@ -686,6 +694,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "قیمت فهرست",
       cashP: "قیمت نقدی (20% تخفیف)",
       usd: "به دلار",
+      eqv: "معادل",
       parking: "قیمت هر متر مربع با بالا رفتن طبقه افزایش می‌یابد. هر واحد یک جای پارک دارد.",
       down: "پیش‌پرداخت (50%)",
       term: "مدت",
@@ -709,7 +718,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "قسط",
       mo: (n) => "ماه ".concat(n),
       total: "جمع کل",
-      nUsd: () => "مبالغ دلاری با نرخ ".concat(RD, " (1 دلار = ").concat(USD, " لیر) و فقط برای اطلاع است؛ نرخ روز پرداخت ملاک است. "),
+      nUsd: (c, r) => "مبالغ ارزی با نرخ ".concat(RD, " (1 ").concat(c, " = ").concat(r, " لیر) و فقط برای اطلاع است؛ نرخ روز پرداخت ملاک است. "),
       nTl: "اقساط لیری هر 6 ماه افزایش می‌یابد. ",
       nGen: "تاریخ‌ها نمونه‌اند؛ برنامهٔ پرداخت از تاریخ قرارداد آغاز می‌شود. بیعانه 5% قیمت است و از پیش‌پرداخت کسر می‌شود. هزینهٔ انتقال سند (تاپو)، دفتر اسناد رسمی و اشتراک‌ها بر عهدهٔ خریدار است.",
       soldMsg: "این واحد فروخته شده است. برای واحدهای مشابه به فهرست اولویت بپیوندید.",
@@ -772,6 +781,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "Listenpreis",
       cashP: "Preis bei Einmalzahlung (−20 %)",
       usd: "In US-Dollar",
+      eqv: "Gegenwert",
       parking: "Der m²-Preis steigt mit jeder Etage. Zu jeder Wohnung gehört 1 Stellplatz.",
       down: "Anzahlung (50 %)",
       term: "Laufzeit",
@@ -795,7 +805,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "Rate",
       mo: (n) => "Monat ".concat(n),
       total: "Gesamt",
-      nUsd: () => "USD-Beträge zum Kurs vom ".concat(RD, " (1 USD = ").concat(USD.toLocaleString("de-DE"), " TL), nur zur Information; maßgeblich ist der Kurs am Zahlungstag. "),
+      nUsd: (c, r) => "".concat(c, "-Beträge zum Kurs vom ").concat(RD, " (1 ").concat(c, " = ").concat(r.toLocaleString("de-DE"), " TL), nur zur Information; maßgeblich ist der Kurs am Zahlungstag. "),
       nTl: "TL-Raten steigen alle 6 Monate. ",
       nGen: "Die Daten sind Beispiele; der Zahlungsplan beginnt mit dem Vertragsdatum. Der Reservierungsbetrag beträgt 5 % des Preises und wird von der Anzahlung abgezogen. Grundbuchgebühr (Tapu), Notar- und Anschlusskosten trägt der Käufer.",
       soldMsg: "Diese Wohnung ist verkauft. Tragen Sie sich für ähnliche Wohnungen in die Vormerkliste ein.",
@@ -858,6 +868,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "Prix catalogue",
       cashP: "Prix comptant (−20 %)",
       usd: "En dollars US",
+      eqv: "Équivalent",
       parking: "Le prix au m² augmente à chaque étage. Chaque appartement dispose d’1 place de parking.",
       down: "Apport (50 %)",
       term: "Durée",
@@ -881,7 +892,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "Mensualité",
       mo: (n) => "Mois ".concat(n),
       total: "Total",
-      nUsd: () => "Montants en USD au taux du ".concat(RD, " (1 USD = ").concat(USD.toLocaleString("fr-FR"), " TL), à titre indicatif ; le taux du jour du paiement s’applique. "),
+      nUsd: (c, r) => "Montants en ".concat(c, " au taux du ").concat(RD, " (1 ").concat(c, " = ").concat(r.toLocaleString("fr-FR"), " TL), à titre indicatif ; le taux du jour du paiement s’applique. "),
       nTl: "Les mensualités en TL augmentent tous les 6 mois. ",
       nGen: "Les dates sont indicatives ; l’échéancier commence à la date du contrat. L’acompte de réservation représente 5 % du prix et est déduit de l’apport. Les droits de titre de propriété (tapu), les frais de notaire et de raccordement sont à la charge de l’acheteur.",
       soldMsg: "Cet appartement est vendu. Rejoignez la liste prioritaire pour des appartements similaires.",
@@ -944,6 +955,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       list: "标价",
       cashP: "一次性付款价（优惠 20%）",
       usd: "折合美元",
+      eqv: "外币折合",
       parking: "楼层越高，每平方米单价越高。每套公寓配 1 个车位。",
       down: "首付（50%）",
       term: "期限",
@@ -967,7 +979,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       inst: "分期",
       mo: (n) => "第 ".concat(n, " 个月"),
       total: "合计",
-      nUsd: () => "美元金额按 ".concat(RD, " 汇率（1 美元 = ").concat(USD, " 里拉）计算，仅供参考；以付款当日汇率为准。"),
+      nUsd: (c, r) => "".concat(c, " 金额按 ").concat(RD, " 汇率（1 ").concat(c, " = ").concat(r, " 里拉）计算，仅供参考；以付款当日汇率为准。"),
       nTl: "里拉分期每 6 个月递增。",
       nGen: "日期仅为示例；付款计划自签约日起算。定金为房价的 5%，从首付中扣除。地契（Tapu）过户费、公证费及水电燃气开通费用由买方承担。",
       soldMsg: "此公寓已售出。您可以加入优先名单，了解类似房源。",
@@ -1014,6 +1026,11 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     }
   } catch (e) {
   }
+  let wantCur = "", curPicked = false;
+  try { const c = localStorage.getItem("nxc"); if (PH[c]) wantCur = c; } catch (e) { }
+  if (!wantCur) wantCur = lang === "tr" ? "TL" : lang === "de" || lang === "fr" ? "EUR" : "USD";
+  cur = wantCur === "EUR" || wantCur === "GBP" ? "USD" : wantCur;
+  const syncCur = () => { for (const b of $("cur").children) b.setAttribute("aria-pressed", b.dataset.v === cur); $("fMon").placeholder = PH[cur] || "2000"; };
   const t = () => L[lang];
   const bn = (b) => ({ tr: "".concat(b, " Blok"), en: "Block ".concat(b), ar: "المبنى ".concat(b), ru: "Корпус ".concat(b), fa: "بلوک ".concat(b), de: "Block ".concat(b), fr: "Bloc ".concat(b), zh: "".concat(b, " 座") })[lang];
   const flNum = (s) => s === "Zemin" ? 0 : parseInt(s, 10);
@@ -1063,7 +1080,8 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     drawBld2();
   });
   seg2("plan", (v) => plan = +v);
-  seg2("cur", (v) => cur = v);
+  seg2("cur", (v) => { cur = v; curPicked = true; try { localStorage.setItem("nxc", v); } catch (e) { } });
+  syncCur();
   $("frm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const T = t(), m = $("fm");
@@ -1101,10 +1119,15 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     $("liste").scrollIntoView({ behavior: "smooth", block: "start" });
     setTimeout(() => $("ad").focus(), 400);
   });
-  fetch("https://api.frankfurter.dev/v1/latest?from=USD&to=TRY").then((r) => r.ok ? r.json() : null).then((j) => {
+  fetch("https://api.frankfurter.dev/v1/latest?from=USD&to=TRY,EUR,GBP").then((r) => r.ok ? r.json() : null).then((j) => {
     const v = j && j.rates && j.rates.TRY;
     if (v > 20 && v < 500) {
       USD = Math.round(v * 100) / 100;
+      const e = j.rates.EUR, g = j.rates.GBP;
+      if (e > 0.5 && e < 2) EURt = Math.round(v / e * 100) / 100;
+      if (g > 0.4 && g < 2) GBPt = Math.round(v / g * 100) / 100;
+      for (const b of $("cur").children) if ((b.dataset.v === "EUR" && EURt) || (b.dataset.v === "GBP" && GBPt)) b.hidden = false;
+      if (!curPicked && (wantCur === "EUR" && EURt || wantCur === "GBP" && GBPt)) { cur = wantCur; syncCur(); }
       const p = (j.date || "").split("-");
       if (p.length === 3) RD = p[2] + "." + p[1] + "." + p[0];
       drawBld2();
