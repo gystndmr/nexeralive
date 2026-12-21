@@ -142,4 +142,11 @@ for (const [lang, list] of [['tr', TR], ['en', EN]]){
     fs.writeFileSync(dir + 'index.html', page(p, lang, list)); written.push(p.path + (p.draft ? '  (taslak, noindex)' : ''));
   }
 }
+// Taşınan sayfalar: eski adrese yönlendirme sayfası (noindex + canonical yeni adres + anında yönlendirme)
+for (const p of [...TR, ...EN].filter(x => x.eskiYol && !x.draft)){
+  const dir = OUT + p.eskiYol.replace(/^\//, ''); fs.mkdirSync(dir, { recursive: true });
+  const yeni = SITE + p.path;
+  fs.writeFileSync(dir + 'index.html', `<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Taşındı: ${strip(p.title)}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="${yeni}"><meta http-equiv="refresh" content="0; url=${p.path}"><script>location.replace(${JSON.stringify(p.path)})</script></head><body><p>Bu sayfa taşındı: <a href="${p.path}">${yeni}</a></p></body></html>`);
+  written.push(p.eskiYol + '  → ' + p.path + '  (yönlendirme)');
+}
 console.log(written.join('\n'));

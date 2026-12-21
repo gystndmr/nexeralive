@@ -1,11 +1,14 @@
-// Bölge rehberi (Pendik / Esenyalı) ve aylık Pazar Notu — ikisi de TASLAK (noindex, menü ve sitemap dışı).
+// Bölge rehberi (Pendik / Esenyalı): YAYINDA (sahibi 21.12.2026 20:13 onayladı; eski taslak adresi yeni adrese yönlendirilir).
+// Aylık Pazar Notu: TASLAK (noindex, menü ve sitemap dışı).
 // Pazar Notu rakamları elle yazılmaz: NEXERA Yönetim'deki "Piyasa özeti" ekranından (GET /piyasa/ozet) alınan JSON
 // tools/pazar-verisi.json dosyasına konur; dosya yoksa sayfa "veri toplanıyor" der. Yayın için ayrıca onay gerekir.
 import fs from 'node:fs';
 
 const GUN = '2026-12-19';
+const GUN_BOLGE = '2026-12-21';
 const C_TR = [['Rehberler', 'https://nexeralive.com/rehber/']];
 const S = {
+  pendik: 'https://en.wikipedia.org/wiki/Pendik',
   pendikIst: 'https://en.wikipedia.org/wiki/Pendik_railway_station',
   sawMetro: 'https://en.wikipedia.org/wiki/Sabiha_G%C3%B6k%C3%A7en_Havaliman%C4%B1_(Istanbul_Metro)',
   onod: 'https://ticaret.gov.tr/duyurular/on-odemeli-konut-satislari-hakkinda-yonetmelik-onemli-duzenlemeler-getiriyor',
@@ -13,8 +16,9 @@ const S = {
 };
 
 export const BOLGE_PENDIK_TR = {
-  slug: 'pendik-esenyali-bolge-rehberi', path: '/taslak/pendik-esenyali-bolge-rehberi/', draft: true, type: 'article', updated: GUN, amac: 'oturum', crumbs: C_TR,
-  kicker: 'BÖLGE REHBERİ · PENDİK', title: 'Pendik ve Esenyalı Bölge Rehberi: Ulaşım, Konut ve Dikkat Edilecekler', h1: 'Pendik ve Esenyalı <span>bölge rehberi</span>',
+  slug: 'pendik-esenyali-yeni-konut', path: '/rehber/pendik-esenyali-yeni-konut/', eskiYol: '/taslak/pendik-esenyali-bolge-rehberi/', type: 'article', updated: GUN_BOLGE, amac: 'oturum', crumbs: C_TR,
+  related: ['istanbulda-daire-nereden-alinir', 'projeden-mi-hazir-mi', 'tapu-kontrol-listesi', 'konut-alim-maliyetleri'],
+  kicker: 'BÖLGE REHBERİ · PENDİK', title: 'Pendik ve Esenyalı’da Yeni Konut: Ulaşım, Konut ve Dikkat Edilecekler', h1: 'Pendik ve Esenyalı <span>bölge rehberi</span>',
   desc: 'Pendik ve Esenyalı’da ev almayı düşünenler için ulaşım, konut seçenekleri ve satın almadan önce kontrol edilecek noktalar.',
   lead: 'Pendik, İstanbul’un Anadolu yakasında sahil boyunca uzanan, raylı sistem ve havalimanı bağlantısı güçlü bir ilçedir. Esenyalı, Pendik’in doğusunda, Tuzla sınırına yakın bir mahalledir.',
   answer: 'Pendik’te Marmaray ve hızlı trenin durduğu Pendik istasyonu ile Kadıköy’den Sabiha Gökçen Havalimanı’na uzanan metro hattı bulunur. Esenyalı’da yeni konut alırken ulaşım süresini, binanın ruhsat durumunu ve sözleşmenin şeklini kontrol edin.',
@@ -24,6 +28,7 @@ export const BOLGE_PENDIK_TR = {
 <li><b>Tren:</b> Pendik istasyonunda Marmaray banliyö trenleri ve yüksek hızlı trenler durur.</li>
 <li><b>Metro ve havalimanı:</b> Kadıköy’den gelen metro hattı Sabiha Gökçen Havalimanı’na kadar uzanır.</li>
 <li><b>Yol:</b> E-5 (D-100) ve TEM otoyolu ilçeden geçer.</li>
+<li><b>Sahil:</b> Pendik Marmara Denizi kıyısındadır; kıyı boyunca uzanan sahil yolu Kartal ve Tuzla yönüne özel araçla ayrı bir güzergâh sunar.</li>
 </ul>
 <p>Evden işe gidiş süresini, bir sabah gerçekten yolculuk yaparak ölçmenizi öneririz.</p>
 <h2>Konut seçenekleri</h2>
@@ -35,10 +40,12 @@ export const BOLGE_PENDIK_TR = {
 <li>Ödeme planı Türk lirası mı, taksitler sabit mi artan mı?</li>
 <li>Teslim tarihi ve gecikmede ne olacağı yazılı mı?</li>
 </ol>
+<p>Bölgede yeni proje yapan birden fazla müteahhit var; hangisini seçerseniz seçin aynı kontrol listesini uygulayın.</p>
 <p>Ruhsatı çıkmamış bir projede imza ve ödemeden önce bağımsız bir avukata danışın. Ön ödemeli konut satışı ve taşınmaz satışında güvenli ödeme sistemiyle ilgili resmî açıklamalar aşağıdaki kaynaklardadır.</p>
 <h2>NEXERA PORT</h2>
 <p>Bu rehberi bir müteahhit olarak biz hazırladık. Esenyalı’daki projemiz <a href="/nexera-port/"><b>NEXERA PORT</b></a>’un daireleri satıştadır; <b>yapı ruhsatı henüz alınmamıştır</b>. Daireleri <a href="/port/">daire seçim sayfasında</a> kat kat görebilirsiniz.</p>`,
   sources: [
+    ['Pendik (Vikipedi, İngilizce)', S.pendik],
     ['Pendik tren istasyonu (Vikipedi, İngilizce)', S.pendikIst],
     ['Sabiha Gökçen Havalimanı metro istasyonu (Vikipedi, İngilizce)', S.sawMetro],
     ['Ticaret Bakanlığı — Ön ödemeli konut satışları', S.onod],

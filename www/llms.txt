@@ -52,6 +52,7 @@ Facts (checked 2026-12-21):
 - [Tapu kontrol listesi ve Güvenli Ödeme Sistemi](https://nexeralive.com/rehber/tapu-kontrol-listesi/)
 - [Akıllı daire alırken nelere bakılmalı](https://nexeralive.com/rehber/akilli-daire-rehberi/)
 - [Kentsel dönüşümde müteahhit seçimi](https://nexeralive.com/rehber/kentsel-donusum-muteahhit-secimi/)
+- [Pendik ve Esenyalı'da yeni konut: bölge rehberi](https://nexeralive.com/rehber/pendik-esenyali-yeni-konut/)
 - [Kentsel dönüşüm süreci](https://nexeralive.com/kentsel-donusum-sureci/)
 - [Riskli yapı tespiti](https://nexeralive.com/riskli-yapi-tespiti/)
 - [Kadıköy'de kentsel dönüşüm](https://nexeralive.com/kadikoy-kentsel-donusum/)

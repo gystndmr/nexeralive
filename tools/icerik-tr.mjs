@@ -8,6 +8,6 @@ import { SUREC_TR } from './icerik-surec.mjs';
 import { PORT_TR } from './icerik-port.mjs';
 import { NEREDE_TR } from './icerik-rehber-5.mjs';
 import { BOLGE_PENDIK_TR, PAZAR_NOTU_TR } from './icerik-bolge.mjs';
-export const TR_GUIDES = [NEREDE_TR, YAB_TR, MAL_TR, TAPU_TR, PROJE_TR, KIRA_TR, AKILLI_TR, MUT_TR];
-export const TR_DRAFTS = [VAT_TR, UZAK_TR, IKAMET_TR, SUREC_TR, BOLGE_PENDIK_TR, PAZAR_NOTU_TR()];   // noindex, menü ve sitemap dışı
+export const TR_GUIDES = [NEREDE_TR, YAB_TR, MAL_TR, TAPU_TR, PROJE_TR, KIRA_TR, AKILLI_TR, MUT_TR, BOLGE_PENDIK_TR];
+export const TR_DRAFTS = [VAT_TR, UZAK_TR, IKAMET_TR, SUREC_TR, PAZAR_NOTU_TR()];   // noindex, menü ve sitemap dışı
 export const TR = [TR_REHBER(TR_GUIDES), ALIVE_TR, PORT_TR, GIZLILIK_TR, ...TR_GUIDES, ...TR_DRAFTS];
