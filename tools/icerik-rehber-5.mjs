@@ -51,7 +51,7 @@ export const NEREDE_TR = {
 <ul>
 <li>1+1 daireler 44–52 m² brüt, 2+1 daireler 63–84 m² brüt; her daireye 1 araçlık otopark.</li>
 <li>22.11.2026 fiyat listesi: KDV dahil 3,84–7,48 milyon TL.</li>
-<li>%50 peşinat, kalanı 36, 24 veya 12 ay faizsiz (TL taksitler 6 ayda bir artar); peşin ödemede %20 indirim.</li>
+<li>%50 peşinat, kalanı 36, 24 veya 12 ay faizsiz (faiz eklenmez, taksitlerin toplamı kalan tutara eşittir; TL taksitler 6 ayda bir kademeli artar); peşin ödemede %20 indirim.</li>
 <li><b>Yapı ruhsatı henüz alınmamıştır</b> ve teslim tarihi açıklanmamıştır. Yukarıdaki yedi soruyu bize de sorun.</li>
 </ul>
 <p>Daireleri kat kat görmek için <a href="/port/">daire seçim sayfasını</a> açın. Kadıköy’de bina sahibiyseniz <a href="/kadikoy-kentsel-donusum/">Kadıköy’de kentsel dönüşüm</a> sayfamıza bakın.</p>`,
@@ -106,7 +106,7 @@ export const NEREDE_EN = {
 <ul>
 <li>One-bedroom (1+1) apartments of 44–52 m² gross and two-bedroom (2+1) apartments of 63–84 m² gross, with one parking space each.</li>
 <li>Price list of 22.11.2026: TRY 3.84–7.48 million including VAT.</li>
-<li>50% down and the balance over 36, 24 or 12 months interest-free (lira instalments rise every 6 months), or 20% off for cash.</li>
+<li>50% down and the balance over 36, 24 or 12 months interest-free (no interest is added and the instalments add up to the balance; lira instalments step up every 6 months), or 20% off for cash.</li>
 <li><b>The building permit has not been issued yet</b>, and no delivery date has been announced. Ask us the seven questions above too.</li>
 </ul>
 <p>See every unit floor by floor on the <a href="/port/#en">apartment selection page</a>.</p>`,

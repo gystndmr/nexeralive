@@ -155,8 +155,8 @@
         }
       ],
       "odeme_kosullari": {
-        "tr": "%50 peşinat, kalanı 36/24/12 ay faizsiz (TL taksitler 6 ayda bir artar); peşin %20 indirim; kapora %5 peşinattan düşülür",
-        "en": "50% down, balance over 36/24/12 months interest-free (lira instalments rise every 6 months); 20% off for cash; 5% deposit deducted from the down payment"
+        "tr": "%50 peşinat, kalanı 36/24/12 ay faizsiz (faiz eklenmez, taksitlerin toplamı kalan tutara eşittir; TL taksitler 6 ayda bir kademeli artar); peşin %20 indirim; kapora %5 peşinattan düşülür",
+        "en": "50% down, balance over 36/24/12 months interest-free (no interest is added and the instalments add up to the balance; lira instalments step up every 6 months); 20% off for cash; 5% deposit deducted from the down payment"
       }
     }
   ]

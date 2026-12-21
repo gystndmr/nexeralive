@@ -60,7 +60,7 @@ ${TABLO_TR}
 <h2>Ödeme seçenekleri</h2>
 <ul>
 <li><b>Peşin:</b> liste fiyatı üzerinden %20 indirim.</li>
-<li><b>Vadeli:</b> %50 peşinat; kalan tutar 36, 24 veya 12 ay, <b>faizsiz</b>. TL taksitler 6 ayda bir artar.</li>
+<li><b>Vadeli:</b> %50 peşinat; kalan tutar 36, 24 veya 12 ay, <b>faizsiz</b>. Kalan tutara faiz ya da vade farkı eklenmez; taksitlerin toplamı kalan tutara eşittir. TL taksitler eşit değildir, 6 ayda bir kademeli artar (ilk aylar düşük, son aylar yüksek); her taksit ödeme planında yazılıdır.</li>
 <li><b>Kapora:</b> daire fiyatının %5’i; peşinattan düşülür.</li>
 <li>Tapu harcı, noter ve abonelik giderleri alıcıya aittir. Toplam alım maliyetini <a href="/rehber/konut-alim-maliyetleri/">bu rehberde</a> anlatıyoruz.</li>
 </ul>
@@ -98,7 +98,7 @@ ${TABLO_EN}
 <h2>Payment options</h2>
 <ul>
 <li><b>Cash:</b> 20% discount on the list price.</li>
-<li><b>Instalments:</b> 50% down payment; the balance over 36, 24 or 12 months, <b>interest-free</b>. Lira instalments increase every 6 months.</li>
+<li><b>Instalments:</b> 50% down payment; the balance over 36, 24 or 12 months, <b>interest-free</b>. No interest or term charge is added to the balance: the instalments add up exactly to the remaining amount. Lira instalments are not equal; they step up every 6 months (lower at the start, higher at the end), and each one is shown in the payment plan.</li>
 <li><b>Reservation deposit:</b> 5% of the price, deducted from the down payment.</li>
 <li>Title-deed fee, notary and utility connection costs are paid by the buyer. See our guide to the <a href="/en/guides/total-cost-of-buying-property-in-turkey/">total cost of buying property in Türkiye</a>.</li>
 </ul>

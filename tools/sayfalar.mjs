@@ -79,7 +79,7 @@ const PAGES = [
 
 { slug: 'erenkoy-kentsel-donusum', kicker: 'REHBER · ERENKÖY', title: 'Erenköy\'de Kentsel Dönüşüm',
   h1: 'Erenköy\'de <span>kentsel dönüşüm.</span>',
-  desc: 'Erenköy\'de kentsel dönüşüm: köşklerden apartmanlara uzanan dokuda yeni nesil güvenli konut. NEXERA İnşaat\'ın ilk projesi Erenköy\'de.',
+  desc: 'Erenköy\'de kentsel dönüşüm: köşklerden apartmanlara uzanan dokuda yeni nesil güvenli konut. NEXERA İnşaat\'ın Erenköy kentsel dönüşüm projesi hazırlık aşamasında.',
   lead: 'Erenköy; bahçeli köşklerin, ağaçlı sokakların ve Bağdat Caddesi\'ne yakın sakin apartman dokusunun buluştuğu, Kadıköy\'ün en köklü semtlerinden biri. Bu dokunun önemli bir kısmı bugün yenilenme ihtiyacıyla karşı karşıya.',
   body: `
 <h2>Neden Erenköy?</h2>
@@ -91,8 +91,8 @@ const PAGES = [
 <li>Otopark ve bahçe mesafeleriyle dengeli, verimli daire planları</li>
 <li>Komşu parsellerle birleşme olanaklarının değerlendirilmesi</li>
 </ul>
-<h2>NEXERA\'nın ilk projesi Erenköy\'de</h2>
-<p>NEXERA\'nın ilk projesi Erenköy\'de hazırlık aşamasında. Projeyi <a href="/projeler/#insa">sitemizde 3B olarak</a> inceleyebilir, telefonunuzdan <a href="/projeler/#ar">artırılmış gerçeklikle masanıza yerleştirebilirsiniz</a>.</p>
+<h2>NEXERA\'nın Erenköy projesi</h2>
+<p>NEXERA\'nın Erenköy kentsel dönüşüm projesi (3450 ada 186 parsel) hazırlık aşamasında; satışta daire yok. Şirketin satıştaki projesi Pendik Esenyalı\'daki <a href="/nexera-port/">NEXERA PORT</a>\'tur. Projeyi <a href="/projeler/#insa">sitemizde 3B olarak</a> inceleyebilir, telefonunuzdan <a href="/projeler/#ar">artırılmış gerçeklikle masanıza yerleştirebilirsiniz</a>.</p>
 <h2>Binanız Erenköy\'de mi?</h2>
 <p>Binanız için ücretsiz ön değerlendirme isteyebilir, <a href="/kentsel-donusum/#test">riskli yapı ön testini</a> yapabilir ya da <a href="/kentsel-donusum/#hesapla">dönüşümde ne kazanacağınızı hesaplayabilirsiniz</a>.</p>` },
 
