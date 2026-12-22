@@ -9,7 +9,7 @@ export const ORG = {
   areaServed: { '@type': 'City', name: 'İstanbul' },
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', telephone: '+90 551 272 06 06', email: 'info@nexeralive.com', availableLanguage: ['tr', 'en'] }, { '@type': 'ContactPoint', contactType: 'sales', telephone: '+90 532 272 59 21' }],
   makesOffer: { '@id': SITE + '/port/#fiyat-listesi' },
-  sameAs: ['https://www.instagram.com/nexera.34/'],
+  sameAs: ['https://www.instagram.com/nexera.live/'],
   knowsLanguage: ['tr', 'en']
 };
 export const WEBSITE = { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'NEXERA', inLanguage: ['tr-TR', 'en'], publisher: { '@id': SITE + '/#nexera' } };
