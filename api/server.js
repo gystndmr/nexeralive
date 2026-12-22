@@ -85,6 +85,16 @@ function readBody(req){ return new Promise((res, rej) => { let s = ''; req.on('d
 function send(res, code, obj, type = 'application/json'){ res.writeHead(code, { 'Content-Type': type + '; charset=utf-8', 'Cache-Control': 'no-store' }); res.end(type === 'application/json' ? JSON.stringify(obj) : obj); }
 const clean = (v, n = 300) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
 
+// Yönetici anahtarını zamanlamadan bağımsız (sabit süreli) karşılaştır
+const tsEq = (a, b) => { const x = Buffer.from(String(a ?? '')); const y = Buffer.from(String(b ?? '')); return x.length === y.length && crypto.timingSafeEqual(x, y); };
+// Yönetici girişi yalnız çerezle (nxk) tutulur; anahtar artık adres satırında taşınmaz
+const yetkili = (req) => { const ck = /(?:^|;\s*)nxk=([^;\s]+)/.exec(req.headers.cookie || ''); return !!ADMIN && !!ck && tsEq(ck[1], ADMIN); };
+const COOKIE = () => `nxk=${ADMIN}; Path=/api; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax`;
+const girisSayfasi = () => `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXERA · Yönetici girişi</title>
+<style>body{font:15px system-ui;background:#05080f;color:#e8edf6;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center}form{background:#0d1730;padding:28px 24px;border-radius:14px;width:300px;max-width:90vw}h1{font-size:16px;font-weight:500;letter-spacing:.15em;color:#f6dca6;margin:0 0 16px}input{width:100%;box-sizing:border-box;padding:12px;border-radius:9px;border:1px solid #2a3a5c;background:#05080f;color:#e8edf6;font-size:15px}button{width:100%;margin-top:12px;padding:12px;border:0;border-radius:9px;background:#f6dca6;color:#05080f;font-weight:600;font-size:15px}.e{color:#ff8a8a;font-size:13px;margin-top:10px;min-height:16px}</style>
+<form onsubmit="return g(event)"><h1>NEXERA · YÖNETİCİ GİRİŞİ</h1><input id="k" type="password" autocomplete="current-password" placeholder="Yönetici anahtarı" autofocus><button>Giriş</button><div class="e" id="e"></div></form>
+<script>async function g(ev){ev.preventDefault();var e=document.getElementById('e');e.textContent='';try{var r=await fetch('/api/giris',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key:document.getElementById('k').value})});if(r.ok){location.href='/api/talepler';}else{e.textContent='Anahtar hatalı ya da çok fazla deneme.';}}catch(x){e.textContent='Bağlantı hatası.';}return false;}</script>`;
+
 const ENUM = {
   tercih: ['telefon', 'whatsapp', 'eposta'],
   dil: ['tr', 'en', 'ar', 'ru', 'fa', 'de', 'fr', 'zh', 'diger'],
@@ -230,9 +240,25 @@ http.createServer(async (req, res) => {
       try { if (fs.statSync(DIAG).size > 2e6) fs.writeFileSync(DIAG, fs.readFileSync(DIAG, 'utf8').split('\n').slice(-3000).join('\n')); } catch {}
       return send(res, 204, '', 'text/plain');
     }
+    // Yönetici girişi: anahtar form ile gönderilir (adres satırına, kayda, tarayıcı geçmişine düşmez), çerez kurulur
+    if (req.method === 'GET' && url.pathname === '/api/giris') return send(res, 200, girisSayfasi(), 'text/html');
+    if (req.method === 'POST' && url.pathname === '/api/giris'){
+      if (limited('g' + ip, 10, 10 * 60e3)) return send(res, 429, { error: 'çok fazla deneme' });
+      const b = await readBody(req).catch(() => ({}));
+      if (!ADMIN || !tsEq(b.key, ADMIN)) return send(res, 403, { error: 'anahtar hatalı' });
+      res.setHeader('Set-Cookie', COOKIE());
+      return send(res, 200, { ok: true });
+    }
+    // Eski ?key=... adresi: geçerliyse anahtarı çereze taşı ve adresten temizle (geçmişe/kayda düşmesin); değilse giriş sayfası
+    if (req.method === 'GET' && url.pathname.startsWith('/api/') && url.searchParams.has('key')){
+      if (limited('g' + ip, 10, 10 * 60e3)) return send(res, 429, 'çok fazla deneme', 'text/plain');
+      if (!ADMIN || !tsEq(url.searchParams.get('key'), ADMIN)) { res.writeHead(302, { Location: '/api/giris' }); return res.end(); }
+      res.setHeader('Set-Cookie', COOKIE());
+      res.writeHead(302, { Location: url.pathname }); return res.end();
+    }
+
     if (req.method === 'GET' && url.pathname === '/api/hatalar'){
-      const ck = /(?:^|;\s*)nxk=([0-9a-f]+)/.exec(req.headers.cookie || ''); const k = url.searchParams.get('key') || (ck && ck[1]);
-      if (!ADMIN || k !== ADMIN) return send(res, 403, 'yetkisiz', 'text/plain');
+      if (!yetkili(req)) return send(res, 403, 'yetkisiz', 'text/plain');
       const rows = fs.existsSync(DIAG) ? fs.readFileSync(DIAG, 'utf8').trim().split('\n').filter(Boolean).slice(-300) : [];
       return send(res, 200, rows.map(r => { try { return JSON.parse(r); } catch { return r; } }));
     }
@@ -243,8 +269,7 @@ http.createServer(async (req, res) => {
       return send(res, 204, '', 'text/plain');
     }
     if (req.method === 'GET' && url.pathname === '/api/olaylar'){
-      const ck = /(?:^|;\s*)nxk=([0-9a-f]+)/.exec(req.headers.cookie || ''); const k = url.searchParams.get('key') || (ck && ck[1]);
-      if (!ADMIN || k !== ADMIN) return send(res, 403, 'yetkisiz', 'text/plain');
+      if (!yetkili(req)) return send(res, 403, 'yetkisiz', 'text/plain');
       const rows = Object.entries(evs).map(([key, n]) => { const [gun, olay, sayfa, kaynak] = key.split('|'); return { gun, olay, sayfa, kaynak, n }; }).sort((a, b) => b.gun.localeCompare(a.gun) || b.n - a.n);
       return send(res, 200, rows);
     }
@@ -257,13 +282,11 @@ http.createServer(async (req, res) => {
       const rec = saveLead(b, ip); count('form_basarili', rec.sayfa || rec.kaynak || '-', rec.ref || ''); return send(res, 200, { ok: true });
     }
     if (req.method === 'GET' && (url.pathname === '/api/talepler' || url.pathname === '/api/bildirim-test')){
-      const ck = /(?:^|;\s*)nxk=([0-9a-f]+)/.exec(req.headers.cookie || ''); const k = url.searchParams.get('key') || (ck && ck[1]);
-      if (!ADMIN || k !== ADMIN) return send(res, 403, 'yetkisiz', 'text/plain');
+      if (!yetkili(req)) return send(res, 403, 'yetkisiz', 'text/plain');
       if (url.pathname === '/api/bildirim-test'){
         try { await notify({ ad: 'Test Bildirimi', adres: '', not: 'NEXERA bildirimleri çalışıyor.', kaynak: 'test' }); return send(res, 200, 'Test bildirimi gönderildi. Telefonunuza düşmediyse ntfy uygulamasındaki konu adını kontrol edin. <a href="/api/talepler">Geri</a>', 'text/html'); }
         catch (e) { return send(res, 502, 'Bildirim gönderilemedi: ' + esc(e.message), 'text/html'); }
       }
-      res.setHeader('Set-Cookie', `nxk=${ADMIN}; Path=/api; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax`);
       return send(res, 200, leadsPage(), 'text/html');
     }
     send(res, 404, { error: 'bulunamadı' });

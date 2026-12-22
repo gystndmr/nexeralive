@@ -107,5 +107,5 @@ echo "==> Kontrol"
 curl -s -o /dev/null -w "    https://$D → HTTP %{http_code}\n" --max-time 20 "https://$D/" || echo "    HTTPS sertifikası birkaç saniye içinde alınacak."
 echo "==> Tamam. Site: https://$D"
 AK=$(grep '^ADMIN_KEY=' "$ENVF" | cut -d= -f2)
-echo "    Talepler: https://$D/api/talepler?key=$AK"
+echo "    Yönetici girişi: https://$D/api/giris  (anahtar: $AK)"
 echo "    Telefona bildirim (ntfy uygulamasında abone olun): nexera-$(printf '%s' "nexera-ntfy:$AK" | sha256sum | cut -c1-20)"
