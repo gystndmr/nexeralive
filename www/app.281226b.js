@@ -3877,7 +3877,7 @@ void main() {
 
 		void main() {
 
-			vec4 texel = texture2D( tDiffuse, vUv ); texel.rgb = clamp( texel.rgb, vec3( 0. ), vec3( 3. ) );
+			vec4 texel = texture2D( tDiffuse, vUv ); if( ! ( texel.r < 1.0e4 && texel.g < 1.0e4 && texel.b < 1.0e4 ) ) texel = vec4( 0. ); texel.rgb = clamp( texel.rgb, vec3( 0. ), vec3( 3. ) );
 
 			float v = luminance( texel.xyz );
 
