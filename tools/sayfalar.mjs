@@ -73,7 +73,7 @@ const PAGES = [
 <li><b>Parsel birleştirme:</b> Komşu parsellerle birleşmek, daha verimli bir tasarım, daha iyi otopark çözümü ve daha değerli daireler anlamına gelebilir.</li>
 </ul>
 <h2>NEXERA\'nın yaklaşımı</h2>
-<p>NEXERA, İstanbul Anadolu yakasında, özellikle Kadıköy\'de kentsel dönüşüm ve konut projeleri geliştirir. Yaklaşımımız üç ilkeye dayanır: güvenlikten taviz vermemek, malikleri her adımda şeffaf biçimde bilgilendirmek ve kopyala-yapıştır olmayan, parsele özgü zamansız bir mimari üretmek. İlk projemiz Erenköy\'de hazırlık aşamasındadır.</p>
+<p>NEXERA, İstanbul Anadolu yakasında, özellikle Kadıköy\'de kentsel dönüşüm ve konut projeleri geliştirir. Yaklaşımımız üç ilkeye dayanır: güvenlikten taviz vermemek, malikleri her adımda şeffaf biçimde bilgilendirmek ve kopyala-yapıştır olmayan, parsele özgü zamansız bir mimari üretmek. Erenköy\'deki kentsel dönüşüm projemiz hazırlık aşamasındadır; Pendik Esenyalı\'daki NEXERA PORT projemiz satıştadır (yapı ruhsatı henüz alınmadı).</p>
 <h2>Binanız için ilk adım</h2>
 <p>Binanızın dönüşümde ne kazanabileceğini görmek için <a href="/kentsel-donusum/#hesapla">hesaplayıcıyı</a> kullanabilir, risk durumu için <a href="/kentsel-donusum/#test">ön testi</a> yapabilir ya da doğrudan bizimle iletişime geçebilirsiniz. Ön değerlendirmede imar durumunu, emsali ve parsel koşullarını sizin için inceleriz.</p>` },
 
@@ -112,7 +112,7 @@ const PAGES = [
     ['Dükkân sahiplerinin hakları ne olur?', 'Ticari bağımsız bölümler de projede değerlendirilir. Cephe, konum ve büyüklük gibi koşullar sözleşmede ayrıca belirlenir.'],
     ['Kiracıysam ne olur?', 'Riskli yapı kararının ardından tahliye süreci kanuna göre yürür. Kiracılar da şartları taşıyorsa bazı desteklerden yararlanabilir.'],
     ['Harç ve vergi istisnası var mı?', '6306 sayılı Kanun kapsamındaki işlemlerde bazı harç, vergi ve ücretler için istisnalar öngörülmüştür. Kapsamı mevzuata göre değişebildiği için projeniz özelinde birlikte teyit ederiz.'],
-    ['NEXERA hangi bölgelerde çalışıyor?', 'NEXERA, İstanbul Anadolu yakasında, özellikle Kadıköy\'de kentsel dönüşüm ve konut projeleri geliştirir. İlk projemiz Erenköy\'dedir.'],
+    ['NEXERA hangi bölgelerde çalışıyor?', 'NEXERA, İstanbul Anadolu yakasında, özellikle Kadıköy\'de kentsel dönüşüm ve konut projeleri geliştirir. Projelerimiz: Pendik Esenyalı\'da satışta olan NEXERA PORT (yapı ruhsatı henüz alınmadı) ve Kadıköy Erenköy\'de hazırlık aşamasındaki kentsel dönüşüm projesi.'],
     ['Ön değerlendirme ücretli mi?', 'Hayır. Binanız için imar durumu, emsal ve parsel koşullarını inceleyen ön değerlendirme ücretsizdir.']
   ] }
 ];
