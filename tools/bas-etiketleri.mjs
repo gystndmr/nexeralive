@@ -36,10 +36,10 @@ for (const f of files){
   // 4a) Deniz (AI danışman) — eski asistanı (app.*.js) taşıyan sayfalar ve tam ekran 3B sayfalar hariç
   if (['/kentsel-donusum-sureci/', '/riskli-yapi-tespiti/', '/kadikoy-kentsel-donusum/', '/erenkoy-kentsel-donusum/', '/sss/'].includes(path) && !s.includes('src="/danisman.js"')) s = s.replace('</head>', '<script src="/danisman.js" defer></script></head>');
   // 4c) telefon posteri: 3B arka plan ertelenirken görünen hafif zemin görseli (app.*.js 'nx-poster' sınıfını ekler)
-  const POSTER = { '/insaat/': 'insaat', '/projeler/': 'projeler', '/vizyon/': 'vizyon', '/kentsel-donusum/': 'kentsel-donusum', '/kurumsal/': 'kurumsal' };
-  if (POSTER[path] && !s.includes('id="nx-poster"')) s = s.replace('</head>', `<style id="nx-poster">html.nx-poster #world{opacity:0}html.nx-poster body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:#0b1424 url(/gorsel/zemin/${POSTER[path]}-m.webp) center top/cover no-repeat}</style><link rel="preload" as="image" href="/gorsel/zemin/${POSTER[path]}-m.webp" media="(max-width:759px)"></head>`);
+  const POSTER = ['/insaat/', '/projeler/', '/vizyon/', '/kentsel-donusum/', '/kurumsal/'];
+  if (POSTER.includes(path) && !s.includes('id="nx-poster"')) s = s.replace('</head>', () => "<script id=\"nx-poster-js\">(function(){var d=document,n=new Date(),h=(n.getUTCHours()+3)%24+n.getUTCMinutes()/60,u='/gorsel/zemin/logo-'+(h<5.3?'gece':h<7.4?'safak':h<17.2?'gun':h<19.8?'aksam':'gece')+'.webp';d.documentElement.style.setProperty('--nxp','url('+u+')');if(matchMedia('(hover:none)').matches||innerWidth<760){var l=d.createElement('link');l.rel='preload';l.as='image';l.href=u;d.head.appendChild(l)}})()</script><style id=\"nx-poster\">html.nx-poster #world{opacity:0;transition:opacity .9s}html.nx-poster.nx-canli #world{opacity:1}html.nx-poster body::before{content:\"\";position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:0;pointer-events:none;background:#0b1424 var(--nxp,url(/gorsel/zemin/logo-gun.webp)) center/cover no-repeat}</style>" + '</head>');
   // 4d) sesli asistan köprüsü: eski "ASİSTAN" panelini taşıyan sayfalara mikrofon ve sesli okuma
-  if (s.includes('src="/app.d9a1f33ace.js"') && !s.includes('src="/deniz-ses.js"')) s = s.replace('</head>', '<script src="/deniz-ses.js" defer></script></head>');
+  if (s.includes('src="/app.281226logo.js"') && !s.includes('src="/deniz-ses.js"')) s = s.replace('</head>', '<script src="/deniz-ses.js" defer></script></head>');
   // 4b) proje görüntüleme ölçümü
   if (['/projeler/', '/erenkoy-3d/', '/erenkoy-sokak/'].includes(path) && !/<body[^>]*data-proje=/.test(s)) s = s.replace(/<body(\s|>)/, '<body data-proje="erenkoy"$1');
   // 5) giriş ekranı: görünen sloganı ana başlık yap
