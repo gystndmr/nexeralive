@@ -37,7 +37,7 @@ const T = {
     h1: 'NEXERA PORT: <span>شقق للبيع في بنديك، إسطنبول.</span>',
     lead: 'NEXERA PORT مشروع سكني من بلوكين تطوّره شركة نكسيرا للإنشاءات (NEXERA İnşaat) في حي إسنيالي بمنطقة بنديك على الجانب الآسيوي من إسطنبول. الشقق معروضة للبيع: اختر الشقة على مخطط المبنى واطّلع على سعرها وخطة الدفع في صفحة <a href="/port/#ar">nexeralive.com/port</a> باللغة العربية.',
     shortH: 'الإجابة المختصرة',
-    answer: `NEXERA PORT مشروع سكني معروض للبيع لشركة نكسيرا للإنشاءات في إسنيالي، بنديك، إسطنبول. تضم قائمة الأسعار بتاريخ ${N('22.11.2026')} عدد ${N('101')} شقة في بلوكين: شقق بغرفة نوم واحدة (1+1) بمساحة إجمالية ${N('44–52')} م²، وشقق بغرفتي نوم (2+1) بمساحة إجمالية ${N('63–84')} م²، وأسعار القائمة من ${N('3.84')} إلى ${N('7.48')} مليون ليرة تركية شاملة ضريبة القيمة المضافة. الدفع: دفعة أولى ${N('50%')} والباقي على ${N('36')} أو ${N('24')} أو ${N('12')} شهرًا بدون فوائد، أو خصم ${N('20%')} عند الدفع نقدًا. لم تصدر رخصة البناء بعد.`,
+    answer: `NEXERA PORT مشروع سكني معروض للبيع لشركة نكسيرا للإنشاءات في إسنيالي، بنديك، إسطنبول. تضم قائمة الأسعار بتاريخ ${N('22.11.2026')} عدد ${N('101')} شقة في بلوكين، منها شقتان محجوزتان: شقق بغرفة نوم واحدة (1+1) بمساحة إجمالية ${N('44–52')} م²، وشقق بغرفتي نوم (2+1) بمساحة إجمالية ${N('63–84')} م²، وأسعار القائمة من ${N('3.84')} إلى ${N('7.48')} مليون ليرة تركية شاملة ضريبة القيمة المضافة. الدفع: دفعة أولى ${N('50%')} والباقي على ${N('36')} أو ${N('24')} أو ${N('12')} شهرًا بدون فوائد، أو خصم ${N('20%')} عند الدفع نقدًا. لم تصدر رخصة البناء بعد.`,
     h2a: 'لمحة عن المشروع',
     list: [
       '<b>الموقع:</b> حي إسنيالي، بنديك، إسطنبول (الجانب الآسيوي).',
@@ -69,7 +69,7 @@ const T = {
     h1: 'NEXERA PORT: <span>квартиры на продажу в Пендике, Стамбул.</span>',
     lead: 'NEXERA PORT — жилой комплекс из двух блоков, который строит компания NEXERA İnşaat в районе Эсеньялы (Пендик) на азиатской стороне Стамбула. Квартиры в продаже: выберите квартиру на схеме здания и посмотрите цену и план оплаты на странице <a href="/port/#ru">nexeralive.com/port</a> на русском языке.',
     shortH: 'КОРОТКО',
-    answer: 'NEXERA PORT — жилой проект NEXERA İnşaat в продаже в Эсеньялы, Пендик, Стамбул. В прайс-листе от 22.11.2026 — 101 квартира в двух блоках: однокомнатные (1+1) общей площадью 44–52 м² и двухкомнатные (2+1) общей площадью 63–84 м²; цены по прайс-листу 3,84–7,48 млн турецких лир с НДС. Оплата: первый взнос 50% и остаток на 36, 24 или 12 месяцев без процентов, либо скидка 20% при полной оплате. Разрешение на строительство ещё не получено.',
+    answer: 'NEXERA PORT — жилой проект NEXERA İnşaat в продаже в Эсеньялы, Пендик, Стамбул. В прайс-листе от 22.11.2026 — 101 квартира в двух блоках, 2 из них забронированы: однокомнатные (1+1) общей площадью 44–52 м² и двухкомнатные (2+1) общей площадью 63–84 м²; цены по прайс-листу 3,84–7,48 млн турецких лир с НДС. Оплата: первый взнос 50% и остаток на 36, 24 или 12 месяцев без процентов, либо скидка 20% при полной оплате. Разрешение на строительство ещё не получено.',
     h2a: 'О проекте',
     list: [
       '<b>Расположение:</b> район Эсеньялы, Пендик, Стамбул (азиатская сторона).',
@@ -101,7 +101,7 @@ const T = {
     h1: 'NEXERA PORT: <span>آپارتمان‌های فروشی در پندیک، استانبول.</span>',
     lead: 'NEXERA PORT یک پروژهٔ مسکونی دوبلوکی است که شرکت NEXERA İnşaat در محلهٔ اسن‌یالی منطقهٔ پندیک، در بخش آسیایی استانبول، توسعه می‌دهد. واحدها در حال فروش‌اند: واحد خود را روی نقشهٔ ساختمان انتخاب کنید و قیمت و برنامهٔ پرداخت آن را در <a href="/port/#fa">nexeralive.com/port</a> به فارسی ببینید.',
     shortH: 'پاسخ کوتاه',
-    answer: `NEXERA PORT پروژهٔ مسکونی در حال فروش شرکت NEXERA İnşaat در اسن‌یالی، پندیک، استانبول است. فهرست قیمت ${N('22.11.2026')} شامل ${N('101')} واحد در دو بلوک است: واحدهای یک‌خوابه (${N('1+1')}) با متراژ ناخالص ${N('44–52')} متر مربع و واحدهای دوخوابه (${N('2+1')}) با متراژ ناخالص ${N('63–84')} متر مربع؛ قیمت فهرست از ${N('3.84')} تا ${N('7.48')} میلیون لیر ترکیه با احتساب مالیات بر ارزش افزوده. پرداخت: ${N('50%')} پیش‌پرداخت و باقی‌مانده در ${N('36')}، ${N('24')} یا ${N('12')} ماه بدون بهره، یا ${N('20%')} تخفیف برای پرداخت نقدی. پروانهٔ ساخت هنوز صادر نشده است.`,
+    answer: `NEXERA PORT پروژهٔ مسکونی در حال فروش شرکت NEXERA İnşaat در اسن‌یالی، پندیک، استانبول است. فهرست قیمت ${N('22.11.2026')} شامل ${N('101')} واحد در دو بلوک است که ${N('2')} واحد آن رزرو شده است: واحدهای یک‌خوابه (${N('1+1')}) با متراژ ناخالص ${N('44–52')} متر مربع و واحدهای دوخوابه (${N('2+1')}) با متراژ ناخالص ${N('63–84')} متر مربع؛ قیمت فهرست از ${N('3.84')} تا ${N('7.48')} میلیون لیر ترکیه با احتساب مالیات بر ارزش افزوده. پرداخت: ${N('50%')} پیش‌پرداخت و باقی‌مانده در ${N('36')}، ${N('24')} یا ${N('12')} ماه بدون بهره، یا ${N('20%')} تخفیف برای پرداخت نقدی. پروانهٔ ساخت هنوز صادر نشده است.`,
     h2a: 'پروژه در یک نگاه',
     list: [
       '<b>موقعیت:</b> محلهٔ اسن‌یالی، پندیک، استانبول (بخش آسیایی).',
@@ -133,7 +133,7 @@ const T = {
     h1: 'NEXERA PORT: <span>Wohnungen zum Verkauf in Pendik, Istanbul.</span>',
     lead: 'NEXERA PORT ist ein Wohnprojekt mit zwei Blöcken, das NEXERA İnşaat im Viertel Esenyalı im Bezirk Pendik auf der asiatischen Seite Istanbuls entwickelt. Die Wohnungen sind im Verkauf: Wählen Sie Ihre Wohnung im Gebäudeplan und sehen Sie Preis und Zahlungsplan auf Deutsch unter <a href="/port/#de">nexeralive.com/port</a>.',
     shortH: 'Kurz gesagt',
-    answer: 'NEXERA PORT ist das Wohnprojekt von NEXERA İnşaat in Esenyalı, Pendik, Istanbul, das sich im Verkauf befindet. Die Preisliste vom 22.11.2026 umfasst 101 Wohnungen in zwei Blöcken: Wohnungen mit einem Schlafzimmer (1+1) mit 44–52 m² brutto und mit zwei Schlafzimmern (2+1) mit 63–84 m² brutto, zu Listenpreisen von 3,84 bis 7,48 Mio. türkischen Lira inklusive MwSt. Zahlung: 50 % Anzahlung und der Rest in 36, 24 oder 12 Monaten zinsfrei, oder 20 % Rabatt bei vollständiger Zahlung auf einmal. Die Baugenehmigung wurde noch nicht erteilt.',
+    answer: 'NEXERA PORT ist das Wohnprojekt von NEXERA İnşaat in Esenyalı, Pendik, Istanbul, das sich im Verkauf befindet. Die Preisliste vom 22.11.2026 umfasst 101 Wohnungen in zwei Blöcken, 2 davon reserviert: Wohnungen mit einem Schlafzimmer (1+1) mit 44–52 m² brutto und mit zwei Schlafzimmern (2+1) mit 63–84 m² brutto, zu Listenpreisen von 3,84 bis 7,48 Mio. türkischen Lira inklusive MwSt. Zahlung: 50 % Anzahlung und der Rest in 36, 24 oder 12 Monaten zinsfrei, oder 20 % Rabatt bei vollständiger Zahlung auf einmal. Die Baugenehmigung wurde noch nicht erteilt.',
     h2a: 'Auf einen Blick',
     list: [
       '<b>Lage:</b> Viertel Esenyalı, Pendik, Istanbul (asiatische Seite).',
@@ -165,7 +165,7 @@ const T = {
     h1: 'NEXERA PORT : <span>appartements à vendre à Pendik, Istanbul.</span>',
     lead: 'NEXERA PORT est un projet résidentiel de deux blocs développé par NEXERA İnşaat dans le quartier d’Esenyalı, à Pendik, sur la rive asiatique d’Istanbul. Les appartements sont en vente : choisissez votre logement sur le plan de l’immeuble et consultez son prix et son plan de paiement en français sur <a href="/port/#fr">nexeralive.com/port</a>.',
     shortH: 'En bref',
-    answer: 'NEXERA PORT est le projet résidentiel de NEXERA İnşaat en vente à Esenyalı, Pendik, Istanbul. La liste de prix du 22.11.2026 compte 101 appartements répartis sur deux blocs : des appartements d’une chambre (1+1) de 44 à 52 m² bruts et de deux chambres (2+1) de 63 à 84 m² bruts, à des prix catalogue de 3,84 à 7,48 millions de livres turques TTC. Paiement : apport de 50 % et solde sur 36, 24 ou 12 mois sans intérêts, ou remise de 20 % pour un paiement comptant intégral. Le permis de construire n’a pas encore été délivré.',
+    answer: 'NEXERA PORT est le projet résidentiel de NEXERA İnşaat en vente à Esenyalı, Pendik, Istanbul. La liste de prix du 22.11.2026 compte 101 appartements répartis sur deux blocs, dont 2 réservés : des appartements d’une chambre (1+1) de 44 à 52 m² bruts et de deux chambres (2+1) de 63 à 84 m² bruts, à des prix catalogue de 3,84 à 7,48 millions de livres turques TTC. Paiement : apport de 50 % et solde sur 36, 24 ou 12 mois sans intérêts, ou remise de 20 % pour un paiement comptant intégral. Le permis de construire n’a pas encore été délivré.',
     h2a: 'En un coup d’œil',
     list: [
       '<b>Emplacement :</b> quartier d’Esenyalı, Pendik, Istanbul (rive asiatique).',
@@ -197,7 +197,7 @@ const T = {
     h1: 'NEXERA PORT：<span>伊斯坦布尔彭迪克在售公寓。</span>',
     lead: 'NEXERA PORT 是 NEXERA İnşaat 在伊斯坦布尔亚洲区彭迪克（Pendik）Esenyalı 街区开发的两栋楼住宅项目。公寓正在销售：您可以在 <a href="/port/#zh">nexeralive.com/port</a> 的楼栋示意图上选择公寓，并用中文查看价格和付款方案。',
     shortH: '简要回答',
-    answer: 'NEXERA PORT 是 NEXERA İnşaat 位于伊斯坦布尔彭迪克 Esenyalı 的在售住宅项目。2026年11月22日价格表共列出两栋楼的 101 套公寓：一室一厅（1+1）建筑面积 44–52 平方米，两室一厅（2+1）建筑面积 63–84 平方米，标价 384 万至 748 万土耳其里拉（含增值税）。付款方式：首付 50%，余款 36、24 或 12 个月免息分期；或一次性全款付清，享受 20% 优惠。建筑许可证尚未取得。',
+    answer: 'NEXERA PORT 是 NEXERA İnşaat 位于伊斯坦布尔彭迪克 Esenyalı 的在售住宅项目。2026年11月22日价格表共列出两栋楼的 101 套公寓，其中 2 套已预订：一室一厅（1+1）建筑面积 44–52 平方米，两室一厅（2+1）建筑面积 63–84 平方米，标价 384 万至 748 万土耳其里拉（含增值税）。付款方式：首付 50%，余款 36、24 或 12 个月免息分期；或一次性全款付清，享受 20% 优惠。建筑许可证尚未取得。',
     h2a: '项目概览',
     list: [
       '<b>位置：</b>伊斯坦布尔彭迪克 Esenyalı 街区（亚洲区）。',
