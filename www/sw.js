@@ -25,7 +25,7 @@ self.addEventListener('fetch', e => {
   const ayni = u.origin === self.location.origin;
   const font = /^https:\/\/fonts\.(gstatic|googleapis)\.com$/.test(u.origin);
   if (!ayni && !font) return;
-  if (ayni && (u.pathname.startsWith('/api/') || u.pathname === '/sw.js' || BUYUK.test(u.pathname))) return;
+  if (ayni && (u.pathname.startsWith('/api/') || u.pathname === '/sw.js' || u.pathname === '/port/durum.json' || BUYUK.test(u.pathname))) return;
   if (r.mode === 'navigate' || (r.headers.get('accept') || '').includes('text/html')) {
     e.respondWith((async () => {
       try {

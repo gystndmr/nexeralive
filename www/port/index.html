@@ -55,7 +55,7 @@ input:focus,select:focus,button:focus-visible{outline:3px solid var(--gold);outl
 .u.off{background:var(--off);border:1.5px dashed var(--line);cursor:default;color:var(--mut)}
 .u.dim{opacity:.22}
 .u.sold{background:var(--off);border-color:var(--red);color:var(--mut)}.u.sold em{color:var(--red)}
-.u.opt{box-shadow:inset 0 0 0 2px var(--amber)}
+.u.opt{box-shadow:inset 0 0 0 2px var(--amber);background:var(--off);border-color:transparent;color:var(--mut);cursor:default}
 .u .bd{position:absolute;top:-7px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:800;color:#fff;background:var(--red);border-radius:5px;padding:0 5px;white-space:nowrap}.u .bd.o{background:var(--amber);color:#14213d}
 .u.sel{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 6px 16px rgba(201,162,74,.4)}
 .st{width:24px;height:64px;border-radius:6px;background:repeating-linear-gradient(0deg,transparent 0 6px,var(--line) 6px 7px)}
@@ -182,8 +182,9 @@ footer{font-size:13px;color:var(--mut);text-align:center}
   }, tile2 = function(c) {
     if (c.length < 3) return '<div class="u off" title="'.concat(t().off, '"><b>').concat(c[0], "</b><small>").concat(t().off, "</small></div>");
     const s = status(blk, c[0]), ok = matches2(c);
-    const cls = (c[3] === "1+1" ? "t1" : "t2") + (s === "Satıldı" ? " sold" : s === "Opsiyonlu" ? " opt" : "") + (active() && !ok ? " dim" : "") + (sel && sel.b === blk && sel.n === c[0] ? " sel" : "");
-    const bd = s === "Satıldı" ? '<span class="bd">'.concat(t().sold, "</span>") : s === "Opsiyonlu" ? '<span class="bd o">'.concat(t().opt, "</span>") : "";
+    const cls = (c[3] === "1+1" ? "t1" : "t2") + (s === "Satıldı" ? " sold" : s === "Rezerve" ? " opt" : "") + (active() && !ok ? " dim" : "") + (sel && sel.b === blk && sel.n === c[0] ? " sel" : "");
+    const bd = s === "Satıldı" ? '<span class="bd">'.concat(t().sold, "</span>") : s === "Rezerve" ? '<span class="bd o">'.concat(t().opt, "</span>") : "";
+    if (s === "Rezerve") return '<div class="u '.concat(cls, '" role="img" aria-label="').concat(t().flat, " ").concat(c[0], ", ").concat(c[3], ", ").concat(c[4], " m², ").concat(t().opt, '">').concat(bd, "<b>").concat(c[0], "</b><small>").concat(c[3], " · ").concat(c[4], " m²</small></div>");
     return '<button class="u '.concat(cls, '" data-n="').concat(c[0], '" aria-label="').concat(t().flat, " ").concat(c[0], ", ").concat(c[3], ", ").concat(c[4], ' m²">').concat(bd, "<b>").concat(c[0], "</b><small>").concat(c[3], " · ").concat(c[4], " m²</small><em>").concat(M(c[5]), " M₺</em></button>");
   }, drawBld2 = function() {
     const g = G[blk];
@@ -195,7 +196,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
         return "<td>".concat(tile2(c), "</td>");
       }).join("") + "</tr>";
       const us = row.filter((c) => c && c[0] != null && c.length > 2).sort((a, b) => a[0] - b[0]);
-      if (us.length) m += '<div class="mf"><div class="mfh"><b>'.concat(t().floor(flNum(fl)), "</b><span>").concat(us.length, " ").concat(t().avail, '</span></div><div class="mg">').concat(us.map(tile2).join(""), "</div></div>");
+      if (us.length) m += '<div class="mf"><div class="mfh"><b>'.concat(t().floor(flNum(fl)), "</b><span>").concat(us.filter((c) => status(blk, c[0]) === "Satılık").length, " ").concat(t().avail, '</span></div><div class="mg">').concat(us.map(tile2).join(""), "</div></div>");
     }
     h += '<tr><th></th><td colspan="'.concat(g[0][1].length, '"><div class="base">').concat(t().base, "</div></td></tr>");
     $("bldm").innerHTML = m + '<div class="base">'.concat(t().base, "</div>");
@@ -212,8 +213,8 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     $("fSel").textContent = sel ? t().fFor(selText2() + " · " + t().pTxt(plan, cur)) : t().fNone;
     if (!sel) return;
     const c = find2(sel.b, sel.n), Lp = c[5], f = cur === "TL" ? fT : (v) => fC(v, cur), x = calc2(Lp), s = status(sel.b, sel.n), T = t();
-    const badge = s === "Satıldı" ? '<span class="sb">'.concat(T.sold, "</span>") : s === "Opsiyonlu" ? '<span class="ob">'.concat(T.opt, "</span>") : "";
-    $("ut").innerHTML = '<div class="k">'.concat(bn(sel.b), " · ").concat(T.floor(flNum(c[2].replace(" Kat", ""))), "</div><h2>").concat(T.flat, " ").concat(c[0], '</h2><div class="tags">').concat(badge, "<span>").concat(T.T[c[3]], "</span><span>").concat(c[4], " ").concat(T.gross, "</span><span>").concat(T.CN[c[1]] || "", '</span></div><div class="k">').concat(T.list, '</div><div class="price">').concat(fT(Lp), '</div><div class="row2"><div><div class="k">').concat(T.cashP, '</div><div class="v">').concat(fT(Lp * 0.8), '</div></div><div><div class="k">').concat(cur === "TL" ? T.usd : T.eqv + " \u00b7 " + cur, '</div><div class="v">').concat(cur === "TL" ? fU(r100(Lp / USD)) : fC(r100(Lp / per(cur)), cur), '</div></div></div><p class="note">').concat(s === "Satıldı" ? T.soldMsg : s === "Opsiyonlu" ? T.optMsg : T.parking, "</p>");
+    const badge = s === "Satıldı" ? '<span class="sb">'.concat(T.sold, "</span>") : s === "Rezerve" ? '<span class="ob">'.concat(T.opt, "</span>") : "";
+    $("ut").innerHTML = '<div class="k">'.concat(bn(sel.b), " · ").concat(T.floor(flNum(c[2].replace(" Kat", ""))), "</div><h2>").concat(T.flat, " ").concat(c[0], '</h2><div class="tags">').concat(badge, "<span>").concat(T.T[c[3]], "</span><span>").concat(c[4], " ").concat(T.gross, "</span><span>").concat(T.CN[c[1]] || "", '</span></div><div class="k">').concat(T.list, '</div><div class="price">').concat(fT(Lp), '</div><div class="row2"><div><div class="k">').concat(T.cashP, '</div><div class="v">').concat(fT(Lp * 0.8), '</div></div><div><div class="k">').concat(cur === "TL" ? T.usd : T.eqv + " \u00b7 " + cur, '</div><div class="v">').concat(cur === "TL" ? fU(r100(Lp / USD)) : fC(r100(Lp / per(cur)), cur), '</div></div></div><p class="note">').concat(s === "Satıldı" ? T.soldMsg : s === "Rezerve" ? T.optMsg : T.parking, "</p>");
     let h = "<thead><tr><th>".concat(T.date, "</th><th>").concat(T.desc, '</th><th class="n">').concat(T.amt, "</th></tr></thead><tbody>");
     if (!plan) {
       $("k1").textContent = T.list;
@@ -288,7 +289,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
   };
   var find = find2, calc = calc2, matches = matches2, tile = tile2, drawBld = drawBld2, selText = selText2, render = render2, applyLang = applyLang2, chips = chips2, seg = seg2;
   const G = { "A": [["7. Kat", [[114, "HY"], [113, "YB", "7. Kat", "2+1", 79, 7481300], [115, "H", "7. Kat", "2+1", 64, 6060800], [112, "B"], 0, [127, "B", "7. Kat", "1+1", 47, 4450900], [126, "B"], [116, "H", "7. Kat", "1+1", 46, 4356200], [117, "H"], [118, "H", "7. Kat", "1+1", 49, 4640300], [125, "B", "7. Kat", "2+1", 63, 5966100], [119, "HY", "7. Kat", "2+1", 73, 6913100], [120, "Y", "7. Kat", "1+1", 47, 4450900], 0, [124, "B", "7. Kat", "2+1", 63, 5966100], [121, "Y"], [122, "YB", "7. Kat", "2+1", 79, 7481300], [123, "B"]]], ["6. Kat", [[98, "HY"], [97, "YB", "6. Kat", "2+1", 79, 7378600], [99, "H", "6. Kat", "2+1", 64, 5977600], [96, "B"], 0, [111, "B", "6. Kat", "1+1", 47, 4389800], [110, "B"], [100, "H", "6. Kat", "1+1", 46, 4296400], [101, "H"], [102, "H", "6. Kat", "1+1", 49, 4576600], [109, "B", "6. Kat", "2+1", 63, 5884200], [103, "HY", "6. Kat", "2+1", 73, 6818200], [104, "Y", "6. Kat", "1+1", 47, 4389800], 0, [108, "B", "6. Kat", "2+1", 63, 5884200], [105, "Y"], [106, "YB", "6. Kat", "2+1", 79, 7378600], [107, "B"]]], ["5. Kat", [[82, "HY"], [81, "YB", "5. Kat", "2+1", 79, 7268e3], [83, "H", "5. Kat", "2+1", 64, 5888e3], [80, "B"], 0, [95, "B", "5. Kat", "1+1", 47, 4324e3], [94, "B"], [84, "H", "5. Kat", "1+1", 46, 4232e3], [85, "H"], [86, "H", "5. Kat", "1+1", 49, 4508e3], [93, "B", "5. Kat", "2+1", 63, 5796e3], [87, "HY"], [88, "Y", "5. Kat", "1+1", 47, 4324e3], 0, [92, "B", "5. Kat", "2+1", 63, 5796e3], [89, "Y", "5. Kat", "2+1", 64, 5888e3], [90, "YB", "5. Kat", "2+1", 79, 7268e3], [91, "B"]]], ["4. Kat", [[66, "HY"], [65, "YB", "4. Kat", "2+1", 79, 7165300], [67, "H", "4. Kat", "2+1", 64, 5804800], [64, "B"], 0, [79, "B", "4. Kat", "1+1", 47, 4262900], [78, "B"], [68, "H", "4. Kat", "1+1", 46, 4172200], [69, "H"], [70, "H", "4. Kat", "1+1", 49, 4444300], [77, "B", "4. Kat", "2+1", 63, 5714100], [71, "HY"], [72, "Y", "4. Kat", "1+1", 47, 4262900], 0, [76, "B", "4. Kat", "2+1", 63, 5714100], [73, "Y"], [74, "YB", "4. Kat", "2+1", 79, 7165300], [75, "B"]]], ["3. Kat", [[50, "HY"], [49, "YB", "3. Kat", "2+1", 79, 7054700], [51, "H", "3. Kat", "2+1", 64, 5715200], [48, "B"], 0, [63, "B", "3. Kat", "1+1", 47, 4197100], [62, "B"], [52, "H", "3. Kat", "1+1", 46, 4107800], [53, "H"], [54, "H", "3. Kat", "1+1", 49, 4375700], [61, "B", "3. Kat", "2+1", 63, 5625900], [55, "HY"], [56, "Y", "3. Kat", "1+1", 47, 4197100], 0, [60, "B", "3. Kat", "2+1", 63, 5625900], [57, "Y", "3. Kat", "2+1", 64, 5715200], [58, "YB", "3. Kat", "2+1", 79, 7054700], [59, "B"]]], ["2. Kat", [[34, "HY"], [33, "YB", "2. Kat", "2+1", 79, 6952e3], [35, "H", "2. Kat", "2+1", 64, 5632e3], [32, "B"], 0, [47, "B", "2. Kat", "1+1", 47, 4136e3], [46, "B"], [36, "H", "2. Kat", "1+1", 46, 4048e3], [37, "H", "2. Kat", "1+1", 49, 4312e3], [38, "H", "2. Kat", "1+1", 49, 4312e3], [45, "B", "2. Kat", "2+1", 63, 5544e3], [39, "HY", "2. Kat", "2+1", 73, 6424e3], [40, "Y", "2. Kat", "1+1", 47, 4136e3], 0, [44, "B", "2. Kat", "2+1", 63, 5544e3], [41, "Y"], [42, "YB", "2. Kat", "2+1", 79, 6952e3], [43, "B"]]], ["1. Kat", [[18, "HY"], [17, "YB", "1. Kat", "2+1", 79, 6841400], [19, "H", "1. Kat", "2+1", 64, 5542400], [16, "B"], 0, [31, "B", "1. Kat", "1+1", 47, 4070200], [30, "B", "1. Kat", "2+1", 63, 5455800], [20, "H", "1. Kat", "1+1", 46, 3983600], [21, "H"], [22, "H", "1. Kat", "1+1", 49, 4243400], [29, "B", "1. Kat", "2+1", 63, 5455800], [23, "HY"], [24, "Y", "1. Kat", "1+1", 47, 4070200], 0, [28, "B", "1. Kat", "2+1", 63, 5455800], [25, "Y", "1. Kat", "2+1", 64, 5542400], [26, "YB", "1. Kat", "2+1", 79, 6841400], [27, "B"]]], ["Zemin", [[3, "HY"], [2, "YB", "Zemin", "2+1", 84, 7165200], [4, "H", "Zemin", "2+1", 68, 5800400], [1, "B"], 0, [null, "B"], [15, "B"], [5, "H", "Zemin", "1+1", 49, 4179700], [6, "H"], [7, "H", "Zemin", "1+1", 52, 4435600], [14, "B", "Zemin", "2+1", 68, 5800400], [8, "HY", "Zemin", "2+1", 78, 6653400], [9, "Y", "Zemin", "1+1", 50, 4265e3], 0, [13, "B", "Zemin", "1+1", 52, 4435600], [10, "Y"], [11, "YB", "Zemin", "2+1", 84, 7165200], [12, "B"]]]], "B": [["4. Kat", [[35, "YS", "4. Kat", "2+1", 73, 6767100], [34, "YB", "4. Kat", "2+1", 73, 6767100], [36, "S", "4. Kat", "1+1", 44, 4078800], [33, "B"], 0, [37, "S"], [38, "HS"], [39, "HB", "4. Kat", "2+1", 73, 6767100], [40, "B", "4. Kat", "2+1", 73, 6767100]]], ["3. Kat", [[27, "YS"], [26, "YB", "3. Kat", "2+1", 73, 6664900], [28, "S"], [25, "B"], 0, [29, "S"], [30, "HS"], [31, "HB", "3. Kat", "2+1", 73, 6664900], [32, "B", "3. Kat", "2+1", 73, 6664900]]], ["2. Kat", [[19, "YS"], [18, "YB", "2. Kat", "2+1", 73, 657e4], [20, "S"], [17, "B"], 0, [21, "S"], [22, "HS", "2. Kat", "2+1", 76, 684e4], [23, "HB", "2. Kat", "2+1", 73, 657e4], [24, "B", "2. Kat", "2+1", 73, 657e4]]], ["1. Kat", [[11, "YS", "1. Kat", "2+1", 73, 6475100], [10, "YB", "1. Kat", "2+1", 73, 6475100], [12, "S"], [9, "B"], 0, [13, "S"], [14, "HS", "1. Kat", "2+1", 76, 6741200], [15, "HB", "1. Kat", "2+1", 73, 6475100], [16, "B", "1. Kat", "2+1", 73, 6475100]]], ["Zemin", [[3, "YS", "Zemin", "2+1", 73, 6372900], [2, "YB", "Zemin", "1+1", 44, 3841200], [4, "S"], [1, "B"], 0, [5, "S"], [6, "HS"], [7, "HB", "Zemin", "2+1", 73, 6372900], [8, "B", "Zemin", "2+1", 73, 6372900]]]] };
-  const FALLBACK = {};
+  const FALLBACK = { A: { "76": "Rezerve", "77": "Rezerve" } };
   let USD = 50.45, RD = "18.11.2026", EURt = 0, GBPt = 0;
   const per = (cc) => cc === "USD" ? USD : cc === "SAR" ? USD / 3.75 : cc === "AED" ? USD / 3.6725 : cc === "EUR" ? EURt || USD : cc === "GBP" ? GBPt || USD : 1;
   const SYM = { USD: "$", EUR: "\u20ac", GBP: "\u00a3", SAR: "SAR ", AED: "AED " };
@@ -305,7 +306,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       hsub: "Pendik / Esenyalı · Fiyat listesi 22.11.2026 · Fiyatlar KDV dahil",
       blkA: "A Blok · 8 kat",
       blkB: "B Blok · 5 kat",
-      opt: "Opsiyonlu",
+      opt: "Rezerve",
       sold: "Satıldı",
       off: "Satışta değil",
       fTip: "Daire tipi",
@@ -374,7 +375,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
       nTl: "Faiz ya da vade farkı eklenmez; taksitlerin toplamı kalan tutara eşittir. TL taksitleri eşit değildir, 6 ayda bir kademeli artar. ",
       nGen: "Tarihler örnektir; ödeme takvimi sözleşme tarihine göre başlar. Kapora daire fiyatının %5’idir ve peşinattan düşülür. Tapu harcı, noter ve abonelik giderleri alıcıya aittir.",
       soldMsg: "Bu daire satıldı. Benzer daireler için öncelikli listeye katılabilirsiniz.",
-      optMsg: "Bu daire opsiyonlu. Opsiyon düşerse ilk size haber verelim.",
+      optMsg: "Bu daire rezerve.",
       wa: (d, p) => "Merhaba, NEXERA PORT ".concat(d, " için ").concat(p, " ödeme planı hakkında bilgi almak istiyorum."),
       pTxt: (n, c) => n ? "".concat(n, " ay vadeli ").concat(c) : "peşin ".concat(c),
       foot1: "NEXERA İnşaat · Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B Kartal / İstanbul · +90 551 272 06 06 · nexeralive.com",
@@ -1034,7 +1035,7 @@ footer{font-size:13px;color:var(--mut);text-align:center}
   const t = () => L[lang];
   const bn = (b) => ({ tr: "".concat(b, " Blok"), en: "Block ".concat(b), ar: "المبنى ".concat(b), ru: "Корпус ".concat(b), fa: "بلوک ".concat(b), de: "Block ".concat(b), fr: "Bloc ".concat(b), zh: "".concat(b, " 座") })[lang];
   const flNum = (s) => s === "Zemin" ? 0 : parseInt(s, 10);
-  const status = (b, n) => ST[b] && ST[b][n] || "Satılık";
+  const status = (b, n) => { const s = ST[b] && ST[b][n] || "Satılık"; return s === "Opsiyonlu" ? "Rezerve" : s; };
   const active = () => F.tip || F.ce || F.max || F.mon;
   $("lang").addEventListener("click", (e) => {
     const b = e.target.closest("button");
@@ -1135,10 +1136,11 @@ footer{font-size:13px;color:var(--mut);text-align:center}
     }
   }).catch(() => {
   });
-  fetch("durum.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : null).then((j) => {
+  fetch("durum.json?v=311226", { cache: "no-store" }).then((r) => r.ok ? r.json() : null).then((j) => {
     if (j && j.durum) {
       ST = j.durum;
       stDate = j.guncelleme || "";
+      if (sel && status(sel.b, sel.n) === "Rezerve") sel = null;
       drawBld2();
       render2();
     }

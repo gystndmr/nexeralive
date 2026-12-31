@@ -1,8 +1,11 @@
 {
-  "guncelleme": "25.11.2026",
-  "aciklama": "Satılık olmayan daireleri buraya yazın: \"Opsiyonlu\" veya \"Satıldı\". Örnek: \"A\": {\"54\": \"Opsiyonlu\"}",
+  "guncelleme": "31.12.2026",
+  "aciklama": "Satılık olmayan daireleri buraya yazın: \"Rezerve\" veya \"Satıldı\". Örnek: \"A\": {\"54\": \"Rezerve\"}",
   "durum": {
-    "A": {},
+    "A": {
+      "76": "Rezerve",
+      "77": "Rezerve"
+    },
     "B": {}
   }
 }
