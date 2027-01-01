@@ -1,15 +1,15 @@
 // "İstanbul'da daire nereden alınır?" rehberi (TR + EN). Kendi projemizden söz edilen yerde bunun kendi projemiz olduğu açıkça yazılır.
 // NEXERA PORT rakamları icerik-port.mjs ile aynı kaynaktan (22.11.2026 fiyat listesi). Yapı ruhsatı alınınca metni güncelleyin.
-const GUN = '2026-12-18';
+const GUN = '2027-01-01', YAYIN = '2026-12-18';
 const S = {
   eids: 'https://ticaret.gov.tr/kurumsal-haberler/elektronik-ilan-dogrulama-sistemi-eids-yetki-dogrulama-uygulamasi-hayata-gecirildi',
   onod: 'https://ticaret.gov.tr/duyurular/on-odemeli-konut-satislari-hakkinda-yonetmelik-onemli-duzenlemeler-getiriyor',
-  guv: 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor',
+  guv: 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor',
   yambis: 'https://webdosya.csb.gov.tr/db/eskisehir/menu/muteahhitlik-yetki-belge-numarasi-sorgulama_20240711022734.pdf',
   tkgm: 'https://www.tkgm.gov.tr/'
 };
 export const NEREDE_TR = {
-  slug: 'istanbulda-daire-nereden-alinir', path: '/rehber/istanbulda-daire-nereden-alinir/', alt: '/en/guides/where-to-buy-an-apartment-in-istanbul/', type: 'article', updated: GUN, amac: 'oturum',
+  slug: 'istanbulda-daire-nereden-alinir', path: '/rehber/istanbulda-daire-nereden-alinir/', alt: '/en/guides/where-to-buy-an-apartment-in-istanbul/', type: 'article', published: YAYIN, updated: GUN, amac: 'oturum',
   crumbs: [['Rehberler', 'https://nexeralive.com/rehber/']], related: ['projeden-mi-hazir-mi', 'tapu-kontrol-listesi', 'konut-alim-maliyetleri', 'akilli-daire-rehberi'],
   kicker: 'REHBER · NEREDEN ALINIR', title: 'İstanbul’da Daire Nereden Alınır? Beş Yol ve Kontrol Listesi', h1: 'İstanbul’da daire <span>nereden alınır?</span>',
   desc: 'İstanbul’da daire almanın beş yolu: müteahhitten, emlak işletmesinden, ilan sitelerinden, doğrudan malikten ve kentsel dönüşüm projelerinden. Her birinin artısı, riski ve satıcıyı doğrulama adımları.',
@@ -45,7 +45,7 @@ export const NEREDE_TR = {
 <h2>Hangi semt? Önce bütçe, sonra ulaşım</h2>
 <p>Anadolu yakasında Kadıköy, Üsküdar ve Ataşehir merkeze yakın; Maltepe, Kartal, Pendik ve Tuzla sahil ve raylı hat boyunca uzanır. İşe gidiş süresini, en yakın raylı hat durağını ve binanın yaşını birlikte karşılaştırın. Semt ortalamalarına değil, aynı sokaktaki benzer dairelerin güncel fiyatlarına bakın.</p>
 <h2>Ödemeyi nasıl güvenceye alırsınız?</h2>
-<p>1 Aralık 2026’da başlayan <b>Taşınmaz Ticareti Güvenli Ödeme Sistemi</b>, satış bedelini tapu devri tamamlanana kadar havuz hesabında tutar; ilk aşamada isteğe bağlıdır. Toplam bütçeyi hesaplarken tapu harcı, KDV ve diğer giderler için <a href="/rehber/konut-alim-maliyetleri/">maliyet rehberimizi</a> kullanın.</p>
+<p><a href="/rehber/guvenli-odeme-sistemi/"><b>Taşınmaz Ticareti Güvenli Ödeme Sistemi</b></a>, satış bedelini tapu devri tamamlanana kadar havuz hesabında tutar ve 1 Ocak 2027’den beri zorunludur; banka kredisiyle ödenen kısım dışarıda kalır. Toplam bütçeyi hesaplarken tapu harcı, KDV ve diğer giderler için <a href="/rehber/konut-alim-maliyetleri/">maliyet rehberimizi</a> kullanın.</p>
 <h2>NEXERA’dan daire almak</h2>
 <p>Bu rehberi bir müteahhit olarak biz hazırladık; aşağıdaki bizim projemizdir. NEXERA İnşaat 2015’ten beri İstanbul’da çalışır. Satıştaki projemiz <a href="/nexera-port/"><b>NEXERA PORT</b></a>, Pendik Esenyalı’dadır:</p>
 <ul>
@@ -64,7 +64,7 @@ export const NEREDE_TR = {
   ]
 };
 export const NEREDE_EN = {
-  slug: 'where-to-buy-an-apartment-in-istanbul', path: '/en/guides/where-to-buy-an-apartment-in-istanbul/', alt: '/rehber/istanbulda-daire-nereden-alinir/', type: 'article', updated: GUN, amac: 'oturum',
+  slug: 'where-to-buy-an-apartment-in-istanbul', path: '/en/guides/where-to-buy-an-apartment-in-istanbul/', alt: '/rehber/istanbulda-daire-nereden-alinir/', type: 'article', published: YAYIN, updated: GUN, amac: 'oturum',
   crumbs: [['Guides', 'https://nexeralive.com/en/guides/']], related: ['buying-property-in-turkey-as-a-foreigner', 'off-plan-vs-completed-property', 'title-deed-checklist', 'total-cost-of-buying-property-in-turkey'],
   kicker: 'GUIDE · WHERE TO BUY', title: 'Where to Buy an Apartment in Istanbul: Five Routes Compared', h1: 'Where to buy an apartment <span>in Istanbul.</span>',
   desc: 'Five ways to buy an apartment in Istanbul: from a developer, an estate agency, listing portals, the owner or an urban-renewal project. Strengths, risks and how to verify each seller.',
@@ -100,7 +100,7 @@ export const NEREDE_EN = {
 <h2>Which district? Budget first, then transport</h2>
 <p>On the Asian side, Kadıköy, Üsküdar and Ataşehir are closer to the centre, while Maltepe, Kartal, Pendik and Tuzla stretch along the coast and the rail line. Compare commuting time, the nearest rail stop and the age of the building together, and look at current prices of similar flats on the same street rather than district averages.</p>
 <h2>Protecting your payment</h2>
-<p>The <b>Secure Payment System</b> that started on 1 December 2026 holds the sale price in a pooled account until the title is transferred; in the first phase it is optional. For the full budget, use our <a href="/en/guides/total-cost-of-buying-property-in-turkey/">total cost guide</a>. If you are not a Turkish citizen, read <a href="/en/guides/buying-property-in-turkey-as-a-foreigner/">buying property in Türkiye as a foreigner</a>.</p>
+<p>The <a href="/en/guides/secure-payment-system-for-property-sales/"><b>Secure Payment System</b></a> holds the sale price in a pooled account until the title is transferred and has been mandatory since 1 January 2027; the part paid with a bank loan stays outside it. For the full budget, use our <a href="/en/guides/total-cost-of-buying-property-in-turkey/">total cost guide</a>. If you are not a Turkish citizen, read <a href="/en/guides/buying-property-in-turkey-as-a-foreigner/">buying property in Türkiye as a foreigner</a>.</p>
 <h2>Buying from NEXERA</h2>
 <p>We wrote this guide as a developer, and the project below is our own. NEXERA İnşaat has worked in Istanbul since 2015. Our project on sale is <a href="/en/nexera-port/"><b>NEXERA PORT</b></a> in Esenyalı, Pendik:</p>
 <ul>

@@ -42,12 +42,12 @@ const UI = {
     updated: 'Son kontrol', by: 'Hazırlayan', sources: 'Kaynaklar', short: 'KISA CEVAP', more: 'İLGİLİ REHBERLER', crumbHome: 'Ana sayfa', guides: 'Rehberler',
     disclaimer: 'Bu sayfa genel bilgilendirme amaçlıdır; hukuki, mali veya vergi danışmanlığı yerine geçmez. Mevzuat ve tutarlar değişebilir; işlem öncesinde güncel durumu resmî kurumlardan ve bir avukattan teyit edin.',
     draft: '<b>TASLAK — yayında değil.</b> Bu metin hukukçu incelemesi bekliyor ve arama motorlarına kapalıdır (noindex). İçerik kontrol edilmeden yayına alınmamalıdır.',
-    foot: `<span>© ${new Date().getFullYear()} NEXERA İNŞAAT LTD. ŞTİ.</span><span>Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul</span><span><a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · <a href="tel:+905512720606">+90 551 272 06 06</a> · <a href="/gizlilik/">Gizlilik</a></span>` },
+    foot: `<span>© ${new Date().getFullYear()} NEXERA İNŞAAT LTD. ŞTİ.</span><span>Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul</span><span><a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · <a href="tel:+902162350738">+90 216 235 07 38</a> · <a href="https://www.linkedin.com/company/nexera-insaat/" rel="noopener me" target="_blank">LinkedIn</a> · <a href="/gizlilik/">Gizlilik</a></span>` },
   en: { home: '/en/', homeName: 'NEXERA', nav: [['/en/', 'HOME'], ['/en/guides/', 'GUIDES'], ['/en/#projects', 'PROJECTS'], ['#contact', 'CONTACT']],
     updated: 'Last reviewed', by: 'Prepared by', sources: 'Sources', short: 'SHORT ANSWER', more: 'RELATED GUIDES', crumbHome: 'Home', guides: 'Guides',
     disclaimer: 'This page is general information, not legal, financial or tax advice. Rules and amounts change; confirm the current position with the official authorities and an independent lawyer before any transaction.',
     draft: '<b>DRAFT — not published.</b> This text is awaiting review by a lawyer and is closed to search engines (noindex). It must not be published before it has been checked.',
-    foot: `<span>© ${new Date().getFullYear()} NEXERA İNŞAAT LTD. ŞTİ. · ISTANBUL</span><span>Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul, Türkiye</span><span><a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · <a href="tel:+905512720606">+90 551 272 06 06</a> · <a href="/en/privacy/">Privacy</a></span>` }
+    foot: `<span>© ${new Date().getFullYear()} NEXERA İNŞAAT LTD. ŞTİ. · ISTANBUL</span><span>Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul, Türkiye</span><span><a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · <a href="tel:+902162350738">+90 216 235 07 38</a> · <a href="https://www.linkedin.com/company/nexera-insaat/" rel="noopener me" target="_blank">LinkedIn</a> · <a href="/en/privacy/">Privacy</a></span>` }
 };
 
 // ---------- talep formu (alıcı / yatırımcı)

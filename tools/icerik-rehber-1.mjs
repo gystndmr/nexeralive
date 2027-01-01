@@ -3,7 +3,7 @@ import { GUNCEL } from './icerik-ortak.mjs';
 const MEV = n => `https://www.mevzuat.gov.tr/MevzuatMetin/1.5.${n}.pdf`;
 
 export const TAPU_TR = {
-  slug: 'tapu-kontrol-listesi', path: '/rehber/tapu-kontrol-listesi/', alt: '/en/guides/title-deed-checklist/', type: 'article', updated: '2026-12-18', amac: 'oturum',
+  slug: 'tapu-kontrol-listesi', path: '/rehber/tapu-kontrol-listesi/', alt: '/en/guides/title-deed-checklist/', type: 'article', published: '2026-12-18', updated: '2027-01-01', amac: 'oturum',
   crumbs: [['Rehberler', 'https://nexeralive.com/rehber/']], related: ['konut-alim-maliyetleri', 'projeden-mi-hazir-mi', 'yabancilar-konut-satin-alma'],
   kicker: 'REHBER · TAPU', title: 'Ev Almadan Önce Tapu ve Taşınmaz Kontrol Listesi', h1: 'Ev almadan önce <span>tapu kontrol listesi.</span>',
   desc: 'Konut almadan önce tapuda neye bakılır? Malik, hisse, ipotek, haciz, şerh ve beyanlar; kat irtifakı ile kat mülkiyeti farkı; ruhsat, iskân ve aidat borcu kontrolü.',
@@ -37,18 +37,18 @@ export const TAPU_TR = {
 <p>Aidat, ortak gider ve yakıt borcu olup olmadığını bina yönetiminden yazılı olarak öğrenin. Elektrik, su ve doğalgaz aboneliklerinin borçsuz devredileceğini teyit edin. Zorunlu deprem sigortasının (DASK) geçerli olup olmadığını kontrol edin.</p>
 <h2>7. Ödemeyi tapuya bağlayın</h2>
 <p>Satış, tapu müdürlüğünde resmî senetle yapılır. Kapora verirseniz koşullarını yazılı yapın; ödemenin büyük kısmını tapu devri anında, izlenebilir banka transferiyle yapın. Projeden alımlarda satış vaadi sözleşmesinin noterde düzenleme şeklinde yapılması ve tapuya şerh verilmesi, alıcıyı üçüncü kişilere karşı korur.</p>
-<h2>8. Güvenli Ödeme Sistemi (1 Aralık 2026’dan beri)</h2>
-<p>Ticaret Bakanlığı’nın duyurduğu Taşınmaz Ticareti Güvenli Ödeme Sistemi, satış bedelinin tapu devri gerçekleşene kadar havuz hesabında bloke kalmasını sağlar. <b>İlk aşamada kullanımı isteğe bağlıdır.</b></p>
+<h2>8. Güvenli Ödeme Sistemi (1 Ocak 2027’den beri zorunlu)</h2>
+<p>Ticaret Bakanlığı’nın duyurduğu Taşınmaz Ticareti Güvenli Ödeme Sistemi, satış bedelinin tapu devri gerçekleşene kadar havuz hesabında bloke kalmasını sağlar. <b>1 Ocak 2027’den itibaren zorunludur;</b> 1 Aralık 2026’daki ilk aşamada isteğe bağlıydı. Bedelin nakit, havale veya EFT ile ödenen kısmı sistemden geçer; banka kredisiyle ödenen kısım dışarıda kalır.</p>
 <ul>
 <li>Satıcı, Web Tapu’da satış başvurusunu yaparken sistemi ve havuz hesabının bankasını seçer; taraflara SMS ile bir referans numarası gelir.</li>
 <li>Alıcı, kendi bankasının mobil uygulamasında bu numarayla ödemeyi yapar. Tapu müdürlüğü, para bloke edilmeden satışı tamamlamaz.</li>
 <li>Devir gerçekleşince para satıcıya geçer; satış gerçekleşmezse alıcıya iade edilir.</li>
 <li>Bakanlık, telefonla arayıp para göndermenizi isteyenlere karşı uyarıyor; işlem yalnız bu adımlarla yürür.</li>
 </ul>
-<p>Sistemi kullanmak istiyorsanız bunu satıcıyla başvurudan önce konuşun.</p>`,
+<p>Kullanım bedeli, katılan bankalar ve projeden alımda ne değiştiği: <a href="/rehber/guvenli-odeme-sistemi/">Güvenli Ödeme Sistemi rehberi</a>.</p>`,
   sources: [
-    ['Ticaret Bakanlığı — Güvenli Ödeme Sistemi duyurusu (1 Aralık 2026)', 'https://ticaret.gov.tr/haberler/guvenli-odeme-sistemiyle-islemlerde-yeni-donem'],
-    ['Ticaret Bakanlığı — Sistemin ilk aşaması ve katılan bankalar', 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor'],
+    ['Ticaret Bakanlığı — Güvenli Ödeme Sistemi 1 Ocak 2027 itibarıyla zorunlu (31 Aralık 2026)', 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor'],
+    ['Ticaret Bakanlığı — Güvenli Ödeme Sistemi Rehberi (30 Kasım 2026)', 'https://ticaret.gov.tr/duyurular/tasinmaz-satislarinda-guvenli-odeme-sistemi-rehberi'],
     ['Türkiye Cumhuriyeti Tapu ve Kadastro Genel Müdürlüğü (TKGM)', 'https://www.tkgm.gov.tr/'],
     ['e-Devlet — Tapu Bilgileri Sorgulama', 'https://www.turkiye.gov.tr/tkgm-tapu-bilgileri-sorgulama'],
     ['634 sayılı Kat Mülkiyeti Kanunu', MEV(634)],
@@ -59,7 +59,7 @@ export const TAPU_TR = {
 };
 
 export const TAPU_EN = {
-  slug: 'title-deed-checklist', path: '/en/guides/title-deed-checklist/', alt: '/rehber/tapu-kontrol-listesi/', type: 'article', updated: '2026-12-18', amac: 'oturum',
+  slug: 'title-deed-checklist', path: '/en/guides/title-deed-checklist/', alt: '/rehber/tapu-kontrol-listesi/', type: 'article', published: '2026-12-18', updated: '2027-01-01', amac: 'oturum',
   crumbs: [['Guides', 'https://nexeralive.com/en/guides/']], related: ['total-cost-of-buying-property-in-turkey', 'off-plan-vs-completed-property', 'buying-property-in-turkey-as-a-foreigner'],
   kicker: 'GUIDE · TITLE DEED', title: 'Turkish Title Deed (Tapu) Checklist Before You Buy', h1: 'Title deed (tapu) <span>checklist before you buy.</span>',
   desc: 'What to check on a Turkish title deed before buying: owner and share, mortgage, attachment, annotations, condominium vs. construction servitude, permits, occupancy and unpaid dues.',
@@ -93,18 +93,18 @@ export const TAPU_EN = {
 <p>Get written confirmation from the building management that there are no unpaid service charges. Confirm that electricity, water and gas accounts will be transferred without debt, and that compulsory earthquake insurance (DASK) is in force.</p>
 <h2>7. Tie payment to the transfer</h2>
 <p>The sale is completed at the land registry office with an official deed. Put any deposit terms in writing, and pay most of the price at the moment of transfer by traceable bank transfer. For off-plan purchases, a notarised sales-promise contract annotated on the title deed protects the buyer against third parties.</p>
-<h2>8. Secure Payment System (since 1 December 2026)</h2>
-<p>Under the Secure Payment System for real-estate sales announced by the Ministry of Trade, the sale price is held in a pooled account until the title is transferred. <b>In the first phase its use is optional.</b></p>
+<h2>8. Secure Payment System (mandatory since 1 January 2027)</h2>
+<p>Under the Secure Payment System for real-estate sales announced by the Ministry of Trade, the sale price is held in a pooled account until the title is transferred. <b>It has been mandatory since 1 January 2027;</b> in the first phase from 1 December 2026 it was optional. It covers the part of the price paid in cash, by bank transfer or EFT; money lent by a bank stays outside it.</p>
 <ul>
 <li>The seller selects the system and the pool-account bank while making the sale application in Web Tapu; both parties receive a reference number by text message.</li>
 <li>The buyer pays with that number in the mobile app of their own bank, which must be one of the participating banks. The land registry office does not complete the sale until the money is blocked.</li>
 <li>After the transfer the money goes to the seller; if the sale does not happen it is returned to the buyer.</li>
 <li>The Ministry warns against anyone who phones and asks you to send money: the process runs only through these steps.</li>
 </ul>
-<p>If you want to use it, agree on this with the seller before the application. The announcements do not explain how it works together with the foreign-exchange certificate (DAB) required from foreign buyers, so ask the land registry office or your bank.</p>`,
+<p>Fee, participating banks and what changes for off-plan purchases: <a href="/en/guides/secure-payment-system-for-property-sales/">guide to the Secure Payment System</a>. The announcements do not explain how it works together with the foreign-exchange certificate (DAB) required from foreign buyers, so ask the land registry office or your bank.</p>`,
   sources: [
-    ['Ministry of Trade — Secure Payment System announcement, 1 Dec 2026 (Turkish)', 'https://ticaret.gov.tr/haberler/guvenli-odeme-sistemiyle-islemlerde-yeni-donem'],
-    ['Ministry of Trade — first phase and participating banks (Turkish)', 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor'],
+    ['Ministry of Trade — Secure Payment System mandatory as of 1 January 2027 (31 Dec 2026, Turkish)', 'https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-uygulamaya-aliniyor'],
+    ['Ministry of Trade — guide to the Secure Payment System (30 Nov 2026, Turkish)', 'https://ticaret.gov.tr/duyurular/tasinmaz-satislarinda-guvenli-odeme-sistemi-rehberi'],
     ['General Directorate of Land Registry and Cadastre (TKGM)', 'https://www.tkgm.gov.tr/'],
     ['e-Devlet — Title deed information inquiry (Turkish)', 'https://www.turkiye.gov.tr/tkgm-tapu-bilgileri-sorgulama'],
     ['Condominium Law No. 634 (Turkish)', MEV(634)],

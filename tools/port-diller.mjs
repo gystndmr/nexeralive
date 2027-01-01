@@ -237,14 +237,14 @@ ${ALT.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join
 <body data-proje="port"><header><a class="logo" href="/en/" aria-label="NEXERA">${LOGO}NEXERA</a><nav aria-label="Language">${nav}</nav></header>
 <main><div class="k">${t.kicker}</div><h1>${t.h1}</h1><p class="lead">${t.lead}</p>
 <div class="answer"><b>${t.shortH}</b><p>${t.answer}</p></div>
-<div class="btns"><a class="ana" href="/port/#${t.hash}">${t.btn} →</a><a href="https://wa.me/905512720606">WhatsApp</a></div>
+<div class="btns"><a class="ana" href="/port/#${t.hash}">${t.btn} →</a><a href="https://wa.me/902162350738">WhatsApp</a></div>
 <h2>${t.h2a}</h2><ul>${t.list.map(x => `<li>${x}</li>`).join('')}</ul>
 <h2>${t.h2b}</h2><div class="tw"><table><tr>${t.th.map(x => `<th>${x}</th>`).join('')}</tr>${t.rows.map(r => `<tr>${r.map((c, i) => `<td>${i ? N(c) : c}</td>`).join('')}</tr>`).join('')}</table></div><p>${t.afterT}</p>
 <h2>${t.h2c}</h2><ul>${t.pay.map(x => `<li>${x}</li>`).join('')}</ul>
 <h2>${t.h2d}</h2><p>${t.cit}</p>
 <h2>${t.h2e}</h2><p>${t.docs}</p>
 <p class="note">${t.note}</p>
-<p>${t.contact}: <a href="tel:+905512720606">${N('+90 551 272 06 06')}</a> · <a href="tel:+905322725921">${N('+90 532 272 59 21')}</a> (WhatsApp) · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></p>
+<p>${t.contact}: <a href="tel:+902162350738">${N('+90 216 235 07 38')}</a> (WhatsApp) · <a href="tel:+905512720606">${N('+90 551 272 06 06')}</a> · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></p>
 </main><footer><span>© ${new Date().getFullYear()} NEXERA İNŞAAT LTD. ŞTİ.</span><span>${t.foot}</span><span><a href="/en/privacy/">Privacy</a></span></footer></body></html>`;
 }
 

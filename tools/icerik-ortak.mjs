@@ -8,7 +8,7 @@ export const GIZLILIK_TR = {
   lead: '6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında, nexeralive.com üzerinden bize ilettiğiniz bilgileri hangi amaçla ve nasıl işlediğimizi aşağıda açıklıyoruz.',
   body: `
 <h2>Veri sorumlusu</h2>
-<p>Nexera İnşaat Limited Şirketi — Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · +90 551 272 06 06</p>
+<p>Nexera İnşaat Limited Şirketi — Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · +90 216 235 07 38 · +90 551 272 06 06</p>
 <h2>Hangi verileri işliyoruz?</h2>
 <ul>
 <li><b>Kimlik ve iletişim:</b> ad soyad, telefon numarası, e-posta adresi, tercih ettiğiniz iletişim yolu ve dil.</li>
@@ -40,7 +40,7 @@ export const GIZLILIK_EN = {
   lead: 'This notice explains, under Türkiye’s Personal Data Protection Law No. 6698 (KVKK), what we do with the information you send us through nexeralive.com. The Turkish version is the binding text.',
   body: `
 <h2>Data controller</h2>
-<p>Nexera İnşaat Limited Şirketi — Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul, Türkiye · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · +90 551 272 06 06</p>
+<p>Nexera İnşaat Limited Şirketi — Yakacık Çarşı Mah. Rota Sk. B Blok No:1 B, Kartal / İstanbul, Türkiye · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a> · +90 216 235 07 38 · +90 551 272 06 06</p>
 <h2>What we process</h2>
 <ul>
 <li><b>Identity and contact:</b> your name, phone number, e-mail address, preferred contact method and language.</li>

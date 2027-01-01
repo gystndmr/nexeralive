@@ -72,7 +72,7 @@ ${TABLO_TR}
 <li><a href="/port/pdf/NEXERA_PORT_Fiyat_Listesi.pdf">Fiyat listesi (PDF)</a> · <a href="/port/pdf/NEXERA_PORT_Odeme_Planlari.pdf">Ödeme planları (PDF)</a></li>
 </ul>
 <p class="note">Fiyatlar ${LISTE} tarihli listedendir ve KDV dahildir. Görseller ve şema temsilîdir; mimari proje ile kesinleşir. NEXERA fiyat ve koşulları değiştirme hakkını saklı tutar. Teslim tarihi bu sayfada belirtilmemiştir; güncel bilgi için bize sorun. Bu sayfa kazanç veya değer artışı vaadi içermez.</p>
-<p>Bilgi ve randevu: <a href="tel:+905512720606">+90 551 272 06 06</a> · <a href="tel:+905322725921">+90 532 272 59 21</a> (telefon ve WhatsApp) · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></p>`
+<p>Bilgi ve randevu: <a href="tel:+902162350738">+90 216 235 07 38</a> (ofis ve WhatsApp) · <a href="tel:+905512720606">+90 551 272 06 06</a> · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></p>`
 };
 
 export const PORT_EN = {
@@ -110,5 +110,5 @@ ${TABLO_EN}
 <li>Arabic: <a href="/port/pdf/NEXERA_PORT_Price_List_AR.pdf">price list</a>, <a href="/port/pdf/NEXERA_PORT_Price_Plan_AR.pdf">payment plans</a> · Russian: <a href="/port/pdf/NEXERA_PORT_Price_List_RU.pdf">price list</a>, <a href="/port/pdf/NEXERA_PORT_Price_Plan_RU.pdf">payment plans</a></li>
 </ul>
 <p class="note">Prices are from the ${LISTE} list and include VAT. Visuals and the building plan are illustrative and are finalised with the architectural project. NEXERA reserves the right to change prices and terms. No delivery date is stated on this page; ask us for the current schedule. This page makes no promise of returns or value increase.</p>
-<p>Information and viewings: <a href="tel:+905512720606">+90 551 272 06 06</a> · <a href="tel:+905322725921">+90 532 272 59 21</a> (phone and WhatsApp) · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></p>`
+<p>Information and viewings: <a href="tel:+902162350738">+90 216 235 07 38</a> (office and WhatsApp) · <a href="tel:+905512720606">+90 551 272 06 06</a> · <a href="mailto:info@nexeralive.com">info@nexeralive.com</a></p>`
 };

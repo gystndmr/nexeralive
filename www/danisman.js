@@ -6,14 +6,14 @@
   var T = EN ? {
     btn: 'Chat with us', title: 'Deniz · NEXERA', sub: 'AI sales assistant · replies in your language',
     hello: 'Hello, I’m Deniz, NEXERA’s AI assistant. Ask me about our Erenköy project, buying a home in Istanbul as a foreigner, costs or anything else — in any language. A team member can also call or WhatsApp you.',
-    ph: 'Write a message…', send: 'Send', err: 'I can’t connect right now. You can reach the team directly on WhatsApp:', wa: 'WhatsApp +90 551 272 06 06',
+    ph: 'Write a message…', send: 'Send', err: 'I can’t connect right now. You can reach the team directly on WhatsApp:', wa: 'WhatsApp +90 216 235 07 38',
     note: 'AI assistant — general information, not legal advice. Do not share ID or card details.', priv: 'Privacy', privUrl: '/en/privacy/',
     chips: ['Is anything on sale now?', 'Can foreigners buy in Istanbul?', 'What are the total costs?', 'Please contact me'],
     mic: 'Speak', micStop: 'Stop listening', listening: 'Listening… speak now', spk: 'Read replies aloud', micErr: 'Microphone is not available. Please allow microphone access or type your message.', voiceNote: 'Voice is processed by your browser.'
   } : {
     btn: 'Bize yazın', title: 'Deniz · NEXERA', sub: 'Yapay zekâ satış danışmanı · her dilde yanıt verir',
     hello: 'Merhaba, ben Deniz, NEXERA’nın yapay zekâ danışmanıyım. Erenköy projemiz, konut alımı, maliyetler ya da kentsel dönüşüm hakkında sorabilirsiniz. İsterseniz ekibimiz sizi arayabilir veya WhatsApp’tan yazabilir.',
-    ph: 'Mesajınızı yazın…', send: 'Gönder', err: 'Şu an bağlanamıyorum. Ekibe doğrudan WhatsApp’tan ulaşabilirsiniz:', wa: 'WhatsApp +90 551 272 06 06',
+    ph: 'Mesajınızı yazın…', send: 'Gönder', err: 'Şu an bağlanamıyorum. Ekibe doğrudan WhatsApp’tan ulaşabilirsiniz:', wa: 'WhatsApp +90 216 235 07 38',
     note: 'Yapay zekâ asistanı — genel bilgilendirme, hukuki danışmanlık değildir. Kimlik/kart bilgisi paylaşmayın.', priv: 'Gizlilik', privUrl: '/gizlilik/',
     chips: ['Şu an satışta daire var mı?', 'Konut alırken toplam maliyet ne?', 'Binam kentsel dönüşüme uygun mu?', 'Beni arayın'],
     mic: 'Konuş', micStop: 'Dinlemeyi durdur', listening: 'Dinliyorum… konuşabilirsiniz', spk: 'Yanıtları sesli oku', micErr: 'Mikrofon kullanılamıyor. Tarayıcıda mikrofon izni verin ya da yazarak sorun.', voiceNote: 'Ses, tarayıcınız tarafından işlenir.'
