@@ -43,7 +43,7 @@ const T = {
       '<b>الموقع:</b> حي إسنيالي، بنديك، إسطنبول (الجانب الآسيوي).',
       '<b>البلوكات:</b> بلوك A من 8 طوابق، وبلوك B من 5 طوابق. موقف سيارات وملجأ في الطابق السفلي؛ موقف لسيارة واحدة لكل شقة.',
       '<b>أنواع الشقق:</b> 1+1 (غرفة نوم وصالة) و2+1 (غرفتا نوم وصالة). شقق مطلة على الحديقة أو الطريق أو جهة المطار، وشقق زاوية.',
-      '<b>المطوّر والمنفّذ:</b> نكسيرا للإنشاءات (Nexera İnşaat Limited Şirketi)، إسطنبول، منذ 2015.',
+      '<b>المقاول والمطوّر:</b> نكسيرا للإنشاءات (Nexera İnşaat Limited Şirketi)، إسطنبول، منذ 2015.',
       '<b>رخصة البناء:</b> لم تصدر رخصة البناء للمشروع بعد. راجعوا العقد وشروط الدفع مع محامٍ مستقل قبل التوقيع، واسألونا عن الوضع الحالي.'
     ],
     h2b: 'نطاقات الأسعار (قائمة 22.11.2026)',
@@ -75,7 +75,7 @@ const T = {
       '<b>Расположение:</b> район Эсеньялы, Пендик, Стамбул (азиатская сторона).',
       '<b>Блоки:</b> блок A — 8 этажей, блок B — 5 этажей. На подземном этаже — парковка и убежище; одно машино-место на каждую квартиру.',
       '<b>Типы квартир:</b> 1+1 (спальня и гостиная) и 2+1 (две спальни и гостиная). Квартиры с видом на сад, дорогу или в сторону аэропорта, угловые квартиры.',
-      '<b>Девелопер и застройщик:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Стамбул, с 2015 года.',
+      '<b>Строительный подрядчик и застройщик:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Стамбул, с 2015 года.',
       '<b>Разрешение на строительство:</b> ещё не получено. До подписания проверьте договор и условия оплаты с независимым юристом и уточните у нас текущий статус.'
     ],
     h2b: 'Цены (прайс-лист от 22.11.2026)',
@@ -107,7 +107,7 @@ const T = {
       '<b>موقعیت:</b> محلهٔ اسن‌یالی، پندیک، استانبول (بخش آسیایی).',
       '<b>بلوک‌ها:</b> بلوک A با ۸ طبقه و بلوک B با ۵ طبقه. پارکینگ و پناهگاه در زیرزمین؛ یک جای پارک برای هر واحد.',
       '<b>نوع واحدها:</b> ۱+۱ (یک اتاق خواب و پذیرایی) و ۲+۱ (دو اتاق خواب و پذیرایی). واحدهای رو به باغ، خیابان یا سمت فرودگاه و واحدهای نبش.',
-      '<b>توسعه‌دهنده و سازنده:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi)، استانبول، از سال ۲۰۱۵.',
+      '<b>پیمانکار و سازنده:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi)، استانبول، از سال ۲۰۱۵.',
       '<b>پروانهٔ ساخت:</b> پروانهٔ ساخت پروژه هنوز صادر نشده است. پیش از امضا، قرارداد و شرایط پرداخت را با یک وکیل مستقل بررسی کنید و وضعیت فعلی را از ما بپرسید.'
     ],
     h2b: 'محدودهٔ قیمت‌ها (فهرست ۲۲.۱۱.۲۰۲۶)',
@@ -139,7 +139,7 @@ const T = {
       '<b>Lage:</b> Viertel Esenyalı, Pendik, Istanbul (asiatische Seite).',
       '<b>Blöcke:</b> Block A mit 8 Etagen, Block B mit 5 Etagen. Parkgarage und Schutzraum im Untergeschoss; ein Stellplatz pro Wohnung.',
       '<b>Wohnungstypen:</b> 1+1 (ein Schlafzimmer und Wohnzimmer) und 2+1 (zwei Schlafzimmer und Wohnzimmer). Wohnungen zur Garten-, Straßen- oder Flughafenseite sowie Eckwohnungen.',
-      '<b>Projektentwickler und Bauunternehmen:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Istanbul, seit 2015.',
+      '<b>Bauunternehmen und Bauträger:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Istanbul, seit 2015.',
       '<b>Baugenehmigung:</b> Die Baugenehmigung (yapı ruhsatı) für das Projekt wurde noch nicht erteilt. Lassen Sie Vertrag und Zahlungsbedingungen vor der Unterschrift von einem unabhängigen Anwalt prüfen und fragen Sie uns nach dem aktuellen Stand.'
     ],
     h2b: 'Preisspannen (Preisliste vom 22.11.2026)',
@@ -171,7 +171,7 @@ const T = {
       '<b>Emplacement :</b> quartier d’Esenyalı, Pendik, Istanbul (rive asiatique).',
       '<b>Blocs :</b> bloc A de 8 étages, bloc B de 5 étages. Parking et abri au sous-sol ; une place de parking par appartement.',
       '<b>Types d’appartements :</b> 1+1 (une chambre et un séjour) et 2+1 (deux chambres et un séjour). Appartements côté jardin, côté rue ou côté aéroport, et appartements d’angle.',
-      '<b>Promoteur et constructeur :</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Istanbul, depuis 2015.',
+      '<b>Entreprise de construction et promoteur :</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi), Istanbul, depuis 2015.',
       '<b>Permis de construire :</b> le permis de construire (yapı ruhsatı) du projet n’a pas encore été délivré. Faites vérifier le contrat et les conditions de paiement par un avocat indépendant avant de signer, et demandez-nous où en est le dossier.'
     ],
     h2b: 'Fourchettes de prix (liste du 22.11.2026)',
@@ -203,7 +203,7 @@ const T = {
       '<b>位置：</b>伊斯坦布尔彭迪克 Esenyalı 街区（亚洲区）。',
       '<b>楼栋：</b>A 座 8 层，B 座 5 层。地下室设停车场和避难所；每套公寓配一个车位。',
       '<b>户型：</b>1+1（一室一厅）和 2+1（两室一厅）。有朝向花园、道路或机场一侧的公寓，以及转角公寓。',
-      '<b>开发商和施工方：</b>NEXERA İnşaat（Nexera İnşaat Limited Şirketi），伊斯坦布尔，成立于 2015 年。',
+      '<b>建筑承包商和开发商：</b>NEXERA İnşaat（Nexera İnşaat Limited Şirketi），伊斯坦布尔，成立于 2015 年。',
       '<b>建筑许可证：</b>本项目的建筑许可证（yapı ruhsatı）尚未取得。签约前请让独立律师审核合同和付款条款，并向我们询问最新进展。'
     ],
     h2b: '价格区间（2026年11月22日价格表）',

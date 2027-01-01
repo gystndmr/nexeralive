@@ -51,7 +51,7 @@ export const PORT_TR = {
 <li><b>Konum:</b> Esenyalı Mahallesi, Pendik / İstanbul (Anadolu yakası).</li>
 <li><b>Bloklar:</b> A Blok 8 kat, B Blok 5 kat. Bodrum katta otopark ve sığınak; her daireye 1 araçlık otopark.</li>
 <li><b>Daire tipleri:</b> 1+1 ve 2+1. Cephe seçenekleri: bahçe, yol, havaalanı tarafı ve köşe daireler.</li>
-<li><b>Geliştiren ve yapan:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi, 2015’ten beri İstanbul).</li>
+<li><b>Müteahhit:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi, 2015’ten beri İstanbul).</li>
 <li><b>Yapı ruhsatı:</b> Projenin yapı ruhsatı henüz alınmamıştır. Sözleşme ve ödeme koşullarını imzadan önce bağımsız bir avukatla inceleyin; güncel durumu bize sorun.</li>
 </ul>
 <h2>Fiyat aralıkları (${LISTE} fiyat listesi)</h2>
@@ -89,7 +89,7 @@ export const PORT_EN = {
 <li><b>Location:</b> Esenyalı neighbourhood, Pendik, Istanbul (Asian side).</li>
 <li><b>Blocks:</b> Block A with 8 floors, Block B with 5 floors. Basement car park and shelter; one parking space per apartment.</li>
 <li><b>Apartment types:</b> 1+1 (one bedroom and living room) and 2+1 (two bedrooms and living room). Garden-, road- and airport-side units and corner units.</li>
-<li><b>Developer and builder:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi, Istanbul, since 2015).</li>
+<li><b>Building contractor and developer:</b> NEXERA İnşaat (Nexera İnşaat Limited Şirketi, Istanbul, since 2015).</li>
 <li><b>Building permit:</b> the project’s building permit (yapı ruhsatı) has not been issued yet. Review the contract and payment terms with an independent lawyer before signing, and ask us for the current status.</li>
 </ul>
 <h2>Price ranges (${LISTE} price list)</h2>

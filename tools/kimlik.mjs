@@ -5,6 +5,8 @@ export const INSTAGRAM = 'https://www.instagram.com/nexera.live/';
 export const LINKEDIN = 'https://www.linkedin.com/company/nexera-insaat/';
 export const ORG = {
   '@type': 'GeneralContractor', '@id': SITE + '/#nexera', name: 'NEXERA İnşaat', legalName: 'Nexera İnşaat Limited Şirketi',
+  description: 'Müteahhit ve inşaat firması: konut projeleri, kat karşılığı inşaat ve kentsel dönüşüm. Merkez: Kartal, İstanbul. 2015’te kuruldu.',
+  knowsAbout: ['Müteahhitlik', 'Konut inşaatı', 'Kat karşılığı inşaat', 'Kentsel dönüşüm'],
   url: SITE + '/insaat/', email: 'info@nexeralive.com', telephone: '+90 216 235 07 38', foundingDate: '2015', taxID: '3020529695',
   identifier: [{ '@type': 'PropertyValue', propertyID: 'MERSİS', value: '0302052969500012' }, { '@type': 'PropertyValue', propertyID: 'Ticaret Sicil No', value: '416465-5' }, { '@type': 'PropertyValue', propertyID: 'Vergi Dairesi', value: 'Yakacık' }],
   slogan: 'The next era lives here.', image: SITE + '/og.jpg', logo: SITE + '/og.jpg',

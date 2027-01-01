@@ -8,13 +8,14 @@ const S = {
   tkgm: 'https://www.tkgm.gov.tr/'
 };
 const orgTam = [Object.assign({}, ORG)];
+const orgTamEn = [Object.assign({}, ORG, { description: 'Building contractor and construction company: housing projects, flat-for-land construction and urban renewal. Based in Kartal, Istanbul; founded in 2015.', knowsAbout: ['Building contracting', 'Residential construction', 'Flat-for-land construction', 'Urban renewal'] })];
 export const KIMDIR_TR = {
   slug: 'nexera-insaat-kimdir', path: '/nexera-insaat-kimdir/', alt: '/en/about-nexera-insaat/', type: 'article', published: GUN, updated: GUN, amac: 'oturum', ldExtra: orgTam,
   crumbs: [['Kurumsal', 'https://nexeralive.com/kurumsal/']], related: ['nexera-port', 'istanbulda-daire-nereden-alinir', 'kentsel-donusum-muteahhit-secimi', 'guvenli-odeme-sistemi'],
   kicker: 'ŞİRKET · KISACA', title: 'NEXERA İnşaat Kimdir? Projeleri ve Nasıl Doğrulanır', h1: 'NEXERA İnşaat kimdir, <span>nasıl doğrularsınız?</span>',
-  desc: 'NEXERA İnşaat, 2015’te kurulan Kartal merkezli konut ve kentsel dönüşüm firmasıdır. Unvan, MERSİS, sicil numarası, iki projenin bugünkü aşaması ve alıcının kontrol edebileceği resmî kaynaklar.',
+  desc: 'NEXERA İnşaat, 2015’te kurulan Kartal merkezli müteahhit ve inşaat firmasıdır: konut, kat karşılığı inşaat, kentsel dönüşüm. Unvan, MERSİS, sicil numarası, iki projenin bugünkü aşaması ve alıcının kontrol edebileceği resmî kaynaklar.',
   lead: 'Daire almadan ya da binanızı teslim etmeden önce şirketi araştırmanız doğru. Bu sayfada yalnız kendiniz kontrol edebileceğiniz bilgiler var.',
-  answer: 'NEXERA İnşaat (Nexera İnşaat Limited Şirketi), 2015’te kurulan, merkezi İstanbul Kartal’da olan bir konut geliştirme ve inşaat firmasıdır. İstanbul Anadolu yakasında kat karşılığı konut projeleri ve 6306 sayılı Kanun kapsamında kentsel dönüşüm projeleri geliştirir. İki projesi vardır: Pendik Esenyalı’da satışta olan NEXERA PORT (yapı ruhsatı henüz alınmadı) ve Kadıköy Erenköy’de hazırlık aşamasındaki, ortağı olduğu kentsel dönüşüm projesi.',
+  answer: 'NEXERA İnşaat (Nexera İnşaat Limited Şirketi), 2015’te kurulan, merkezi İstanbul Kartal’da olan bir müteahhit ve inşaat firmasıdır. İstanbul Anadolu yakasında konut projeleri yapar, arsa sahipleriyle kat karşılığı inşaat üstlenir; 6306 sayılı Kanun kapsamındaki kentsel dönüşüm de çalışma alanlarından biridir. İki projesi vardır: Pendik Esenyalı’da satışta olan NEXERA PORT (yapı ruhsatı henüz alınmadı) ve Kadıköy Erenköy’de hazırlık aşamasındaki, ortağı olduğu kentsel dönüşüm projesi.',
   body: `
 <h2>Şirket bilgileri</h2>
 <div class="tw"><table><tr><th>Bilgi</th><th>Kayıt</th></tr>
@@ -46,7 +47,8 @@ export const KIMDIR_TR = {
 <p>Ödeme yaparken hesabın <b>Nexera İnşaat Limited Şirketi</b> unvanına ait olduğunu kontrol edin. Tapu devrinde kredi dışındaki ödeme 1 Ocak 2027’den beri <a href="/rehber/guvenli-odeme-sistemi/">Güvenli Ödeme Sistemi</a>’nden geçer.</p>
 <h2>Neler yapıyor?</h2>
 <ul>
-<li><b>Kat karşılığı konut:</b> Arsa sahibiyle anlaşıp yeni bina geliştirmek.</li>
+<li><b>Müteahhitlik ve konut:</b> Konut projelerini geliştirir, inşaatını üstlenir ve dairelerini satar.</li>
+<li><b>Kat karşılığı inşaat:</b> Arsa sahibiyle anlaşıp arsaya yeni bina yapar.</li>
 <li><b>Kentsel dönüşüm:</b> Riskli yapıların malikleriyle birlikte yenilenmesi. Bina sahipleri için ücretsiz <a href="/kentsel-donusum/">ön değerlendirme araçları</a> sitededir.</li>
 <li><b>Akıllı daire:</b> <a href="/nexera-alive/">NEXERA ALIVE</a>, yeni projeler için tasarlanan akıllı yaşam sistemidir.</li>
 <li><b>NEXERA Technologies:</b> Aynı çatı altında mobil uygulama ve oyun geliştiren <a href="/technologies/">ayrı marka</a>.</li>
@@ -60,12 +62,12 @@ export const KIMDIR_TR = {
   ]
 };
 export const KIMDIR_EN = {
-  slug: 'about-nexera-insaat', path: '/en/about-nexera-insaat/', alt: '/nexera-insaat-kimdir/', type: 'article', published: GUN, updated: GUN, amac: 'oturum', ldExtra: orgTam,
+  slug: 'about-nexera-insaat', path: '/en/about-nexera-insaat/', alt: '/nexera-insaat-kimdir/', type: 'article', published: GUN, updated: GUN, amac: 'oturum', ldExtra: orgTamEn,
   crumbs: [], related: ['nexera-port', 'where-to-buy-an-apartment-in-istanbul', 'secure-payment-system-for-property-sales', 'choosing-an-urban-renewal-contractor'],
   kicker: 'COMPANY · IN SHORT', title: 'About NEXERA İnşaat: Projects, Registration and How to Verify', h1: 'NEXERA İnşaat: <span>who we are and how to check.</span>',
-  desc: 'NEXERA İnşaat is a residential developer and builder founded in 2015 and based in Kartal, Istanbul. Legal name, registry numbers, current stage of both projects and the official sources a buyer can check.',
+  desc: 'NEXERA İnşaat is a building contractor and residential developer founded in 2015 and based in Kartal, Istanbul. Legal name, registry numbers, current stage of both projects and the official sources a buyer can check.',
   lead: 'Checking a developer before you pay is the right thing to do. This page lists only facts you can verify yourself.',
-  answer: 'NEXERA İnşaat (legal name Nexera İnşaat Limited Şirketi) is a residential developer and building company founded in 2015 and based in Kartal, Istanbul. It develops flat-for-land housing and urban-renewal projects on Istanbul’s Asian side. It has two projects: NEXERA PORT in Esenyalı, Pendik, on sale off-plan (building permit not yet issued), and an urban-renewal project in Erenköy, Kadıköy, in which it is a partner and which is at the preparation stage.',
+  answer: 'NEXERA İnşaat (legal name Nexera İnşaat Limited Şirketi) is a building contractor and residential developer founded in 2015 and based in Kartal, Istanbul. On Istanbul’s Asian side it builds housing projects and takes on flat-for-land (kat karşılığı) construction for landowners; urban renewal is one of its lines of work. It has two projects: NEXERA PORT in Esenyalı, Pendik, on sale off-plan (building permit not yet issued), and an urban-renewal project in Erenköy, Kadıköy, in which it is a partner and which is at the preparation stage.',
   body: `
 <h2>Company facts</h2>
 <div class="tw"><table><tr><th>Item</th><th>Record</th></tr>
@@ -97,7 +99,8 @@ export const KIMDIR_EN = {
 <p>Before any payment, check that the bank account is in the name of <b>Nexera İnşaat Limited Şirketi</b>. Since 1 January 2027 the non-loan part of the price paid at the title transfer goes through the <a href="/en/guides/secure-payment-system-for-property-sales/">Secure Payment System</a>.</p>
 <h2>What we do</h2>
 <ul>
-<li><b>Flat-for-land housing:</b> new buildings developed together with the landowner.</li>
+<li><b>Building contracting and housing:</b> developing housing projects, building them and selling the apartments.</li>
+<li><b>Flat-for-land construction:</b> new buildings on a landowner’s plot, in return for a share of the apartments.</li>
 <li><b>Urban renewal:</b> rebuilding risky buildings together with their owners under Law No. 6306.</li>
 <li><b>Smart apartments:</b> <a href="/en/nexera-alive/">NEXERA ALIVE</a> is the smart-living system designed for our new projects.</li>
 <li><b>NEXERA Technologies:</b> a <a href="/technologies/">separate brand</a> under the same roof that makes mobile apps and games.</li>

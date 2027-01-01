@@ -41,7 +41,7 @@ for (const f of files){
   // 4c2) köşe çizgisi ve menü çizgilerinin sınıf adı çakışması; telefonda iletişim düğmeleri ilk ekrandaki yazıyı kapatmasın
   if (POSTER.includes(path) && !s.includes('id="nx-kusur"')) s = s.replace('</head>', () => "<style id=\"nx-kusur\">i.frame{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0}i.frame::before{content:none}.menu-btn .bars{margin-top:0;background:none;opacity:1}@media (min-width:701px){.quick{bottom:120px}}@media (max-width:900px){#hero .hero-row p,.page-hero .lead,.page-hero .ph-links,.page-hero .proj-list{margin-right:48px!important}}@media (max-width:380px){#hero h1{font-size:10.6vw}}</style>" + '</head>');
   // 4d) sesli asistan köprüsü: eski "ASİSTAN" panelini taşıyan sayfalara mikrofon ve sesli okuma
-  if (s.includes('src="/app.281226b.js"') && !s.includes('src="/deniz-ses.js"')) s = s.replace('</head>', '<script src="/deniz-ses.js" defer></script></head>');
+  if (s.includes('src="/app.281226b.js') && !s.includes('src="/deniz-ses.js"')) s = s.replace('</head>', '<script src="/deniz-ses.js" defer></script></head>');
   // 4b) proje görüntüleme ölçümü
   if (['/projeler/', '/erenkoy-3d/', '/erenkoy-sokak/'].includes(path) && !/<body[^>]*data-proje=/.test(s)) s = s.replace(/<body(\s|>)/, '<body data-proje="erenkoy"$1');
   // 5) giriş ekranı: görünen sloganı ana başlık yap

@@ -11,15 +11,15 @@ export function projeKartlari(lang){
 
 export const EN_HOME = (guides) => ({
   slug: 'en', path: '/en/', alt: '/insaat/', type: 'page', updated: GUNCEL, titleSuffix: false,
-  kicker: 'NEXERA İNŞAAT · ISTANBUL', title: 'NEXERA — Residential developer in Istanbul', h1: 'New homes and urban renewal <span>in Istanbul.</span>',
-  desc: 'NEXERA İnşaat is an Istanbul construction company (est. 2015) developing residential and urban-renewal projects on the city’s Asian side. Buyer guides for Türkiye and contact in English.',
-  lead: 'NEXERA İnşaat (Nexera İnşaat Ltd. Şti.) is an Istanbul-based construction company founded in 2015. We develop residential buildings and urban-renewal (kentsel dönüşüm) projects on Istanbul’s Asian side, in Kadıköy and Pendik.',
+  kicker: 'NEXERA İNŞAAT · ISTANBUL', title: 'NEXERA İnşaat: Building Contractor in Istanbul', h1: 'Building contractor <span>in Istanbul.</span>',
+  desc: 'NEXERA İnşaat is a building contractor in Istanbul (est. 2015): housing projects, flat-for-land construction and urban renewal on the city’s Asian side. Buyer guides for Türkiye and contact in English.',
+  lead: 'NEXERA İnşaat (Nexera İnşaat Ltd. Şti.) is an Istanbul-based building contractor founded in 2015. We develop and build housing projects, take on flat-for-land (kat karşılığı) construction for landowners, and also work in urban renewal (kentsel dönüşüm), on Istanbul’s Asian side.',
   ldExtra: [],
   body: `
 <h2>What we do</h2>
-<p>We design and build new residential buildings, including urban-renewal projects carried out together with the owners of existing buildings under Türkiye’s Law No. 6306 on the transformation of areas under disaster risk. Our focus is earthquake safety, transparent agreements with owners and a calm, timeless architecture.</p>
+<p>We are contractors: we develop and build new residential buildings on landowners’ plots. Urban renewal, carried out together with the owners of existing buildings, is one of our lines of work, under Türkiye’s Law No. 6306 on the transformation of areas under disaster risk. Our focus is earthquake safety, transparent agreements with owners and a calm, timeless architecture.</p>
 <p>Every NEXERA home is built around <a href="/en/nexera-alive/">NEXERA ALIVE</a>, our smart-living platform: Base ALIVE included with the apartment, with ALIVE+ and SIGNATURE tiers adding advanced automation and AI integration.</p>
-<p>We are a developer and builder. We are not a law firm, tax adviser or citizenship consultancy: for legal, tax and immigration matters you should work with an independent, licensed professional. Our guides below explain the general rules with links to the official sources.</p>
+<p>We are a building contractor and developer. We are not a law firm, tax adviser or citizenship consultancy: for legal, tax and immigration matters you should work with an independent, licensed professional. Our guides below explain the general rules with links to the official sources.</p>
 <h2 id="projects">Our projects</h2>
 <div class="cards">${projeKartlari('en')}</div>
 <p class="note">The NEXERA PORT page is available in English, Turkish, Arabic, Russian, Persian, German, French and Chinese; the Erenköy page is in Turkish and includes 3D and augmented-reality views. Ask us in English and we will answer any question about a project — <a href="https://wa.me/902162350738" data-deniz>chat with Deniz, our AI assistant</a>, who replies in English, Arabic, Russian or your own language, or message the team on WhatsApp at +90 216 235 07 38.</p>
